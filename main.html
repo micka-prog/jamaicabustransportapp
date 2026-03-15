@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="stylesheets/stylesheet-landing.css" />
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <title>Jamaica Bus Transport App</title>
+  </head>
+  <body>
+    <!-- Fixed sidebar nav -->
+    <nav class="nav-div">
+      <img src="img/logo.png" alt="Logo" />
+      <a class="link-class" href="#">Home</a>
+      <a class="link-class" href="#">Services</a>
+      <a class="link-class" href="#">Account</a>
+      <a class="link-class" href="#">Contact Us</a>
+      <button class="nav-btn-class" id="login-btn">Login</button>
+      <button class="nav-btn-class" id="sign-up-btn">Sign Up</button>
+
+      <button class="nav-guest-class" id="guest-mode-btn">
+        <img src="img/user.svg" alt="" />Guest Mode
+      </button>
+    </nav>
+
+    <!-- Main content shifted right of sidebar -->
+    <main class="main-content">
+      <!-- Hero section with overlay text -->
+      <section class="hero">
+        <img class="hero-img" src="img/herobus-logo.jpg" alt="Hero bus" />
+        <div class="hero-overlay">
+          <h1 class="tagline-header">Moving Transport Forward</h1>
+          <p class="tagline-text">
+            Stop guessing when your bus will arrive. JBTA gives you live tracking, up-to-date schedules, and a smarter way to pay — so you can move with confidence.
+          </p>
+        </div>
+      </section>
+
+      <!-- Feature boxes -->
+      <div class="box-rows">
+        <div class="box-div">
+          <h2>Bus Tracking</h2>
+          <p>
+            Know exactly where your bus is at all times with live GPS tracking.
+            Get real-time arrival estimates, view routes and stops on an
+            interactive map, and receive instant alerts for any delays or
+            disruptions.
+          </p>
+        </div>
+        <div class="box-div">
+          <h2>Online Payments</h2>
+          <p>
+            Pay securely using your card or mobile wallet in just a few taps.
+            Your digital ticket is delivered instantly, and you can save your
+            payment method for even faster checkout next time. 
+          </p>
+        </div>
+        <div class="box-div">
+          <h2>Accessibility</h2>
+          <p>
+            JBTA is designed with every passenger in mind. Our platform is easy to navigate, works across all devices, and ensures a smooth experience for all users regardless of ability or background.
+          </p>
+        </div>
+      </div>
+    </main>
+    <div id="btn-container">
+      <button class="log-sign-btn" id="login-btn">Login</button>
+      <button class="log-sign-btn" id="sign-up-btn">Sign Up</button>
+    </div>
+
+    <!-- Login popup -->
+    <div class="popup-overlay" id="login-overlay">
+      <div class="pop-up-box active" id="log-in-popup">
+        <p class="header-popup" id="header-login">Welcome Back! 👋</p>
+        <p class="prompt-popup" id="prompt-login">
+          Please enter your information to sign into your account
+        </p>
+        <p id="enter-username" class="prompt-to-enter">Email</p>
+        <input
+          class="input-field"
+          id="username-input"
+          type="email"
+          placeholder="Enter your email"
+          required
+        />
+        <p id="enter-password" class="prompt-to-enter">Password</p>
+        <input
+          class="input-field"
+          id="password-input"
+          type="password"
+          placeholder="Enter your Password"
+          required
+        />
+        <button class="popup-btns" id="login-popup-btn">Login</button>
+        <a id="reset-password-link" href="#">Forgot Password?</a>
+        <p class="option-text" id="option-login">-- or sign in with --</p>
+        <div class="logo-div">
+          <a href="#"><img src="img/google-logo.png" alt="Google" /></a>
+          
+        </div>
+        <p id="no-acc-prompt">Don't have an account?</p>
+        <div class="create-acc-div">
+          <a id="prompt-make-acc" href="#">Create an account</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sign up popup -->
+    <div class="popup-overlay" id="signup-overlay">
+      <div class="pop-up-box active" id="sign-up-popup">
+        <p class="header-popup" id="header-signup">Sign Up with us!</p>
+        <p class="prompt-popup" id="prompt-sign">Let's create your account!</p>
+
+        <div class="input-row">
+          <div class="input-group">
+            <p class="prompt-to-enter">First Name</p>
+            <input
+              class="input-field"
+              id="firstname-input"
+              type="text"
+              placeholder="First name"
+              required
+            />
+          </div>
+          <div class="input-group">
+            <p class="prompt-to-enter">Last Name</p>
+            <input
+              class="input-field"
+              id="lastname-input"
+              type="text"
+              placeholder="Last name"
+              required
+            />
+          </div>
+        </div>
+
+        <p class="prompt-to-enter">Email</p>
+        <input
+          class="input-field"
+          id="email-input-signup"
+          type="email"
+          placeholder="Enter your email"
+          required
+        />
+
+        <p class="prompt-to-enter">Password</p>
+        <input
+          class="input-field"
+          id="password-input-signup"
+          type="password"
+          placeholder="Create a password"
+          required
+        />
+
+        <p class="prompt-to-enter">Confirm Password</p>
+        <input
+          class="input-field"
+          id="confirm-password-input"
+          type="password"
+          placeholder="Confirm your password"
+          required
+        />
+
+        <p class="prompt-to-enter">Bus Card Number</p>
+        <input
+          class="input-field"
+          id="card-input"
+          type="text"
+          placeholder="16-digit card number"
+          maxlength="19"
+          required
+        />
+
+        <button class="popup-btns" id="signup-popup-btn">Sign Up</button>
+        <p class="option-text" id="option-signup">-- or sign up with --</p>
+        <div class="logo-div">
+          <a href="#"><img src="img/google-logo.png" alt="Google" /></a>
+          
+        </div>
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+    <script>
+      document.getElementById('guest-mode-btn').addEventListener('click', () => {
+        sessionStorage.clear();
+        sessionStorage.setItem('guestMode', 'true');
+        window.location.href = 'guest.html';
+      });
+    </script>
+  </body>
+</html>

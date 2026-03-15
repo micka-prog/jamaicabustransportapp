@@ -1,0 +1,312 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+/* ── Sidebar Nav ── */
+.nav-div {
+  width: 250px;
+  height: 100vh;
+  background-color: #000;
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 20px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 30px;
+  z-index: 1000;
+  overflow-y: auto;
+}
+
+.nav-div img {
+  display: block;
+  width: 140px;
+  margin: 0 auto;
+}
+
+.link-class {
+  text-decoration: none;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  text-align: center;
+}
+
+.nav-btn-class {
+  padding: 12px 0;
+  cursor: pointer;
+  background-color: #ffd700;
+  border: none;
+  font-size: 16px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.nav-guest-class {
+  padding: 12px 0;
+  cursor: pointer;
+  background-color: #ececec;
+  border: none;
+  font-size: 16px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.nav-guest-class img {
+  width: 20px;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.nav-btn-class:hover {
+  background-color: #dcb020;
+}
+
+/* ── Main content ── */
+.main-content {
+  margin-left: 250px;
+}
+
+/* ── Hero ── */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.65) 40%, transparent);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 60px;
+  max-width: 700px;
+}
+
+.tagline-header {
+  margin: 0 0 20px 0;
+  font-size: clamp(2rem, 5vw, 4rem);
+  color: #fff;
+  line-height: 1.1;
+}
+
+.tagline-text {
+  margin: 0;
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.6;
+  max-width: 540px;
+}
+
+/* ── Feature Boxes ── */
+.box-rows {
+  display: flex;
+  gap: 20px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+.box-div {
+  flex: 1;
+  min-width: 220px;
+  background-color: #ffd700;
+  border-radius: 12px;
+  padding: 28px 24px;
+  color: #000;
+}
+
+.box-div h2 {
+  margin: 0 0 14px 0;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.box-div p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.box-div img {
+  width: 30px;
+  margin-left: 20px;
+}
+
+/* ── Popup overlay ── */
+.popup-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 1500;
+  align-items: center;
+  justify-content: center;
+}
+
+.popup-overlay.active {
+  display: flex;
+}
+
+/* ── Popup box ── */
+.pop-up-box {
+  background-color: white;
+  border: 2px solid #ddd;
+  width: 460px;
+  max-width: 95vw;
+  border-radius: 15px;
+  padding: 30px 36px;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.pop-up-box.active {
+  display: flex;
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+/* ── Popup text ── */
+.header-popup {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0 0 6px 0;
+  text-align: center;
+}
+
+.prompt-popup {
+  font-size: 0.95rem;
+  color: #555;
+  text-align: center;
+  margin: 0 0 20px 0;
+}
+
+.prompt-to-enter {
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: left;
+  width: 100%;
+  margin: 10px 0 5px 0;
+}
+
+/* ── Input fields ── */
+.input-field {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 2px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.input-field:focus {
+  border-color: #ffd700;
+}
+
+/* ── Popup buttons (gold) ── */
+.popup-btns {
+  width: 100%;
+  padding: 14px 0;
+  margin-top: 18px;
+  background-color: #ffd700;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #000;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  display: block;
+}
+
+.popup-btns:hover {
+  background-color: #dcb020;
+}
+
+.popup-btns:active {
+  background-color: #c49d10;
+}
+
+/* ── Forgot password link ── */
+#reset-password-link {
+  font-size: 0.9rem;
+  color: #555;
+  text-align: left;
+  width: 100%;
+  margin-top: 8px;
+  display: block;
+  text-decoration: none;
+}
+
+#reset-password-link:hover {
+  color: #000;
+  text-decoration: underline;
+}
+
+/* ── Or sign in with ── */
+.option-text {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #888;
+  margin: 18px 0 10px 0;
+  width: 100%;
+}
+
+/* ── Social logos ── */
+.logo-div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.logo-div img {
+  width: 36px;
+  transition: transform 0.15s;
+}
+
+.logo-div img:hover {
+  transform: scale(1.1);
+}
+
+/* ── No account prompt ── */
+#no-acc-prompt {
+  font-size: 0.9rem;
+  color: #555;
+  margin: 6px 0 2px 0;
+  text-align: center;
+}
+
+#prompt-make-acc {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #000;
+}
+
+.create-acc-div {
+  text-align: center;
+  margin-bottom: 4px;
+}

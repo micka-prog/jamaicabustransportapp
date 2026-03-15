@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jam Transport - Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <link rel="stylesheet" href="stylesheets/dashboard.css" />
+  </head>
+  <body>
+    <!-- Sidebar -->
+    <nav class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <img src="img/logo.png" alt="Jam Transport" class="sidebar-logo" />
+        <span class="sidebar-brand">Jamaica Bus Transport App</span>
+      </div>
+
+      <ul class="sidebar-nav">
+        <li class="nav-item active" data-section="overview">
+          <span class="nav-icon">&#9632;</span>
+          <span class="nav-label">Overview</span>
+        </li>
+        <li class="nav-item" data-section="tracking">
+          <span class="nav-icon">&#9650;</span>
+          <span class="nav-label">Bus Tracking</span>
+        </li>
+        <li class="nav-item" data-section="bookings">
+          <span class="nav-icon">&#9679;</span>
+          <span class="nav-label">Bookings</span>
+        </li>
+        <li class="nav-item" data-section="payments">
+          <span class="nav-icon">&#9830;</span>
+          <span class="nav-label">Payments</span>
+        </li>
+        <li class="nav-item" data-section="notifications">
+          <span class="nav-icon">&#9670;</span>
+          <span class="nav-label">Notifications</span>
+        </li>
+      </ul>
+
+      <div class="sidebar-footer">
+        <div class="nav-item" id="logout-btn">
+          <span class="nav-icon">&#9658;</span>
+          <span class="nav-label">Logout</span>
+        </div>
+      </div>
+
+      <!-- Collapse toggle -->
+      <button class="collapse-btn" id="collapse-btn" title="Collapse sidebar">
+        &#10094;
+      </button>
+    </nav>
+
+    <!-- Main -->
+    <main class="main-content" id="main-content">
+      <!-- Top bar -->
+      <header class="dash-header">
+        <div class="dash-header-left">
+          <h1 class="dash-title">Dashboard</h1>
+          <p class="dash-subtitle">
+            Welcome back, <span id="user-name">Traveller</span>
+          </p>
+        </div>
+        <div class="dash-header-right">
+          <div class="notif-badge" id="notif-badge">
+            <span class="notif-icon">&#9670;</span>
+            <span class="notif-count">3</span>
+          </div>
+          <div class="user-avatar" id="user-avatar">JT</div>
+        </div>
+      </header>
+
+      <!-- Dashboard grid -->
+      <div class="dash-grid">
+        <!-- Quick stats row -->
+        <div class="stats-row">
+          <div class="stat-card">
+            <p class="stat-label">Next Bus</p>
+            <p class="stat-value">8 min</p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-label">Active Route</p>
+            <p class="stat-value">MBJ → KGN</p>
+          </div>
+          <div class="stat-card gold">
+            <p class="stat-label">Account Balance</p>
+            <p class="stat-value">$5,200</p>
+          </div>
+        </div>
+
+        <!-- Main two-col layout -->
+        <!-- Route tracking banner -->
+        <div class="guest-banner" id="route-banner">
+          <div class="guest-banner-left">
+            <p class="guest-banner-title" id="banner-title">No route selected</p>
+            <p class="guest-banner-sub" id="banner-sub">Go to Routes and click Track Bus to see stops on the map</p>
+          </div>
+          <a href="routes.html" class="gold-btn">Browse Routes</a>
+        </div>
+
+        <div class="dash-body">
+          <!-- Left column -->
+          <div class="dash-main">
+            <!-- Live tracking -->
+            <section class="dash-section" id="tracking-section">
+              <div class="section-header">
+                <h2 class="section-title">Live Bus Tracking</h2>
+                <span class="live-badge">&#9679; LIVE</span>
+              </div>
+              <div class="map-container" id="map"></div>
+              <div class="trip-status-bar">
+                <div class="trip-status-item">
+                  <span class="status-label">Route</span>
+                  <span class="status-value" id="status-route">—</span>
+                </div>
+                <div class="trip-status-item">
+                  <span class="status-label">Stops</span>
+                  <span class="status-value" id="status-stops">—</span>
+                </div>
+                <div class="trip-status-item">
+                  <span class="status-label">ETA</span>
+                  <span class="status-value eta">Select a route</span>
+                </div>
+                <div class="trip-status-item">
+                  <span class="status-label">Status</span>
+                  <span class="status-value live-badge" id="map-badge">&#9679; LIVE</span>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <!-- Right column -->
+          <div class="dash-side">
+            <!-- Notifications -->
+            <section class="dash-section" id="notifications-section">
+              <div class="section-header">
+                <h2 class="section-title">Notifications</h2>
+                <span class="clear-link" id="clear-notifs">Clear all</span>
+              </div>
+              <div class="notification-list" id="notification-list">
+                <p class="notif-empty" id="notif-empty">No route selected — select a route to see live notifications</p>
+              </div>
+            </section>
+
+            <!-- Account Balance -->
+            <section class="dash-section" id="payments-section">
+              <div class="section-header">
+                <h2 class="section-title">Account Balance</h2>
+                <button class="gold-btn" id="topup-btn">+ Top Up</button>
+              </div>
+              <div class="balance-display">
+                <p class="balance-amount">$5,200</p>
+                <p class="balance-label">Available Balance</p>
+              </div>
+              <div class="payment-list">
+                <div class="payment-row">
+                  <div>
+                    <p class="payment-route">MBJ → KGN</p>
+                    <p class="payment-date">Mar 12, 2026</p>
+                  </div>
+                  <span class="payment-amount debit">-$1,200</span>
+                </div>
+                <div class="payment-row">
+                  <div>
+                    <p class="payment-route">KGN → OCH</p>
+                    <p class="payment-date">Mar 10, 2026</p>
+                  </div>
+                  <span class="payment-amount debit">-$800</span>
+                </div>
+                <div class="payment-row">
+                  <div>
+                    <p class="payment-route">Top Up</p>
+                    <p class="payment-date">Mar 8, 2026</p>
+                  </div>
+                  <span class="payment-amount credit">+$5,000</span>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Top Up Popup -->
+    <div class="popup-overlay" id="topup-overlay">
+      <div class="topup-box">
+        <div class="topup-header">
+          <h2 class="topup-title">Top Up Balance</h2>
+          <button class="topup-close" id="topup-close">&times;</button>
+        </div>
+        <p class="topup-subtitle">Enter your card details to add funds</p>
+        <div class="topup-balance">
+          <p class="topup-balance-label">Current Balance</p>
+          <p class="topup-balance-amount">$5,200</p>
+        </div>
+        <label class="topup-label">Amount to Add (JMD)</label>
+        <div class="topup-amounts">
+          <button class="amount-chip" data-amount="500">$500</button>
+          <button class="amount-chip" data-amount="1000">$1,000</button>
+          <button class="amount-chip" data-amount="2000">$2,000</button>
+          <button class="amount-chip" data-amount="5000">$5,000</button>
+        </div>
+        <input class="topup-input" id="topup-amount" type="number" placeholder="Or enter custom amount" min="100" />
+        <label class="topup-label">Cardholder Name</label>
+        <input class="topup-input" id="topup-name" type="text" placeholder="Name on card" />
+        <label class="topup-label">Card Number</label>
+        <input class="topup-input" id="topup-card" type="text" placeholder="0000 0000 0000 0000" maxlength="19" />
+        <div class="topup-row">
+          <div class="topup-group">
+            <label class="topup-label">Expiry Date</label>
+            <input class="topup-input" id="topup-expiry" type="text" placeholder="MM / YY" maxlength="7" />
+          </div>
+          <div class="topup-group">
+            <label class="topup-label">CVV</label>
+            <input class="topup-input" id="topup-cvv" type="password" placeholder="&bull;&bull;&bull;" maxlength="3" />
+          </div>
+        </div>
+        <button class="topup-submit-btn" id="topup-submit">Top Up Now</button>
+        <p class="topup-secure">&#128274; Secured payment</p>
+      </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="dashboard.js"></script>
+  </body>
+</html>

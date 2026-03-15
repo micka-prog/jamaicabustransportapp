@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jam Transport - Routes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="stylesheets/dashboard.css" />
+    <link rel="stylesheet" href="stylesheets/routes.css" />
+  </head>
+  <body>
+    <!-- Sidebar -->
+    <nav class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <img src="img/logo.png" alt="Jam Transport" class="sidebar-logo" />
+        <span class="sidebar-brand">Jamaica Bus Transport App</span>
+      </div>
+      <ul class="sidebar-nav">
+        <li class="nav-item" data-page="dashboard.html">
+          <img
+            class="nav-icon"
+            src="img/icons/overview-icon.svg"
+            alt="Overview"
+          />
+          <span class="nav-label">Overview</span>
+        </li>
+        <li class="nav-item" data-page="dashboard.html">
+          <img
+            class="nav-icon"
+            src="img/icons/bus-icon.svg"
+            alt="Bus Tracking"
+          />
+          <span class="nav-label">Bus Tracking</span>
+        </li>
+        <li class="nav-item active">
+          <img
+            class="nav-icon"
+            src="img/icons/bookings-icon.svg"
+            alt="Routes"
+          />
+          <span class="nav-label">Routes</span>
+        </li>
+        <li class="nav-item" data-page="dashboard.html">
+          <img
+            class="nav-icon"
+            src="img/icons/payments-icon.svg"
+            alt="Payments"
+          />
+          <span class="nav-label">Payments</span>
+        </li>
+        <li class="nav-item" data-page="dashboard.html">
+          <img
+            class="nav-icon"
+            src="img/icons/notifications-icon.svg"
+            alt="Notifications"
+          />
+          <span class="nav-label">Notifications</span>
+        </li>
+      </ul>
+      <div class="sidebar-footer">
+        <div class="nav-item" id="logout-btn">
+          <img class="nav-icon" src="img/icons/logout-icon.svg" alt="Logout" />
+          <span class="nav-label">Logout</span>
+        </div>
+      </div>
+      <button class="collapse-btn" id="collapse-btn">&#10094;</button>
+    </nav>
+
+    <!-- Main -->
+    <main class="main-content" id="main-content">
+      <header class="dash-header">
+        <div class="dash-header-left">
+          <h1 class="dash-title">Bus Routes</h1>
+          <p class="dash-subtitle">All available routes and schedules</p>
+        </div>
+        <div class="dash-header-right">
+          <a href="dashboard.html" class="routes-btn"
+            >&#8592; Back to Dashboard</a
+          >
+          <div class="user-avatar" id="user-avatar">JT</div>
+        </div>
+      </header>
+
+      <div class="routes-page-body">
+        <!-- Search / filter bar -->
+        <div class="routes-toolbar">
+          <input
+            class="routes-search"
+            id="routes-search"
+            type="text"
+            placeholder="Search route name or number..."
+          />
+          <div class="day-filter" id="day-filter">
+            <button class="day-filter-btn active" data-day="weekdays">
+              Weekdays
+            </button>
+            <button class="day-filter-btn" data-day="saturdays">
+              Saturdays
+            </button>
+            <button class="day-filter-btn" data-day="sundays">Sundays</button>
+            <button class="day-filter-btn" data-day="public_holidays">
+              Public Holidays
+            </button>
+          </div>
+        </div>
+
+        <!-- Routes container -->
+        <div class="routes-container" id="routes-container">
+          <p class="routes-loading">Loading routes...</p>
+        </div>
+      </div>
+    </main>
+
+    <script src="routes.js"></script>
+  </body>
+</html>

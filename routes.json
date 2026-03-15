@@ -1,0 +1,6673 @@
+[
+  {
+    "route": "1",
+    "name": "Hellshire - City",
+    "depot": "Portmore",
+    "valid_from": "2026-01-07",
+    "valid_to": "2026-03-31",
+    "stops": [
+      "Hellshire",
+      "Greater Portmore",
+      "Naggo Head",
+      "Dawkins Drive",
+      "Toll Road / Marcus Garvey",
+      "City"
+    ],
+    "schedules": {
+      "weekdays": [
+        {
+          "hellshire": "05:30 AM",
+          "greater_portmore": "05:55 AM",
+          "naggo_head": "06:07 AM",
+          "dawkins": "06:22 AM",
+          "toll_road": "06:42 AM",
+          "city": "06:50 AM"
+        },
+        {
+          "hellshire": "05:45 AM",
+          "greater_portmore": "06:10 AM",
+          "naggo_head": "06:22 AM",
+          "dawkins": "06:37 AM",
+          "toll_road": "06:57 AM",
+          "city": "07:05 AM"
+        },
+        {
+          "hellshire": "07:40 AM",
+          "greater_portmore": "08:05 AM",
+          "naggo_head": "08:17 AM",
+          "dawkins": "08:32 AM",
+          "toll_road": "08:52 AM",
+          "city": "09:00 AM"
+        },
+        {
+          "hellshire": "08:00 AM",
+          "greater_portmore": "08:25 AM",
+          "naggo_head": "08:37 AM",
+          "dawkins": "08:52 AM",
+          "toll_road": "09:12 AM",
+          "city": "09:20 AM"
+        },
+        {
+          "hellshire": "02:30 PM",
+          "greater_portmore": "02:50 PM",
+          "naggo_head": "03:00 PM",
+          "dawkins": "03:10 PM",
+          "toll_road": "03:22 PM",
+          "city": "03:27 PM"
+        },
+        {
+          "hellshire": "03:00 PM",
+          "greater_portmore": "03:20 PM",
+          "naggo_head": "03:30 PM",
+          "dawkins": "03:40 PM",
+          "toll_road": "03:52 PM",
+          "city": "04:00 PM"
+        },
+        {
+          "hellshire": "04:15 PM",
+          "greater_portmore": "04:35 PM",
+          "naggo_head": "04:45 PM",
+          "dawkins": "04:55 PM",
+          "toll_road": "05:07 PM",
+          "city": "05:15 PM"
+        },
+        {
+          "hellshire": "05:00 PM",
+          "greater_portmore": "05:25 PM",
+          "naggo_head": "05:35 PM",
+          "dawkins": "05:45 PM",
+          "toll_road": "05:57 PM",
+          "city": "06:15 PM"
+        },
+        {
+          "hellshire": "06:30 PM",
+          "greater_portmore": "06:55 PM",
+          "naggo_head": "07:05 PM",
+          "dawkins": "07:15 PM",
+          "toll_road": "07:27 PM",
+          "city": "07:30 PM"
+        }
+      ],
+      "saturdays": [
+        {
+          "hellshire": "06:15 AM",
+          "greater_portmore": "06:30 AM",
+          "naggo_head": "06:46 AM",
+          "dawkins": "06:15 AM",
+          "toll_road": "07:15 AM",
+          "city": "07:27 AM"
+        },
+        {
+          "hellshire": "07:20 AM",
+          "greater_portmore": "07:35 AM",
+          "naggo_head": "07:51 AM",
+          "dawkins": "07:49 AM",
+          "toll_road": "08:20 AM",
+          "city": "08:32 AM"
+        },
+        {
+          "hellshire": "08:25 AM",
+          "greater_portmore": "08:40 AM",
+          "naggo_head": "08:56 AM",
+          "dawkins": "08:30 AM",
+          "toll_road": "09:26 AM",
+          "city": "09:38 AM"
+        },
+        {
+          "hellshire": "09:30 AM",
+          "greater_portmore": "09:45 AM",
+          "naggo_head": "10:01 AM",
+          "dawkins": "09:53 AM",
+          "toll_road": "10:31 AM",
+          "city": "10:43 AM"
+        },
+        {
+          "hellshire": "10:35 AM",
+          "greater_portmore": "10:50 AM",
+          "naggo_head": "11:06 AM",
+          "dawkins": "10:45 AM",
+          "toll_road": "11:36 AM",
+          "city": "11:51 AM"
+        },
+        {
+          "hellshire": "11:45 AM",
+          "greater_portmore": "12:00 PM",
+          "naggo_head": "12:16 PM",
+          "dawkins": "11:53 AM",
+          "toll_road": "12:46 PM",
+          "city": "01:01 PM"
+        },
+        {
+          "hellshire": "12:55 PM",
+          "greater_portmore": "01:10 PM",
+          "naggo_head": "01:26 PM",
+          "dawkins": "12:45 PM",
+          "toll_road": "01:52 PM",
+          "city": "02:07 PM"
+        },
+        {
+          "hellshire": "02:05 PM",
+          "greater_portmore": "02:20 PM",
+          "naggo_head": "02:36 PM",
+          "dawkins": "01:49 PM",
+          "toll_road": "03:04 PM",
+          "city": "03:19 PM"
+        },
+        {
+          "hellshire": "03:15 PM",
+          "greater_portmore": "03:30 PM",
+          "naggo_head": "03:46 PM",
+          "dawkins": "02:45 PM",
+          "toll_road": "04:10 PM",
+          "city": "04:25 PM"
+        },
+        {
+          "hellshire": "04:25 PM",
+          "greater_portmore": "04:40 PM",
+          "naggo_head": "04:58 PM",
+          "dawkins": "03:54 PM",
+          "toll_road": "05:22 PM",
+          "city": "05:37 PM"
+        },
+        {
+          "hellshire": "05:35 PM",
+          "greater_portmore": "05:50 PM",
+          "naggo_head": "06:08 PM",
+          "dawkins": "04:45 PM",
+          "toll_road": "06:32 PM",
+          "city": "06:47 PM"
+        },
+        {
+          "hellshire": "06:45 PM",
+          "greater_portmore": "07:00 PM",
+          "naggo_head": "07:18 PM",
+          "dawkins": "05:51 PM",
+          "toll_road": "07:42 PM",
+          "city": "08:00 PM"
+        }
+      ],
+      "sundays": [
+        {
+          "hellshire": "06:45 AM",
+          "greater_portmore": "07:10 AM",
+          "naggo_head": "07:20 AM",
+          "dawkins": "07:40 AM",
+          "toll_road": "07:40 AM",
+          "city": "07:48 AM"
+        },
+        {
+          "hellshire": "08:50 AM",
+          "greater_portmore": "09:15 AM",
+          "naggo_head": "09:25 AM",
+          "dawkins": "09:45 AM",
+          "toll_road": "09:45 AM",
+          "city": "09:55 AM"
+        },
+        {
+          "hellshire": "10:55 AM",
+          "greater_portmore": "11:17 AM",
+          "naggo_head": "11:27 AM",
+          "dawkins": "11:47 AM",
+          "toll_road": "11:47 AM",
+          "city": "12:00 PM"
+        },
+        {
+          "hellshire": "01:00 PM",
+          "greater_portmore": "01:22 PM",
+          "naggo_head": "01:32 PM",
+          "dawkins": "01:52 PM",
+          "toll_road": "01:52 PM",
+          "city": "02:05 PM"
+        },
+        {
+          "hellshire": "03:05 PM",
+          "greater_portmore": "03:27 PM",
+          "naggo_head": "03:37 PM",
+          "dawkins": "03:57 PM",
+          "toll_road": "03:57 PM",
+          "city": "04:10 PM"
+        },
+        {
+          "hellshire": "05:10 PM",
+          "greater_portmore": "05:32 PM",
+          "naggo_head": "05:42 PM",
+          "dawkins": "06:02 PM",
+          "toll_road": "06:02 PM",
+          "city": "06:30 PM"
+        }
+      ],
+      "public_holidays": [
+        {
+          "hellshire": "06:45 AM",
+          "greater_portmore": "07:10 AM",
+          "naggo_head": "07:20 AM",
+          "dawkins": "07:40 AM",
+          "toll_road": "07:40 AM",
+          "city": "07:48 AM"
+        },
+        {
+          "hellshire": "08:50 AM",
+          "greater_portmore": "09:15 AM",
+          "naggo_head": "09:25 AM",
+          "dawkins": "09:45 AM",
+          "toll_road": "09:45 AM",
+          "city": "09:55 AM"
+        },
+        {
+          "hellshire": "10:55 AM",
+          "greater_portmore": "11:17 AM",
+          "naggo_head": "11:27 AM",
+          "dawkins": "11:47 AM",
+          "toll_road": "11:47 AM",
+          "city": "12:00 PM"
+        },
+        {
+          "hellshire": "01:00 PM",
+          "greater_portmore": "01:22 PM",
+          "naggo_head": "01:32 PM",
+          "dawkins": "01:52 PM",
+          "toll_road": "01:52 PM",
+          "city": "02:05 PM"
+        },
+        {
+          "hellshire": "03:05 PM",
+          "greater_portmore": "03:27 PM",
+          "naggo_head": "03:37 PM",
+          "dawkins": "03:57 PM",
+          "toll_road": "03:57 PM",
+          "city": "04:10 PM"
+        },
+        {
+          "hellshire": "05:10 PM",
+          "greater_portmore": "05:32 PM",
+          "naggo_head": "05:42 PM",
+          "dawkins": "06:02 PM",
+          "toll_road": "06:02 PM",
+          "city": "06:30 PM"
+        }
+      ]
+    },
+    "stop_coords": [
+      {
+        "name": "Hellshire",
+        "coords": [
+          17.9156,
+          -76.9897
+        ]
+      },
+      {
+        "name": "Greater Portmore",
+        "coords": [
+          17.9441,
+          -76.9539
+        ]
+      },
+      {
+        "name": "Naggo Head",
+        "coords": [
+          17.9502,
+          -76.9468
+        ]
+      },
+      {
+        "name": "Dawkins Drive",
+        "coords": [
+          17.9571,
+          -76.9401
+        ]
+      },
+      {
+        "name": "Toll Road / Marcus Garvey",
+        "coords": [
+          17.968,
+          -76.9012
+        ]
+      },
+      {
+        "name": "City",
+        "coords": [
+          17.9971,
+          -76.7936
+        ]
+      }
+    ]
+  },
+  {
+    "route": "1A",
+    "name": "Hellshire - Half-Way-Tree",
+    "depot": "Portmore",
+    "valid_from": "2026-01-07",
+    "valid_to": "2026-03-31",
+    "stops": [
+      "Hellshire",
+      "Greater Portmore",
+      "Naggo Head",
+      "Dawkins Drive",
+      "Three Miles",
+      "Half-Way-Tree"
+    ],
+    "schedules": {
+      "weekdays": [
+        {
+          "hellshire": "05:15 AM",
+          "greater_portmore": "05:40 AM",
+          "naggo_head": "05:50 AM",
+          "dawkins": "06:05 AM",
+          "three_miles": "06:25 AM",
+          "hwt": "06:33 AM"
+        },
+        {
+          "hellshire": "06:00 AM",
+          "greater_portmore": "06:25 AM",
+          "naggo_head": "06:37 AM",
+          "dawkins": "06:52 AM",
+          "three_miles": "07:12 AM",
+          "hwt": "07:20 AM"
+        },
+        {
+          "hellshire": "06:45 AM",
+          "greater_portmore": "07:10 AM",
+          "naggo_head": "07:22 AM",
+          "dawkins": "07:37 AM",
+          "three_miles": "07:57 AM",
+          "hwt": "08:05 AM"
+        },
+        {
+          "hellshire": "07:25 AM",
+          "greater_portmore": "07:50 AM",
+          "naggo_head": "08:02 AM",
+          "dawkins": "08:17 AM",
+          "three_miles": "08:37 AM",
+          "hwt": "08:45 AM"
+        },
+        {
+          "hellshire": "08:15 AM",
+          "greater_portmore": "08:40 AM",
+          "naggo_head": "08:52 AM",
+          "dawkins": "09:07 AM",
+          "three_miles": "09:27 AM",
+          "hwt": "09:35 AM"
+        },
+        {
+          "hellshire": "09:00 AM",
+          "greater_portmore": "09:25 AM",
+          "naggo_head": "09:35 AM",
+          "dawkins": "09:45 AM",
+          "three_miles": "09:57 AM",
+          "hwt": "10:05 AM"
+        },
+        {
+          "hellshire": "10:30 AM",
+          "greater_portmore": "10:50 AM",
+          "naggo_head": "11:00 AM",
+          "dawkins": "",
+          "three_miles": "",
+          "hwt": "11:20 AM"
+        },
+        {
+          "hellshire": "11:30 AM",
+          "greater_portmore": "11:50 AM",
+          "naggo_head": "12:00 PM",
+          "dawkins": "",
+          "three_miles": "",
+          "hwt": "12:20 PM"
+        },
+        {
+          "hellshire": "12:30 PM",
+          "greater_portmore": "12:50 PM",
+          "naggo_head": "01:00 PM",
+          "dawkins": "",
+          "three_miles": "",
+          "hwt": "01:20 PM"
+        },
+        {
+          "hellshire": "01:30 PM",
+          "greater_portmore": "01:50 PM",
+          "naggo_head": "02:00 PM",
+          "dawkins": "",
+          "three_miles": "",
+          "hwt": "02:20 PM"
+        },
+        {
+          "hellshire": "02:45 PM",
+          "greater_portmore": "03:05 PM",
+          "naggo_head": "03:15 PM",
+          "dawkins": "03:25 PM",
+          "three_miles": "03:37 PM",
+          "hwt": "03:50 PM"
+        },
+        {
+          "hellshire": "03:15 PM",
+          "greater_portmore": "03:35 PM",
+          "naggo_head": "03:45 PM",
+          "dawkins": "03:55 PM",
+          "three_miles": "04:07 PM",
+          "hwt": "04:20 PM"
+        },
+        {
+          "hellshire": "03:45 PM",
+          "greater_portmore": "04:05 PM",
+          "naggo_head": "04:15 PM",
+          "dawkins": "04:25 PM",
+          "three_miles": "04:37 PM",
+          "hwt": "04:50 PM"
+        },
+        {
+          "hellshire": "04:50 PM",
+          "greater_portmore": "05:15 PM",
+          "naggo_head": "05:25 PM",
+          "dawkins": "05:35 PM",
+          "three_miles": "05:47 PM",
+          "hwt": "06:10 PM"
+        },
+        {
+          "hellshire": "05:45 PM",
+          "greater_portmore": "06:10 PM",
+          "naggo_head": "06:20 PM",
+          "dawkins": "06:30 PM",
+          "three_miles": "06:42 PM",
+          "hwt": "06:50 PM"
+        },
+        {
+          "hellshire": "06:15 PM",
+          "greater_portmore": "06:40 PM",
+          "naggo_head": "06:50 PM",
+          "dawkins": "07:00 PM",
+          "three_miles": "07:12 PM",
+          "hwt": "07:30 PM"
+        }
+      ],
+      "saturdays": [
+        {
+          "hellshire": "07:00 AM",
+          "greater_portmore": "07:15 AM",
+          "naggo_head": "07:31 AM",
+          "dawkins": "07:50 AM",
+          "three_miles": "08:00 AM",
+          "hwt": "08:12 AM"
+        },
+        {
+          "hellshire": "09:20 AM",
+          "greater_portmore": "09:41 AM",
+          "naggo_head": "09:47 AM",
+          "dawkins": "10:10 AM",
+          "three_miles": "10:10 AM",
+          "hwt": "10:22 AM"
+        },
+        {
+          "hellshire": "11:30 AM",
+          "greater_portmore": "11:51 AM",
+          "naggo_head": "11:57 AM",
+          "dawkins": "12:20 PM",
+          "three_miles": "12:20 PM",
+          "hwt": "12:35 PM"
+        },
+        {
+          "hellshire": "01:50 PM",
+          "greater_portmore": "02:11 PM",
+          "naggo_head": "02:18 PM",
+          "dawkins": "03:40 PM",
+          "three_miles": "02:47 PM",
+          "hwt": "02:59 PM"
+        },
+        {
+          "hellshire": "04:15 PM",
+          "greater_portmore": "04:36 PM",
+          "naggo_head": "04:46 PM",
+          "dawkins": "05:50 PM",
+          "three_miles": "05:05 PM",
+          "hwt": "05:20 PM"
+        },
+        {
+          "hellshire": "06:40 PM",
+          "greater_portmore": "07:01 PM",
+          "naggo_head": "07:11 PM",
+          "dawkins": "08:02 PM",
+          "three_miles": "07:40 PM",
+          "hwt": "08:00 PM"
+        }
+      ],
+      "sundays": [
+        {
+          "hellshire": "06:45 AM",
+          "greater_portmore": "07:10 AM",
+          "naggo_head": "07:20 AM",
+          "dawkins": "07:30 AM",
+          "three_miles": "07:40 AM",
+          "hwt": "07:47 AM"
+        },
+        {
+          "hellshire": "08:50 AM",
+          "greater_portmore": "09:15 AM",
+          "naggo_head": "09:25 AM",
+          "dawkins": "09:45 AM",
+          "three_miles": "09:43 AM",
+          "hwt": "09:50 AM"
+        },
+        {
+          "hellshire": "10:55 AM",
+          "greater_portmore": "11:17 AM",
+          "naggo_head": "11:27 AM",
+          "dawkins": "11:39 AM",
+          "three_miles": "11:45 AM",
+          "hwt": "11:52 AM"
+        },
+        {
+          "hellshire": "01:00 PM",
+          "greater_portmore": "01:22 PM",
+          "naggo_head": "01:32 PM",
+          "dawkins": "01:39 PM",
+          "three_miles": "01:50 PM",
+          "hwt": "02:00 PM"
+        },
+        {
+          "hellshire": "03:00 PM",
+          "greater_portmore": "03:22 PM",
+          "naggo_head": "03:32 PM",
+          "dawkins": "03:39 PM",
+          "three_miles": "03:50 PM",
+          "hwt": "04:00 PM"
+        },
+        {
+          "hellshire": "05:00 PM",
+          "greater_portmore": "05:22 PM",
+          "naggo_head": "05:32 PM",
+          "dawkins": "05:39 PM",
+          "three_miles": "05:50 PM",
+          "hwt": "06:00 PM"
+        }
+      ],
+      "public_holidays": [
+        {
+          "hellshire": "06:45 AM",
+          "greater_portmore": "07:10 AM",
+          "naggo_head": "07:20 AM",
+          "dawkins": "07:30 AM",
+          "three_miles": "07:40 AM",
+          "hwt": "07:47 AM"
+        },
+        {
+          "hellshire": "08:50 AM",
+          "greater_portmore": "09:15 AM",
+          "naggo_head": "09:25 AM",
+          "dawkins": "09:45 AM",
+          "three_miles": "09:43 AM",
+          "hwt": "09:50 AM"
+        },
+        {
+          "hellshire": "10:55 AM",
+          "greater_portmore": "11:17 AM",
+          "naggo_head": "11:27 AM",
+          "dawkins": "11:39 AM",
+          "three_miles": "11:45 AM",
+          "hwt": "11:52 AM"
+        },
+        {
+          "hellshire": "01:00 PM",
+          "greater_portmore": "01:22 PM",
+          "naggo_head": "01:32 PM",
+          "dawkins": "01:39 PM",
+          "three_miles": "01:50 PM",
+          "hwt": "02:00 PM"
+        },
+        {
+          "hellshire": "03:00 PM",
+          "greater_portmore": "03:22 PM",
+          "naggo_head": "03:32 PM",
+          "dawkins": "03:39 PM",
+          "three_miles": "03:50 PM",
+          "hwt": "04:00 PM"
+        },
+        {
+          "hellshire": "05:00 PM",
+          "greater_portmore": "05:22 PM",
+          "naggo_head": "05:32 PM",
+          "dawkins": "05:39 PM",
+          "three_miles": "05:50 PM",
+          "hwt": "06:00 PM"
+        }
+      ]
+    },
+    "stop_coords": [
+      {
+        "name": "Hellshire",
+        "coords": [
+          17.9156,
+          -76.9897
+        ]
+      },
+      {
+        "name": "Greater Portmore",
+        "coords": [
+          17.9441,
+          -76.9539
+        ]
+      },
+      {
+        "name": "Naggo Head",
+        "coords": [
+          17.9502,
+          -76.9468
+        ]
+      },
+      {
+        "name": "Dawkins Drive",
+        "coords": [
+          17.9571,
+          -76.9401
+        ]
+      },
+      {
+        "name": "Three Miles",
+        "coords": [
+          17.998,
+          -76.8301
+        ]
+      },
+      {
+        "name": "Half-Way-Tree",
+        "coords": [
+          18.012,
+          -76.7958
+        ]
+      }
+    ]
+  },
+  {
+    "route": "3",
+    "name": "Christian Gardens - City",
+    "depot": "Portmore",
+    "valid_from": "2026-01-07",
+    "valid_to": "2026-03-31",
+    "stops": [
+      "Christian Gardens",
+      "Waterford",
+      "Dawkins Drive",
+      "Toll Road / Marcus Garvey",
+      "City"
+    ],
+    "schedules": {
+      "weekdays": [
+        {
+          "christian_gardens": "05:00 AM",
+          "waterford": "05:10 AM",
+          "dawkins": "05:15 AM",
+          "toll_road": "05:25 AM",
+          "city": "05:33 AM"
+        },
+        {
+          "christian_gardens": "05:20 AM",
+          "waterford": "05:25 AM",
+          "dawkins": "05:30 AM",
+          "toll_road": "05:40 AM",
+          "city": "05:48 AM"
+        },
+        {
+          "christian_gardens": "05:40 AM",
+          "waterford": "05:50 AM",
+          "dawkins": "05:55 AM",
+          "toll_road": "06:05 AM",
+          "city": "06:20 AM"
+        },
+        {
+          "christian_gardens": "06:00 AM",
+          "waterford": "06:10 AM",
+          "dawkins": "06:25 AM",
+          "toll_road": "06:35 AM",
+          "city": "06:50 AM"
+        },
+        {
+          "christian_gardens": "06:10 AM",
+          "waterford": "06:25 AM",
+          "dawkins": "06:40 AM",
+          "toll_road": "06:50 AM",
+          "city": "07:05 AM"
+        },
+        {
+          "christian_gardens": "06:35 AM",
+          "waterford": "06:45 AM",
+          "dawkins": "07:00 AM",
+          "toll_road": "07:10 AM",
+          "city": "07:25 AM"
+        },
+        {
+          "christian_gardens": "07:15 AM",
+          "waterford": "07:30 AM",
+          "dawkins": "07:45 AM",
+          "toll_road": "07:55 AM",
+          "city": "08:10 AM"
+        },
+        {
+          "christian_gardens": "07:40 AM",
+          "waterford": "07:55 AM",
+          "dawkins": "08:10 AM",
+          "toll_road": "08:20 AM",
+          "city": "08:32 AM"
+        },
+        {
+          "christian_gardens": "08:00 AM",
+          "waterford": "08:15 AM",
+          "dawkins": "08:30 AM",
+          "toll_road": "08:40 AM",
+          "city": "08:55 AM"
+        },
+        {
+          "christian_gardens": "08:25 AM",
+          "waterford": "08:40 AM",
+          "dawkins": "08:55 AM",
+          "toll_road": "09:05 AM",
+          "city": "09:20 AM"
+        },
+        {
+          "christian_gardens": "09:05 AM",
+          "waterford": "09:20 AM",
+          "dawkins": "09:35 AM",
+          "toll_road": "09:45 AM",
+          "city": "10:00 AM"
+        },
+        {
+          "christian_gardens": "09:25 AM",
+          "waterford": "09:40 AM",
+          "dawkins": "09:55 AM",
+          "toll_road": "10:05 AM",
+          "city": "10:20 AM"
+        },
+        {
+          "christian_gardens": "09:55 AM",
+          "waterford": "10:10 AM",
+          "dawkins": "10:25 AM",
+          "toll_road": "10:35 AM",
+          "city": "10:50 AM"
+        },
+        {
+          "christian_gardens": "10:25 AM",
+          "waterford": "10:40 AM",
+          "dawkins": "10:55 AM",
+          "toll_road": "11:05 AM",
+          "city": "11:20 AM"
+        },
+        {
+          "christian_gardens": "11:00 AM",
+          "waterford": "11:15 AM",
+          "dawkins": "11:30 AM",
+          "toll_road": "11:40 AM",
+          "city": "11:55 AM"
+        },
+        {
+          "christian_gardens": "11:30 AM",
+          "waterford": "11:45 AM",
+          "dawkins": "12:00 PM",
+          "toll_road": "12:10 PM",
+          "city": "12:25 PM"
+        },
+        {
+          "christian_gardens": "12:40 PM",
+          "waterford": "12:55 PM",
+          "dawkins": "01:10 PM",
+          "toll_road": "01:20 PM",
+          "city": "01:35 PM"
+        },
+        {
+          "christian_gardens": "01:05 PM",
+          "waterford": "01:20 PM",
+          "dawkins": "01:35 PM",
+          "toll_road": "01:45 PM",
+          "city": "02:00 PM"
+        },
+        {
+          "christian_gardens": "01:35 PM",
+          "waterford": "01:50 PM",
+          "dawkins": "02:05 PM",
+          "toll_road": "02:15 PM",
+          "city": "02:35 PM"
+        },
+        {
+          "christian_gardens": "02:20 PM",
+          "waterford": "02:35 PM",
+          "dawkins": "02:50 PM",
+          "toll_road": "03:05 PM",
+          "city": "03:25 PM"
+        },
+        {
+          "christian_gardens": "02:30 PM",
+          "waterford": "02:45 PM",
+          "dawkins": "03:00 PM",
+          "toll_road": "03:15 PM",
+          "city": "03:35 PM"
+        },
+        {
+          "christian_gardens": "03:00 PM",
+          "waterford": "03:15 PM",
+          "dawkins": "03:30 PM",
+          "toll_road": "03:45 PM",
+          "city": "04:05 PM"
+        },
+        {
+          "christian_gardens": "03:40 PM",
+          "waterford": "03:55 PM",
+          "dawkins": "04:10 PM",
+          "toll_road": "04:25 PM",
+          "city": "04:45 PM"
+        },
+        {
+          "christian_gardens": "04:30 PM",
+          "waterford": "04:50 PM",
+          "dawkins": "05:05 PM",
+          "toll_road": "05:20 PM",
+          "city": "05:40 PM"
+        },
+        {
+          "christian_gardens": "04:50 PM",
+          "waterford": "05:10 PM",
+          "dawkins": "05:25 PM",
+          "toll_road": "05:40 PM",
+          "city": "06:00 PM"
+        },
+        {
+          "christian_gardens": "05:20 PM",
+          "waterford": "05:40 PM",
+          "dawkins": "05:55 PM",
+          "toll_road": "06:10 PM",
+          "city": "06:30 PM"
+        },
+        {
+          "christian_gardens": "06:00 PM",
+          "waterford": "06:20 PM",
+          "dawkins": "06:35 PM",
+          "toll_road": "06:50 PM",
+          "city": "07:10 PM"
+        },
+        {
+          "christian_gardens": "06:50 PM",
+          "waterford": "07:10 PM",
+          "dawkins": "07:25 PM",
+          "toll_road": "07:40 PM",
+          "city": "08:00 PM"
+        },
+        {
+          "christian_gardens": "07:20 PM",
+          "waterford": "07:40 PM",
+          "dawkins": "07:55 PM",
+          "toll_road": "08:10 PM",
+          "city": "08:30 PM"
+        },
+        {
+          "christian_gardens": "07:50 PM",
+          "waterford": "08:05 PM",
+          "dawkins": "08:20 PM",
+          "toll_road": "08:35 PM",
+          "city": "08:55 PM"
+        },
+        {
+          "christian_gardens": "08:20 PM",
+          "waterford": "08:35 PM",
+          "dawkins": "08:50 PM",
+          "toll_road": "09:05 PM",
+          "city": "09:25 PM"
+        },
+        {
+          "christian_gardens": "09:15 PM",
+          "waterford": "09:30 PM",
+          "dawkins": "09:45 PM",
+          "toll_road": "10:00 PM",
+          "city": "10:20 PM"
+        }
+      ],
+      "saturdays": [
+        {
+          "christian_gardens": "04:45 AM",
+          "waterford": "04:50 AM",
+          "dawkins": "04:55 AM",
+          "toll_road": "05:09 AM",
+          "city": "05:20 AM"
+        },
+        {
+          "christian_gardens": "05:10 AM",
+          "waterford": "05:15 AM",
+          "dawkins": "05:20 AM",
+          "toll_road": "05:37 AM",
+          "city": "05:50 AM"
+        },
+        {
+          "christian_gardens": "05:30 AM",
+          "waterford": "05:35 AM",
+          "dawkins": "05:45 AM",
+          "toll_road": "06:05 AM",
+          "city": "06:15 AM"
+        },
+        {
+          "christian_gardens": "05:50 AM",
+          "waterford": "05:55 AM",
+          "dawkins": "06:05 AM",
+          "toll_road": "06:25 AM",
+          "city": "06:35 AM"
+        },
+        {
+          "christian_gardens": "06:15 AM",
+          "waterford": "06:20 AM",
+          "dawkins": "06:30 AM",
+          "toll_road": "06:50 AM",
+          "city": "07:00 AM"
+        },
+        {
+          "christian_gardens": "06:40 AM",
+          "waterford": "06:45 AM",
+          "dawkins": "06:55 AM",
+          "toll_road": "07:15 AM",
+          "city": "07:25 AM"
+        },
+        {
+          "christian_gardens": "07:05 AM",
+          "waterford": "07:10 AM",
+          "dawkins": "07:20 AM",
+          "toll_road": "07:40 AM",
+          "city": "07:50 AM"
+        },
+        {
+          "christian_gardens": "07:30 AM",
+          "waterford": "07:35 AM",
+          "dawkins": "07:45 AM",
+          "toll_road": "08:05 AM",
+          "city": "08:15 AM"
+        },
+        {
+          "christian_gardens": "07:55 AM",
+          "waterford": "08:00 AM",
+          "dawkins": "08:10 AM",
+          "toll_road": "08:30 AM",
+          "city": "08:40 AM"
+        },
+        {
+          "christian_gardens": "08:20 AM",
+          "waterford": "08:25 AM",
+          "dawkins": "08:35 AM",
+          "toll_road": "08:55 AM",
+          "city": "09:05 AM"
+        },
+        {
+          "christian_gardens": "08:45 AM",
+          "waterford": "08:50 AM",
+          "dawkins": "09:00 AM",
+          "toll_road": "09:20 AM",
+          "city": "09:30 AM"
+        },
+        {
+          "christian_gardens": "09:10 AM",
+          "waterford": "09:15 AM",
+          "dawkins": "09:25 AM",
+          "toll_road": "09:45 AM",
+          "city": "09:55 AM"
+        },
+        {
+          "christian_gardens": "09:35 AM",
+          "waterford": "09:40 AM",
+          "dawkins": "09:50 AM",
+          "toll_road": "10:10 AM",
+          "city": "10:20 AM"
+        },
+        {
+          "christian_gardens": "09:45 AM",
+          "waterford": "09:50 AM",
+          "dawkins": "10:00 AM",
+          "toll_road": "10:20 AM",
+          "city": "10:30 AM"
+        },
+        {
+          "christian_gardens": "10:00 AM",
+          "waterford": "10:05 AM",
+          "dawkins": "10:15 AM",
+          "toll_road": "10:35 AM",
+          "city": "10:45 AM"
+        },
+        {
+          "christian_gardens": "10:25 AM",
+          "waterford": "10:30 AM",
+          "dawkins": "10:40 AM",
+          "toll_road": "11:00 AM",
+          "city": "11:10 AM"
+        },
+        {
+          "christian_gardens": "10:50 AM",
+          "waterford": "10:55 AM",
+          "dawkins": "11:05 AM",
+          "toll_road": "11:25 AM",
+          "city": "11:35 AM"
+        },
+        {
+          "christian_gardens": "11:05 AM",
+          "waterford": "11:10 AM",
+          "dawkins": "11:20 AM",
+          "toll_road": "11:40 AM",
+          "city": "11:50 AM"
+        },
+        {
+          "christian_gardens": "11:25 AM",
+          "waterford": "11:30 AM",
+          "dawkins": "11:40 AM",
+          "toll_road": "12:00 PM",
+          "city": "12:10 PM"
+        },
+        {
+          "christian_gardens": "11:45 AM",
+          "waterford": "11:50 AM",
+          "dawkins": "12:00 PM",
+          "toll_road": "12:20 PM",
+          "city": "12:30 PM"
+        },
+        {
+          "christian_gardens": "12:30 PM",
+          "waterford": "12:35 PM",
+          "dawkins": "12:45 PM",
+          "toll_road": "01:05 PM",
+          "city": "01:15 PM"
+        },
+        {
+          "christian_gardens": "12:55 PM",
+          "waterford": "01:00 PM",
+          "dawkins": "01:10 PM",
+          "toll_road": "01:30 PM",
+          "city": "01:40 PM"
+        },
+        {
+          "christian_gardens": "01:20 PM",
+          "waterford": "01:25 PM",
+          "dawkins": "01:35 PM",
+          "toll_road": "01:55 PM",
+          "city": "02:05 PM"
+        },
+        {
+          "christian_gardens": "01:40 PM",
+          "waterford": "01:45 PM",
+          "dawkins": "01:55 PM",
+          "toll_road": "02:15 PM",
+          "city": "02:25 PM"
+        },
+        {
+          "christian_gardens": "02:05 PM",
+          "waterford": "02:10 PM",
+          "dawkins": "02:20 PM",
+          "toll_road": "02:40 PM",
+          "city": "02:50 PM"
+        },
+        {
+          "christian_gardens": "02:25 PM",
+          "waterford": "02:30 PM",
+          "dawkins": "02:40 PM",
+          "toll_road": "03:00 PM",
+          "city": "03:10 PM"
+        },
+        {
+          "christian_gardens": "02:50 PM",
+          "waterford": "02:55 PM",
+          "dawkins": "03:05 PM",
+          "toll_road": "03:25 PM",
+          "city": "03:35 PM"
+        },
+        {
+          "christian_gardens": "03:10 PM",
+          "waterford": "03:15 PM",
+          "dawkins": "03:25 PM",
+          "toll_road": "03:45 PM",
+          "city": "03:55 PM"
+        },
+        {
+          "christian_gardens": "03:30 PM",
+          "waterford": "03:35 PM",
+          "dawkins": "03:45 PM",
+          "toll_road": "04:05 PM",
+          "city": "04:15 PM"
+        },
+        {
+          "christian_gardens": "03:50 PM",
+          "waterford": "03:55 PM",
+          "dawkins": "04:05 PM",
+          "toll_road": "04:25 PM",
+          "city": "04:35 PM"
+        },
+        {
+          "christian_gardens": "04:10 PM",
+          "waterford": "04:15 PM",
+          "dawkins": "04:25 PM",
+          "toll_road": "04:45 PM",
+          "city": "04:55 PM"
+        },
+        {
+          "christian_gardens": "04:30 PM",
+          "waterford": "04:35 PM",
+          "dawkins": "04:45 PM",
+          "toll_road": "05:05 PM",
+          "city": "05:15 PM"
+        },
+        {
+          "christian_gardens": "04:50 PM",
+          "waterford": "04:55 PM",
+          "dawkins": "05:05 PM",
+          "toll_road": "05:25 PM",
+          "city": "05:35 PM"
+        },
+        {
+          "christian_gardens": "05:10 PM",
+          "waterford": "05:15 PM",
+          "dawkins": "05:25 PM",
+          "toll_road": "05:45 PM",
+          "city": "05:55 PM"
+        },
+        {
+          "christian_gardens": "05:30 PM",
+          "waterford": "05:35 PM",
+          "dawkins": "05:45 PM",
+          "toll_road": "06:05 PM",
+          "city": "06:15 PM"
+        },
+        {
+          "christian_gardens": "05:50 PM",
+          "waterford": "05:55 PM",
+          "dawkins": "06:05 PM",
+          "toll_road": "06:25 PM",
+          "city": "06:35 PM"
+        },
+        {
+          "christian_gardens": "06:10 PM",
+          "waterford": "06:15 PM",
+          "dawkins": "06:25 PM",
+          "toll_road": "06:45 PM",
+          "city": "06:55 PM"
+        },
+        {
+          "christian_gardens": "06:30 PM",
+          "waterford": "06:35 PM",
+          "dawkins": "06:45 PM",
+          "toll_road": "07:05 PM",
+          "city": "07:15 PM"
+        },
+        {
+          "christian_gardens": "06:45 PM",
+          "waterford": "06:50 PM",
+          "dawkins": "07:00 PM",
+          "toll_road": "07:20 PM",
+          "city": "07:30 PM"
+        },
+        {
+          "christian_gardens": "07:10 PM",
+          "waterford": "07:15 PM",
+          "dawkins": "07:25 PM",
+          "toll_road": "07:45 PM",
+          "city": "07:55 PM"
+        },
+        {
+          "christian_gardens": "07:30 PM",
+          "waterford": "07:35 PM",
+          "dawkins": "07:45 PM",
+          "toll_road": "08:05 PM",
+          "city": "08:15 PM"
+        },
+        {
+          "christian_gardens": "07:50 PM",
+          "waterford": "07:55 PM",
+          "dawkins": "08:05 PM",
+          "toll_road": "08:20 PM",
+          "city": "08:30 PM"
+        },
+        {
+          "christian_gardens": "08:10 PM",
+          "waterford": "08:15 PM",
+          "dawkins": "08:25 PM",
+          "toll_road": "08:40 PM",
+          "city": "08:50 PM"
+        },
+        {
+          "christian_gardens": "08:30 PM",
+          "waterford": "08:35 PM",
+          "dawkins": "08:45 PM",
+          "toll_road": "09:00 PM",
+          "city": "09:10 PM"
+        },
+        {
+          "christian_gardens": "08:50 PM",
+          "waterford": "08:55 PM",
+          "dawkins": "09:05 PM",
+          "toll_road": "09:20 PM",
+          "city": "09:30 PM"
+        }
+      ],
+      "sundays": [
+        {
+          "christian_gardens": "05:40 AM",
+          "waterford": "05:55 AM",
+          "dawkins": "06:02 AM",
+          "toll_road": "06:12 AM",
+          "city": "06:22 AM"
+        },
+        {
+          "christian_gardens": "06:15 AM",
+          "waterford": "06:30 AM",
+          "dawkins": "06:37 AM",
+          "toll_road": "06:47 AM",
+          "city": "06:57 AM"
+        },
+        {
+          "christian_gardens": "06:50 AM",
+          "waterford": "07:05 AM",
+          "dawkins": "07:12 AM",
+          "toll_road": "07:22 AM",
+          "city": "07:32 AM"
+        },
+        {
+          "christian_gardens": "07:25 AM",
+          "waterford": "07:40 AM",
+          "dawkins": "07:47 AM",
+          "toll_road": "07:57 AM",
+          "city": "08:07 AM"
+        },
+        {
+          "christian_gardens": "08:00 AM",
+          "waterford": "08:15 AM",
+          "dawkins": "08:22 AM",
+          "toll_road": "08:32 AM",
+          "city": "08:42 AM"
+        },
+        {
+          "christian_gardens": "08:35 AM",
+          "waterford": "08:50 AM",
+          "dawkins": "08:57 AM",
+          "toll_road": "09:07 AM",
+          "city": "09:16 AM"
+        },
+        {
+          "christian_gardens": "09:10 AM",
+          "waterford": "09:25 AM",
+          "dawkins": "09:32 AM",
+          "toll_road": "09:42 AM",
+          "city": "09:51 AM"
+        },
+        {
+          "christian_gardens": "09:45 AM",
+          "waterford": "10:00 AM",
+          "dawkins": "10:07 AM",
+          "toll_road": "10:17 AM",
+          "city": "10:26 AM"
+        },
+        {
+          "christian_gardens": "10:20 AM",
+          "waterford": "10:35 AM",
+          "dawkins": "10:42 AM",
+          "toll_road": "10:52 AM",
+          "city": "11:01 AM"
+        },
+        {
+          "christian_gardens": "10:55 AM",
+          "waterford": "11:10 AM",
+          "dawkins": "11:17 AM",
+          "toll_road": "11:27 AM",
+          "city": "11:36 AM"
+        },
+        {
+          "christian_gardens": "11:30 AM",
+          "waterford": "11:45 AM",
+          "dawkins": "11:52 AM",
+          "toll_road": "12:02 PM",
+          "city": "12:11 PM"
+        },
+        {
+          "christian_gardens": "12:05 PM",
+          "waterford": "12:20 PM",
+          "dawkins": "12:27 PM",
+          "toll_road": "12:37 PM",
+          "city": "12:46 PM"
+        },
+        {
+          "christian_gardens": "12:40 PM",
+          "waterford": "12:55 PM",
+          "dawkins": "01:02 PM",
+          "toll_road": "01:12 PM",
+          "city": "01:21 PM"
+        },
+        {
+          "christian_gardens": "01:15 PM",
+          "waterford": "01:30 PM",
+          "dawkins": "01:37 PM",
+          "toll_road": "01:47 PM",
+          "city": "01:56 PM"
+        },
+        {
+          "christian_gardens": "01:50 PM",
+          "waterford": "02:05 PM",
+          "dawkins": "02:12 PM",
+          "toll_road": "02:22 PM",
+          "city": "02:28 PM"
+        },
+        {
+          "christian_gardens": "02:25 PM",
+          "waterford": "02:40 PM",
+          "dawkins": "02:47 PM",
+          "toll_road": "02:57 PM",
+          "city": "03:03 PM"
+        },
+        {
+          "christian_gardens": "02:50 PM",
+          "waterford": "03:05 PM",
+          "dawkins": "03:12 PM",
+          "toll_road": "03:22 PM",
+          "city": "03:28 PM"
+        },
+        {
+          "christian_gardens": "03:15 PM",
+          "waterford": "03:30 PM",
+          "dawkins": "03:37 PM",
+          "toll_road": "03:47 PM",
+          "city": "03:53 PM"
+        },
+        {
+          "christian_gardens": "03:40 PM",
+          "waterford": "03:55 PM",
+          "dawkins": "04:02 PM",
+          "toll_road": "04:12 PM",
+          "city": "04:20 PM"
+        },
+        {
+          "christian_gardens": "04:05 PM",
+          "waterford": "04:20 PM",
+          "dawkins": "04:27 PM",
+          "toll_road": "04:37 PM",
+          "city": "04:45 PM"
+        },
+        {
+          "christian_gardens": "04:30 PM",
+          "waterford": "04:45 PM",
+          "dawkins": "04:52 PM",
+          "toll_road": "05:02 PM",
+          "city": "05:10 PM"
+        },
+        {
+          "christian_gardens": "04:55 PM",
+          "waterford": "05:10 PM",
+          "dawkins": "05:17 PM",
+          "toll_road": "05:27 PM",
+          "city": "05:35 PM"
+        },
+        {
+          "christian_gardens": "05:20 PM",
+          "waterford": "05:35 PM",
+          "dawkins": "05:42 PM",
+          "toll_road": "05:52 PM",
+          "city": "06:00 PM"
+        },
+        {
+          "christian_gardens": "05:45 PM",
+          "waterford": "06:00 PM",
+          "dawkins": "06:07 PM",
+          "toll_road": "06:17 PM",
+          "city": "06:25 PM"
+        },
+        {
+          "christian_gardens": "06:10 PM",
+          "waterford": "06:25 PM",
+          "dawkins": "06:32 PM",
+          "toll_road": "06:42 PM",
+          "city": "06:50 PM"
+        },
+        {
+          "christian_gardens": "06:35 PM",
+          "waterford": "06:50 PM",
+          "dawkins": "06:57 PM",
+          "toll_road": "07:07 PM",
+          "city": "07:17 PM"
+        },
+        {
+          "christian_gardens": "07:05 PM",
+          "waterford": "07:20 PM",
+          "dawkins": "07:27 PM",
+          "toll_road": "07:37 PM",
+          "city": "07:47 PM"
+        },
+        {
+          "christian_gardens": "07:40 PM",
+          "waterford": "07:55 PM",
+          "dawkins": "08:02 PM",
+          "toll_road": "08:12 PM",
+          "city": "08:22 PM"
+        },
+        {
+          "christian_gardens": "08:10 PM",
+          "waterford": "08:25 PM",
+          "dawkins": "08:32 PM",
+          "toll_road": "08:42 PM",
+          "city": "08:52 PM"
+        }
+      ],
+      "public_holidays": [
+        {
+          "christian_gardens": "05:40 AM",
+          "waterford": "05:55 AM",
+          "dawkins": "06:02 AM",
+          "toll_road": "06:12 AM",
+          "city": "06:22 AM"
+        },
+        {
+          "christian_gardens": "06:15 AM",
+          "waterford": "06:30 AM",
+          "dawkins": "06:37 AM",
+          "toll_road": "06:47 AM",
+          "city": "06:57 AM"
+        },
+        {
+          "christian_gardens": "06:50 AM",
+          "waterford": "07:05 AM",
+          "dawkins": "07:12 AM",
+          "toll_road": "07:22 AM",
+          "city": "07:32 AM"
+        },
+        {
+          "christian_gardens": "07:25 AM",
+          "waterford": "07:40 AM",
+          "dawkins": "07:47 AM",
+          "toll_road": "07:57 AM",
+          "city": "08:07 AM"
+        },
+        {
+          "christian_gardens": "08:00 AM",
+          "waterford": "08:15 AM",
+          "dawkins": "08:22 AM",
+          "toll_road": "08:32 AM",
+          "city": "08:42 AM"
+        },
+        {
+          "christian_gardens": "08:35 AM",
+          "waterford": "08:50 AM",
+          "dawkins": "08:57 AM",
+          "toll_road": "09:07 AM",
+          "city": "09:16 AM"
+        },
+        {
+          "christian_gardens": "09:10 AM",
+          "waterford": "09:25 AM",
+          "dawkins": "09:32 AM",
+          "toll_road": "09:42 AM",
+          "city": "09:51 AM"
+        },
+        {
+          "christian_gardens": "09:45 AM",
+          "waterford": "10:00 AM",
+          "dawkins": "10:07 AM",
+          "toll_road": "10:17 AM",
+          "city": "10:26 AM"
+        },
+        {
+          "christian_gardens": "10:20 AM",
+          "waterford": "10:35 AM",
+          "dawkins": "10:42 AM",
+          "toll_road": "10:52 AM",
+          "city": "11:01 AM"
+        },
+        {
+          "christian_gardens": "10:55 AM",
+          "waterford": "11:10 AM",
+          "dawkins": "11:17 AM",
+          "toll_road": "11:27 AM",
+          "city": "11:36 AM"
+        },
+        {
+          "christian_gardens": "11:30 AM",
+          "waterford": "11:45 AM",
+          "dawkins": "11:52 AM",
+          "toll_road": "12:02 PM",
+          "city": "12:11 PM"
+        },
+        {
+          "christian_gardens": "12:05 PM",
+          "waterford": "12:20 PM",
+          "dawkins": "12:27 PM",
+          "toll_road": "12:37 PM",
+          "city": "12:46 PM"
+        },
+        {
+          "christian_gardens": "12:40 PM",
+          "waterford": "12:55 PM",
+          "dawkins": "01:02 PM",
+          "toll_road": "01:12 PM",
+          "city": "01:21 PM"
+        },
+        {
+          "christian_gardens": "01:15 PM",
+          "waterford": "01:30 PM",
+          "dawkins": "01:37 PM",
+          "toll_road": "01:47 PM",
+          "city": "01:56 PM"
+        },
+        {
+          "christian_gardens": "01:50 PM",
+          "waterford": "02:05 PM",
+          "dawkins": "02:12 PM",
+          "toll_road": "02:22 PM",
+          "city": "02:28 PM"
+        },
+        {
+          "christian_gardens": "02:25 PM",
+          "waterford": "02:40 PM",
+          "dawkins": "02:47 PM",
+          "toll_road": "02:57 PM",
+          "city": "03:03 PM"
+        },
+        {
+          "christian_gardens": "02:50 PM",
+          "waterford": "03:05 PM",
+          "dawkins": "03:12 PM",
+          "toll_road": "03:22 PM",
+          "city": "03:28 PM"
+        },
+        {
+          "christian_gardens": "03:15 PM",
+          "waterford": "03:30 PM",
+          "dawkins": "03:37 PM",
+          "toll_road": "03:47 PM",
+          "city": "03:53 PM"
+        },
+        {
+          "christian_gardens": "03:40 PM",
+          "waterford": "03:55 PM",
+          "dawkins": "04:02 PM",
+          "toll_road": "04:12 PM",
+          "city": "04:20 PM"
+        },
+        {
+          "christian_gardens": "04:05 PM",
+          "waterford": "04:20 PM",
+          "dawkins": "04:27 PM",
+          "toll_road": "04:37 PM",
+          "city": "04:45 PM"
+        },
+        {
+          "christian_gardens": "04:30 PM",
+          "waterford": "04:45 PM",
+          "dawkins": "04:52 PM",
+          "toll_road": "05:02 PM",
+          "city": "05:10 PM"
+        },
+        {
+          "christian_gardens": "04:55 PM",
+          "waterford": "05:10 PM",
+          "dawkins": "05:17 PM",
+          "toll_road": "05:27 PM",
+          "city": "05:35 PM"
+        },
+        {
+          "christian_gardens": "05:20 PM",
+          "waterford": "05:35 PM",
+          "dawkins": "05:42 PM",
+          "toll_road": "05:52 PM",
+          "city": "06:00 PM"
+        },
+        {
+          "christian_gardens": "05:45 PM",
+          "waterford": "06:00 PM",
+          "dawkins": "06:07 PM",
+          "toll_road": "06:17 PM",
+          "city": "06:25 PM"
+        },
+        {
+          "christian_gardens": "06:10 PM",
+          "waterford": "06:25 PM",
+          "dawkins": "06:32 PM",
+          "toll_road": "06:42 PM",
+          "city": "06:50 PM"
+        },
+        {
+          "christian_gardens": "06:35 PM",
+          "waterford": "06:50 PM",
+          "dawkins": "06:57 PM",
+          "toll_road": "07:07 PM",
+          "city": "07:17 PM"
+        },
+        {
+          "christian_gardens": "07:05 PM",
+          "waterford": "07:20 PM",
+          "dawkins": "07:27 PM",
+          "toll_road": "07:37 PM",
+          "city": "07:47 PM"
+        },
+        {
+          "christian_gardens": "07:40 PM",
+          "waterford": "07:55 PM",
+          "dawkins": "08:02 PM",
+          "toll_road": "08:12 PM",
+          "city": "08:22 PM"
+        },
+        {
+          "christian_gardens": "08:10 PM",
+          "waterford": "08:25 PM",
+          "dawkins": "08:32 PM",
+          "toll_road": "08:42 PM",
+          "city": "08:52 PM"
+        }
+      ]
+    },
+    "stop_coords": [
+      {
+        "name": "Christian Gardens",
+        "coords": [
+          17.9731,
+          -76.9278
+        ]
+      },
+      {
+        "name": "Waterford",
+        "coords": [
+          17.9612,
+          -76.9341
+        ]
+      },
+      {
+        "name": "Dawkins Drive",
+        "coords": [
+          17.9571,
+          -76.9401
+        ]
+      },
+      {
+        "name": "Toll Road / Marcus Garvey",
+        "coords": [
+          17.968,
+          -76.9012
+        ]
+      },
+      {
+        "name": "City",
+        "coords": [
+          17.9971,
+          -76.7936
+        ]
+      }
+    ]
+  },
+  {
+    "route": "3A",
+    "name": "Christian Gardens - Half-Way-Tree",
+    "depot": "Portmore",
+    "valid_from": "2026-01-07",
+    "valid_to": "2026-03-31",
+    "stops": [
+      "Christian Gardens",
+      "Waterford",
+      "Dawkins Drive",
+      "Three Miles",
+      "Half-Way-Tree"
+    ],
+    "schedules": {
+      "weekdays": [
+        {
+          "christian_gardens": "04:40 AM",
+          "waterford": "04:50 AM",
+          "dawkins": "04:55 AM",
+          "three_miles": "05:10 AM",
+          "hwt": "05:20 AM"
+        },
+        {
+          "christian_gardens": "05:00 AM",
+          "waterford": "05:10 AM",
+          "dawkins": "05:15 AM",
+          "three_miles": "05:30 AM",
+          "hwt": "05:40 AM"
+        },
+        {
+          "christian_gardens": "05:25 AM",
+          "waterford": "05:30 AM",
+          "dawkins": "05:45 AM",
+          "three_miles": "05:55 AM",
+          "hwt": "06:00 AM"
+        },
+        {
+          "christian_gardens": "05:45 AM",
+          "waterford": "05:55 AM",
+          "dawkins": "06:00 AM",
+          "three_miles": "06:15 AM",
+          "hwt": "06:35 AM"
+        },
+        {
+          "christian_gardens": "06:10 AM",
+          "waterford": "06:20 AM",
+          "dawkins": "06:25 AM",
+          "three_miles": "06:40 AM",
+          "hwt": "07:00 AM"
+        },
+        {
+          "christian_gardens": "06:30 AM",
+          "waterford": "06:40 AM",
+          "dawkins": "06:45 AM",
+          "three_miles": "07:00 AM",
+          "hwt": "07:20 AM"
+        },
+        {
+          "christian_gardens": "06:50 AM",
+          "waterford": "07:00 AM",
+          "dawkins": "07:05 AM",
+          "three_miles": "07:20 AM",
+          "hwt": "07:40 AM"
+        },
+        {
+          "christian_gardens": "07:25 AM",
+          "waterford": "07:35 AM",
+          "dawkins": "07:40 AM",
+          "three_miles": "07:55 AM",
+          "hwt": "08:15 AM"
+        },
+        {
+          "christian_gardens": "07:50 AM",
+          "waterford": "08:00 AM",
+          "dawkins": "08:05 AM",
+          "three_miles": "08:20 AM",
+          "hwt": "08:40 AM"
+        },
+        {
+          "christian_gardens": "08:10 AM",
+          "waterford": "08:20 AM",
+          "dawkins": "08:25 AM",
+          "three_miles": "08:40 AM",
+          "hwt": "09:00 AM"
+        },
+        {
+          "christian_gardens": "08:30 AM",
+          "waterford": "08:40 AM",
+          "dawkins": "08:45 AM",
+          "three_miles": "09:00 AM",
+          "hwt": "09:20 AM"
+        },
+        {
+          "christian_gardens": "09:10 AM",
+          "waterford": "09:20 AM",
+          "dawkins": "09:25 AM",
+          "three_miles": "09:40 AM",
+          "hwt": "10:00 AM"
+        },
+        {
+          "christian_gardens": "09:30 AM",
+          "waterford": "09:40 AM",
+          "dawkins": "09:45 AM",
+          "three_miles": "10:00 AM",
+          "hwt": "10:20 AM"
+        },
+        {
+          "christian_gardens": "09:50 AM",
+          "waterford": "10:00 AM",
+          "dawkins": "10:05 AM",
+          "three_miles": "10:20 AM",
+          "hwt": "10:40 AM"
+        },
+        {
+          "christian_gardens": "10:10 AM",
+          "waterford": "10:20 AM",
+          "dawkins": "10:25 AM",
+          "three_miles": "10:40 AM",
+          "hwt": "11:00 AM"
+        },
+        {
+          "christian_gardens": "10:50 AM",
+          "waterford": "11:00 AM",
+          "dawkins": "11:05 AM",
+          "three_miles": "11:20 AM",
+          "hwt": "11:40 AM"
+        },
+        {
+          "christian_gardens": "11:10 AM",
+          "waterford": "11:20 AM",
+          "dawkins": "11:25 AM",
+          "three_miles": "11:40 AM",
+          "hwt": "12:00 PM"
+        },
+        {
+          "christian_gardens": "11:30 AM",
+          "waterford": "11:40 AM",
+          "dawkins": "11:45 AM",
+          "three_miles": "12:00 PM",
+          "hwt": "12:20 PM"
+        },
+        {
+          "christian_gardens": "11:50 AM",
+          "waterford": "12:00 PM",
+          "dawkins": "12:05 PM",
+          "three_miles": "12:20 PM",
+          "hwt": "12:30 PM"
+        },
+        {
+          "christian_gardens": "12:40 PM",
+          "waterford": "01:00 PM",
+          "dawkins": "01:15 PM",
+          "three_miles": "01:30 PM",
+          "hwt": "01:40 PM"
+        },
+        {
+          "christian_gardens": "01:30 PM",
+          "waterford": "01:50 PM",
+          "dawkins": "02:05 PM",
+          "three_miles": "02:20 PM",
+          "hwt": "02:30 PM"
+        },
+        {
+          "christian_gardens": "02:00 PM",
+          "waterford": "02:20 PM",
+          "dawkins": "02:35 PM",
+          "three_miles": "02:50 PM",
+          "hwt": "03:00 PM"
+        },
+        {
+          "christian_gardens": "02:20 PM",
+          "waterford": "02:40 PM",
+          "dawkins": "02:55 PM",
+          "three_miles": "03:10 PM",
+          "hwt": "03:20 PM"
+        },
+        {
+          "christian_gardens": "02:40 PM",
+          "waterford": "03:00 PM",
+          "dawkins": "03:15 PM",
+          "three_miles": "03:30 PM",
+          "hwt": "03:40 PM"
+        },
+        {
+          "christian_gardens": "03:30 PM",
+          "waterford": "03:50 PM",
+          "dawkins": "04:05 PM",
+          "three_miles": "04:20 PM",
+          "hwt": "04:30 PM"
+        },
+        {
+          "christian_gardens": "04:00 PM",
+          "waterford": "04:20 PM",
+          "dawkins": "04:30 PM",
+          "three_miles": "04:45 PM",
+          "hwt": "04:55 PM"
+        },
+        {
+          "christian_gardens": "04:20 PM",
+          "waterford": "04:40 PM",
+          "dawkins": "04:50 PM",
+          "three_miles": "05:05 PM",
+          "hwt": "05:15 PM"
+        },
+        {
+          "christian_gardens": "04:45 PM",
+          "waterford": "05:05 PM",
+          "dawkins": "05:15 PM",
+          "three_miles": "05:30 PM",
+          "hwt": "05:40 PM"
+        },
+        {
+          "christian_gardens": "05:35 PM",
+          "waterford": "05:55 PM",
+          "dawkins": "06:05 PM",
+          "three_miles": "06:20 PM",
+          "hwt": "06:30 PM"
+        },
+        {
+          "christian_gardens": "06:00 PM",
+          "waterford": "06:20 PM",
+          "dawkins": "06:30 PM",
+          "three_miles": "06:45 PM",
+          "hwt": "06:55 PM"
+        },
+        {
+          "christian_gardens": "06:20 PM",
+          "waterford": "06:40 PM",
+          "dawkins": "06:50 PM",
+          "three_miles": "07:05 PM",
+          "hwt": "07:15 PM"
+        },
+        {
+          "christian_gardens": "06:45 PM",
+          "waterford": "07:05 PM",
+          "dawkins": "07:15 PM",
+          "three_miles": "07:30 PM",
+          "hwt": "07:40 PM"
+        },
+        {
+          "christian_gardens": "07:40 PM",
+          "waterford": "07:50 PM",
+          "dawkins": "08:00 PM",
+          "three_miles": "08:15 PM",
+          "hwt": "08:25 PM"
+        },
+        {
+          "christian_gardens": "08:00 PM",
+          "waterford": "08:10 PM",
+          "dawkins": "08:20 PM",
+          "three_miles": "08:35 PM",
+          "hwt": "08:45 PM"
+        },
+        {
+          "christian_gardens": "08:20 PM",
+          "waterford": "08:30 PM",
+          "dawkins": "08:40 PM",
+          "three_miles": "08:55 PM",
+          "hwt": "09:05 PM"
+        },
+        {
+          "christian_gardens": "08:50 PM",
+          "waterford": "09:00 PM",
+          "dawkins": "09:10 PM",
+          "three_miles": "09:25 PM",
+          "hwt": "09:35 PM"
+        },
+        {
+          "christian_gardens": "09:30 PM",
+          "waterford": "09:40 PM",
+          "dawkins": "09:50 PM",
+          "three_miles": "10:05 PM",
+          "hwt": "10:15 PM"
+        }
+      ],
+      "saturdays": [
+        {
+          "christian_gardens": "05:00 AM",
+          "waterford": "05:05 AM",
+          "dawkins": "05:10 AM",
+          "three_miles": "05:27 AM",
+          "hwt": "05:38 AM"
+        },
+        {
+          "christian_gardens": "05:25 AM",
+          "waterford": "05:30 AM",
+          "dawkins": "05:35 AM",
+          "three_miles": "05:52 AM",
+          "hwt": "06:05 AM"
+        },
+        {
+          "christian_gardens": "05:50 AM",
+          "waterford": "05:55 AM",
+          "dawkins": "06:00 AM",
+          "three_miles": "06:20 AM",
+          "hwt": "06:30 AM"
+        },
+        {
+          "christian_gardens": "06:15 AM",
+          "waterford": "06:20 AM",
+          "dawkins": "06:25 AM",
+          "three_miles": "06:45 AM",
+          "hwt": "06:55 AM"
+        },
+        {
+          "christian_gardens": "06:40 AM",
+          "waterford": "06:45 AM",
+          "dawkins": "06:50 AM",
+          "three_miles": "07:10 AM",
+          "hwt": "07:20 AM"
+        },
+        {
+          "christian_gardens": "07:05 AM",
+          "waterford": "07:10 AM",
+          "dawkins": "07:15 AM",
+          "three_miles": "07:35 AM",
+          "hwt": "07:45 AM"
+        },
+        {
+          "christian_gardens": "07:30 AM",
+          "waterford": "07:35 AM",
+          "dawkins": "07:40 AM",
+          "three_miles": "08:00 AM",
+          "hwt": "08:10 AM"
+        },
+        {
+          "christian_gardens": "07:55 AM",
+          "waterford": "08:00 AM",
+          "dawkins": "08:05 AM",
+          "three_miles": "08:25 AM",
+          "hwt": "08:35 AM"
+        },
+        {
+          "christian_gardens": "08:20 AM",
+          "waterford": "08:25 AM",
+          "dawkins": "08:30 AM",
+          "three_miles": "08:50 AM",
+          "hwt": "09:00 AM"
+        },
+        {
+          "christian_gardens": "08:45 AM",
+          "waterford": "08:50 AM",
+          "dawkins": "08:55 AM",
+          "three_miles": "09:15 AM",
+          "hwt": "09:25 AM"
+        },
+        {
+          "christian_gardens": "09:10 AM",
+          "waterford": "09:15 AM",
+          "dawkins": "09:20 AM",
+          "three_miles": "09:40 AM",
+          "hwt": "09:50 AM"
+        },
+        {
+          "christian_gardens": "09:35 AM",
+          "waterford": "09:40 AM",
+          "dawkins": "09:45 AM",
+          "three_miles": "10:05 AM",
+          "hwt": "10:15 AM"
+        },
+        {
+          "christian_gardens": "10:00 AM",
+          "waterford": "10:05 AM",
+          "dawkins": "10:10 AM",
+          "three_miles": "10:30 AM",
+          "hwt": "10:40 AM"
+        },
+        {
+          "christian_gardens": "10:25 AM",
+          "waterford": "10:30 AM",
+          "dawkins": "10:35 AM",
+          "three_miles": "10:55 AM",
+          "hwt": "11:05 AM"
+        },
+        {
+          "christian_gardens": "10:55 AM",
+          "waterford": "11:00 AM",
+          "dawkins": "11:05 AM",
+          "three_miles": "11:25 AM",
+          "hwt": "11:35 AM"
+        },
+        {
+          "christian_gardens": "11:25 AM",
+          "waterford": "11:30 AM",
+          "dawkins": "11:35 AM",
+          "three_miles": "11:55 AM",
+          "hwt": "12:05 PM"
+        },
+        {
+          "christian_gardens": "11:50 AM",
+          "waterford": "11:55 AM",
+          "dawkins": "12:00 PM",
+          "three_miles": "12:20 PM",
+          "hwt": "12:30 PM"
+        },
+        {
+          "christian_gardens": "12:15 PM",
+          "waterford": "12:20 PM",
+          "dawkins": "12:25 PM",
+          "three_miles": "12:45 PM",
+          "hwt": "12:55 PM"
+        },
+        {
+          "christian_gardens": "12:40 PM",
+          "waterford": "12:45 PM",
+          "dawkins": "12:50 PM",
+          "three_miles": "01:07 PM",
+          "hwt": "01:17 PM"
+        },
+        {
+          "christian_gardens": "01:25 PM",
+          "waterford": "01:30 PM",
+          "dawkins": "01:35 PM",
+          "three_miles": "01:52 PM",
+          "hwt": "02:02 PM"
+        },
+        {
+          "christian_gardens": "02:15 PM",
+          "waterford": "02:20 PM",
+          "dawkins": "02:25 PM",
+          "three_miles": "02:42 PM",
+          "hwt": "02:52 PM"
+        },
+        {
+          "christian_gardens": "02:50 PM",
+          "waterford": "02:55 PM",
+          "dawkins": "03:00 PM",
+          "three_miles": "03:17 PM",
+          "hwt": "03:27 PM"
+        },
+        {
+          "christian_gardens": "03:20 PM",
+          "waterford": "03:25 PM",
+          "dawkins": "03:30 PM",
+          "three_miles": "03:47 PM",
+          "hwt": "03:57 PM"
+        },
+        {
+          "christian_gardens": "03:50 PM",
+          "waterford": "03:55 PM",
+          "dawkins": "04:00 PM",
+          "three_miles": "04:20 PM",
+          "hwt": "04:30 PM"
+        },
+        {
+          "christian_gardens": "04:00 PM",
+          "waterford": "04:05 PM",
+          "dawkins": "04:10 PM",
+          "three_miles": "04:30 PM",
+          "hwt": "04:40 PM"
+        },
+        {
+          "christian_gardens": "04:25 PM",
+          "waterford": "04:30 PM",
+          "dawkins": "04:35 PM",
+          "three_miles": "04:55 PM",
+          "hwt": "05:05 PM"
+        },
+        {
+          "christian_gardens": "04:50 PM",
+          "waterford": "04:55 PM",
+          "dawkins": "05:00 PM",
+          "three_miles": "05:20 PM",
+          "hwt": "05:30 PM"
+        },
+        {
+          "christian_gardens": "05:15 PM",
+          "waterford": "05:20 PM",
+          "dawkins": "05:25 PM",
+          "three_miles": "05:45 PM",
+          "hwt": "05:55 PM"
+        },
+        {
+          "christian_gardens": "05:40 PM",
+          "waterford": "05:45 PM",
+          "dawkins": "05:50 PM",
+          "three_miles": "06:10 PM",
+          "hwt": "06:20 PM"
+        },
+        {
+          "christian_gardens": "06:05 PM",
+          "waterford": "06:10 PM",
+          "dawkins": "06:15 PM",
+          "three_miles": "06:35 PM",
+          "hwt": "06:45 PM"
+        },
+        {
+          "christian_gardens": "06:30 PM",
+          "waterford": "06:35 PM",
+          "dawkins": "06:40 PM",
+          "three_miles": "07:00 PM",
+          "hwt": "07:10 PM"
+        },
+        {
+          "christian_gardens": "06:55 PM",
+          "waterford": "07:00 PM",
+          "dawkins": "07:05 PM",
+          "three_miles": "07:25 PM",
+          "hwt": "07:35 PM"
+        },
+        {
+          "christian_gardens": "07:20 PM",
+          "waterford": "07:25 PM",
+          "dawkins": "07:30 PM",
+          "three_miles": "07:50 PM",
+          "hwt": "08:00 PM"
+        },
+        {
+          "christian_gardens": "07:45 PM",
+          "waterford": "07:50 PM",
+          "dawkins": "07:55 PM",
+          "three_miles": "08:15 PM",
+          "hwt": "08:25 PM"
+        },
+        {
+          "christian_gardens": "08:10 PM",
+          "waterford": "08:15 PM",
+          "dawkins": "08:20 PM",
+          "three_miles": "08:40 PM",
+          "hwt": "08:50 PM"
+        },
+        {
+          "christian_gardens": "08:35 PM",
+          "waterford": "08:40 PM",
+          "dawkins": "08:45 PM",
+          "three_miles": "09:05 PM",
+          "hwt": "09:15 PM"
+        },
+        {
+          "christian_gardens": "09:00 PM",
+          "waterford": "09:05 PM",
+          "dawkins": "09:10 PM",
+          "three_miles": "09:30 PM",
+          "hwt": "09:40 PM"
+        }
+      ],
+      "sundays": [
+        {
+          "christian_gardens": "06:00 AM",
+          "waterford": "06:15 AM",
+          "dawkins": "06:22 AM",
+          "three_miles": "06:32 AM",
+          "hwt": "06:42 AM"
+        },
+        {
+          "christian_gardens": "06:35 AM",
+          "waterford": "06:50 AM",
+          "dawkins": "06:57 AM",
+          "three_miles": "07:07 AM",
+          "hwt": "07:17 AM"
+        },
+        {
+          "christian_gardens": "07:10 AM",
+          "waterford": "07:25 AM",
+          "dawkins": "07:32 AM",
+          "three_miles": "07:42 AM",
+          "hwt": "07:52 AM"
+        },
+        {
+          "christian_gardens": "07:45 AM",
+          "waterford": "08:00 AM",
+          "dawkins": "08:07 AM",
+          "three_miles": "08:17 AM",
+          "hwt": "08:27 AM"
+        },
+        {
+          "christian_gardens": "08:20 AM",
+          "waterford": "08:35 AM",
+          "dawkins": "08:42 AM",
+          "three_miles": "08:52 AM",
+          "hwt": "09:02 AM"
+        },
+        {
+          "christian_gardens": "08:55 AM",
+          "waterford": "09:10 AM",
+          "dawkins": "09:17 AM",
+          "three_miles": "09:27 AM",
+          "hwt": "09:37 AM"
+        },
+        {
+          "christian_gardens": "09:30 AM",
+          "waterford": "09:45 AM",
+          "dawkins": "09:52 AM",
+          "three_miles": "10:02 AM",
+          "hwt": "10:12 AM"
+        },
+        {
+          "christian_gardens": "10:05 AM",
+          "waterford": "10:20 AM",
+          "dawkins": "10:27 AM",
+          "three_miles": "10:37 AM",
+          "hwt": "10:47 AM"
+        },
+        {
+          "christian_gardens": "10:40 AM",
+          "waterford": "10:55 AM",
+          "dawkins": "11:02 AM",
+          "three_miles": "11:12 AM",
+          "hwt": "11:22 AM"
+        },
+        {
+          "christian_gardens": "11:15 AM",
+          "waterford": "11:30 AM",
+          "dawkins": "11:37 AM",
+          "three_miles": "11:47 AM",
+          "hwt": "11:57 AM"
+        },
+        {
+          "christian_gardens": "11:50 AM",
+          "waterford": "12:05 PM",
+          "dawkins": "12:12 PM",
+          "three_miles": "12:22 PM",
+          "hwt": "12:32 PM"
+        },
+        {
+          "christian_gardens": "12:25 PM",
+          "waterford": "12:40 PM",
+          "dawkins": "12:47 PM",
+          "three_miles": "12:57 PM",
+          "hwt": "01:07 PM"
+        },
+        {
+          "christian_gardens": "01:00 PM",
+          "waterford": "01:15 PM",
+          "dawkins": "01:22 PM",
+          "three_miles": "01:32 PM",
+          "hwt": "01:42 PM"
+        },
+        {
+          "christian_gardens": "01:35 PM",
+          "waterford": "01:50 PM",
+          "dawkins": "01:57 PM",
+          "three_miles": "02:07 PM",
+          "hwt": "02:17 PM"
+        },
+        {
+          "christian_gardens": "02:10 PM",
+          "waterford": "02:25 PM",
+          "dawkins": "02:32 PM",
+          "three_miles": "02:42 PM",
+          "hwt": "02:52 PM"
+        },
+        {
+          "christian_gardens": "02:35 PM",
+          "waterford": "02:50 PM",
+          "dawkins": "02:57 PM",
+          "three_miles": "03:07 PM",
+          "hwt": "03:17 PM"
+        },
+        {
+          "christian_gardens": "03:00 PM",
+          "waterford": "03:15 PM",
+          "dawkins": "03:22 PM",
+          "three_miles": "03:32 PM",
+          "hwt": "03:42 PM"
+        },
+        {
+          "christian_gardens": "03:25 PM",
+          "waterford": "03:40 PM",
+          "dawkins": "03:47 PM",
+          "three_miles": "03:57 PM",
+          "hwt": "04:07 PM"
+        },
+        {
+          "christian_gardens": "03:50 PM",
+          "waterford": "04:05 PM",
+          "dawkins": "04:12 PM",
+          "three_miles": "04:22 PM",
+          "hwt": "04:32 PM"
+        },
+        {
+          "christian_gardens": "04:15 PM",
+          "waterford": "04:30 PM",
+          "dawkins": "04:37 PM",
+          "three_miles": "04:47 PM",
+          "hwt": "04:57 PM"
+        },
+        {
+          "christian_gardens": "04:40 PM",
+          "waterford": "04:55 PM",
+          "dawkins": "05:02 PM",
+          "three_miles": "05:12 PM",
+          "hwt": "05:22 PM"
+        },
+        {
+          "christian_gardens": "05:05 PM",
+          "waterford": "05:20 PM",
+          "dawkins": "05:27 PM",
+          "three_miles": "05:37 PM",
+          "hwt": "05:47 PM"
+        },
+        {
+          "christian_gardens": "05:30 PM",
+          "waterford": "05:45 PM",
+          "dawkins": "05:52 PM",
+          "three_miles": "06:02 PM",
+          "hwt": "06:12 PM"
+        },
+        {
+          "christian_gardens": "05:55 PM",
+          "waterford": "06:10 PM",
+          "dawkins": "06:17 PM",
+          "three_miles": "06:27 PM",
+          "hwt": "06:37 PM"
+        },
+        {
+          "christian_gardens": "06:20 PM",
+          "waterford": "06:35 PM",
+          "dawkins": "06:42 PM",
+          "three_miles": "06:52 PM",
+          "hwt": "07:02 PM"
+        },
+        {
+          "christian_gardens": "06:45 PM",
+          "waterford": "07:00 PM",
+          "dawkins": "07:07 PM",
+          "three_miles": "07:17 PM",
+          "hwt": "07:27 PM"
+        },
+        {
+          "christian_gardens": "07:10 PM",
+          "waterford": "07:25 PM",
+          "dawkins": "07:32 PM",
+          "three_miles": "07:42 PM",
+          "hwt": "07:52 PM"
+        },
+        {
+          "christian_gardens": "07:40 PM",
+          "waterford": "07:55 PM",
+          "dawkins": "08:02 PM",
+          "three_miles": "08:12 PM",
+          "hwt": "08:22 PM"
+        },
+        {
+          "christian_gardens": "08:10 PM",
+          "waterford": "08:25 PM",
+          "dawkins": "08:32 PM",
+          "three_miles": "08:42 PM",
+          "hwt": "08:52 PM"
+        }
+      ],
+      "public_holidays": [
+        {
+          "christian_gardens": "06:00 AM",
+          "waterford": "06:15 AM",
+          "dawkins": "06:22 AM",
+          "three_miles": "06:32 AM",
+          "hwt": "06:42 AM"
+        },
+        {
+          "christian_gardens": "06:35 AM",
+          "waterford": "06:50 AM",
+          "dawkins": "06:57 AM",
+          "three_miles": "07:07 AM",
+          "hwt": "07:17 AM"
+        },
+        {
+          "christian_gardens": "07:10 AM",
+          "waterford": "07:25 AM",
+          "dawkins": "07:32 AM",
+          "three_miles": "07:42 AM",
+          "hwt": "07:52 AM"
+        },
+        {
+          "christian_gardens": "07:45 AM",
+          "waterford": "08:00 AM",
+          "dawkins": "08:07 AM",
+          "three_miles": "08:17 AM",
+          "hwt": "08:27 AM"
+        },
+        {
+          "christian_gardens": "08:20 AM",
+          "waterford": "08:35 AM",
+          "dawkins": "08:42 AM",
+          "three_miles": "08:52 AM",
+          "hwt": "09:02 AM"
+        },
+        {
+          "christian_gardens": "08:55 AM",
+          "waterford": "09:10 AM",
+          "dawkins": "09:17 AM",
+          "three_miles": "09:27 AM",
+          "hwt": "09:37 AM"
+        },
+        {
+          "christian_gardens": "09:30 AM",
+          "waterford": "09:45 AM",
+          "dawkins": "09:52 AM",
+          "three_miles": "10:02 AM",
+          "hwt": "10:12 AM"
+        },
+        {
+          "christian_gardens": "10:05 AM",
+          "waterford": "10:20 AM",
+          "dawkins": "10:27 AM",
+          "three_miles": "10:37 AM",
+          "hwt": "10:47 AM"
+        },
+        {
+          "christian_gardens": "10:40 AM",
+          "waterford": "10:55 AM",
+          "dawkins": "11:02 AM",
+          "three_miles": "11:12 AM",
+          "hwt": "11:22 AM"
+        },
+        {
+          "christian_gardens": "11:15 AM",
+          "waterford": "11:30 AM",
+          "dawkins": "11:37 AM",
+          "three_miles": "11:47 AM",
+          "hwt": "11:57 AM"
+        },
+        {
+          "christian_gardens": "11:50 AM",
+          "waterford": "12:05 PM",
+          "dawkins": "12:12 PM",
+          "three_miles": "12:22 PM",
+          "hwt": "12:32 PM"
+        },
+        {
+          "christian_gardens": "12:25 PM",
+          "waterford": "12:40 PM",
+          "dawkins": "12:47 PM",
+          "three_miles": "12:57 PM",
+          "hwt": "01:07 PM"
+        },
+        {
+          "christian_gardens": "01:00 PM",
+          "waterford": "01:15 PM",
+          "dawkins": "01:22 PM",
+          "three_miles": "01:32 PM",
+          "hwt": "01:42 PM"
+        },
+        {
+          "christian_gardens": "01:35 PM",
+          "waterford": "01:50 PM",
+          "dawkins": "01:57 PM",
+          "three_miles": "02:07 PM",
+          "hwt": "02:17 PM"
+        },
+        {
+          "christian_gardens": "02:10 PM",
+          "waterford": "02:25 PM",
+          "dawkins": "02:32 PM",
+          "three_miles": "02:42 PM",
+          "hwt": "02:52 PM"
+        },
+        {
+          "christian_gardens": "02:35 PM",
+          "waterford": "02:50 PM",
+          "dawkins": "02:57 PM",
+          "three_miles": "03:07 PM",
+          "hwt": "03:17 PM"
+        },
+        {
+          "christian_gardens": "03:00 PM",
+          "waterford": "03:15 PM",
+          "dawkins": "03:22 PM",
+          "three_miles": "03:32 PM",
+          "hwt": "03:42 PM"
+        },
+        {
+          "christian_gardens": "03:25 PM",
+          "waterford": "03:40 PM",
+          "dawkins": "03:47 PM",
+          "three_miles": "03:57 PM",
+          "hwt": "04:07 PM"
+        },
+        {
+          "christian_gardens": "03:50 PM",
+          "waterford": "04:05 PM",
+          "dawkins": "04:12 PM",
+          "three_miles": "04:22 PM",
+          "hwt": "04:32 PM"
+        },
+        {
+          "christian_gardens": "04:15 PM",
+          "waterford": "04:30 PM",
+          "dawkins": "04:37 PM",
+          "three_miles": "04:47 PM",
+          "hwt": "04:57 PM"
+        },
+        {
+          "christian_gardens": "04:40 PM",
+          "waterford": "04:55 PM",
+          "dawkins": "05:02 PM",
+          "three_miles": "05:12 PM",
+          "hwt": "05:22 PM"
+        },
+        {
+          "christian_gardens": "05:05 PM",
+          "waterford": "05:20 PM",
+          "dawkins": "05:27 PM",
+          "three_miles": "05:37 PM",
+          "hwt": "05:47 PM"
+        },
+        {
+          "christian_gardens": "05:30 PM",
+          "waterford": "05:45 PM",
+          "dawkins": "05:52 PM",
+          "three_miles": "06:02 PM",
+          "hwt": "06:12 PM"
+        },
+        {
+          "christian_gardens": "05:55 PM",
+          "waterford": "06:10 PM",
+          "dawkins": "06:17 PM",
+          "three_miles": "06:27 PM",
+          "hwt": "06:37 PM"
+        },
+        {
+          "christian_gardens": "06:20 PM",
+          "waterford": "06:35 PM",
+          "dawkins": "06:42 PM",
+          "three_miles": "06:52 PM",
+          "hwt": "07:02 PM"
+        },
+        {
+          "christian_gardens": "06:45 PM",
+          "waterford": "07:00 PM",
+          "dawkins": "07:07 PM",
+          "three_miles": "07:17 PM",
+          "hwt": "07:27 PM"
+        },
+        {
+          "christian_gardens": "07:10 PM",
+          "waterford": "07:25 PM",
+          "dawkins": "07:32 PM",
+          "three_miles": "07:42 PM",
+          "hwt": "07:52 PM"
+        },
+        {
+          "christian_gardens": "07:40 PM",
+          "waterford": "07:55 PM",
+          "dawkins": "08:02 PM",
+          "three_miles": "08:12 PM",
+          "hwt": "08:22 PM"
+        },
+        {
+          "christian_gardens": "08:10 PM",
+          "waterford": "08:25 PM",
+          "dawkins": "08:32 PM",
+          "three_miles": "08:42 PM",
+          "hwt": "08:52 PM"
+        }
+      ]
+    },
+    "stop_coords": [
+      {
+        "name": "Christian Gardens",
+        "coords": [
+          17.9731,
+          -76.9278
+        ]
+      },
+      {
+        "name": "Waterford",
+        "coords": [
+          17.9612,
+          -76.9341
+        ]
+      },
+      {
+        "name": "Dawkins Drive",
+        "coords": [
+          17.9571,
+          -76.9401
+        ]
+      },
+      {
+        "name": "Three Miles",
+        "coords": [
+          17.998,
+          -76.8301
+        ]
+      },
+      {
+        "name": "Half-Way-Tree",
+        "coords": [
+          18.012,
+          -76.7958
+        ]
+      }
+    ]
+  },
+  {
+    "route": "5",
+    "name": "Caribbean Estate - City",
+    "depot": "Portmore",
+    "valid_from": "2026-01-07",
+    "valid_to": "2026-03-31",
+    "stops": [
+      "Caribbean Estate",
+      "Morris Meadows",
+      "Dawkins Drive",
+      "Toll Road / Marcus Garvey",
+      "City"
+    ],
+    "schedules": {
+      "weekdays": [
+        {
+          "caribbean_estate": "05:30 AM",
+          "morris_meadows": "05:44 AM",
+          "dawkins": "06:02 AM",
+          "toll_road": "06:10 AM",
+          "city": "06:25 AM"
+        },
+        {
+          "caribbean_estate": "06:30 AM",
+          "morris_meadows": "06:50 AM",
+          "dawkins": "07:30 AM",
+          "toll_road": "07:40 AM",
+          "city": "08:00 AM"
+        },
+        {
+          "caribbean_estate": "07:30 AM",
+          "morris_meadows": "07:50 AM",
+          "dawkins": "08:25 AM",
+          "toll_road": "08:35 AM",
+          "city": "08:55 AM"
+        },
+        {
+          "caribbean_estate": "09:00 AM",
+          "morris_meadows": "09:15 AM",
+          "dawkins": "09:45 AM",
+          "toll_road": "09:55 AM",
+          "city": "10:10 AM"
+        },
+        {
+          "caribbean_estate": "10:00 AM",
+          "morris_meadows": "10:15 AM",
+          "dawkins": "10:33 AM",
+          "toll_road": "10:43 AM",
+          "city": "10:58 AM"
+        },
+        {
+          "caribbean_estate": "12:45 PM",
+          "morris_meadows": "01:00 PM",
+          "dawkins": "01:18 PM",
+          "toll_road": "01:28 PM",
+          "city": "01:43 PM"
+        },
+        {
+          "caribbean_estate": "02:00 PM",
+          "morris_meadows": "02:10 PM",
+          "dawkins": "02:28 PM",
+          "toll_road": "02:38 PM",
+          "city": "02:53 PM"
+        },
+        {
+          "caribbean_estate": "03:00 PM",
+          "morris_meadows": "03:10 PM",
+          "dawkins": "03:28 PM",
+          "toll_road": "03:38 PM",
+          "city": "03:53 PM"
+        },
+        {
+          "caribbean_estate": "04:00 PM",
+          "morris_meadows": "04:10 PM",
+          "dawkins": "04:28 PM",
+          "toll_road": "04:38 PM",
+          "city": "04:53 PM"
+        },
+        {
+          "caribbean_estate": "05:00 PM",
+          "morris_meadows": "05:10 PM",
+          "dawkins": "05:28 PM",
+          "toll_road": "05:38 PM",
+          "city": "05:53 PM"
+        },
+        {
+          "caribbean_estate": "06:30 PM",
+          "morris_meadows": "06:40 PM",
+          "dawkins": "06:58 PM",
+          "toll_road": "07:08 PM",
+          "city": "07:23 PM"
+        },
+        {
+          "caribbean_estate": "07:30 PM",
+          "morris_meadows": "07:40 PM",
+          "dawkins": "07:58 PM",
+          "toll_road": "08:08 PM",
+          "city": "08:23 PM"
+        }
+      ],
+      "saturdays": [
+        {
+          "caribbean_estate": "05:30 AM",
+          "morris_meadows": "05:45 AM",
+          "dawkins": "06:00 AM",
+          "toll_road": "06:15 AM",
+          "city": "06:25 AM"
+        },
+        {
+          "caribbean_estate": "07:30 AM",
+          "morris_meadows": "07:50 AM",
+          "dawkins": "08:00 AM",
+          "toll_road": "08:15 AM",
+          "city": "08:25 AM"
+        },
+        {
+          "caribbean_estate": "09:30 AM",
+          "morris_meadows": "09:50 AM",
+          "dawkins": "10:00 AM",
+          "toll_road": "10:15 AM",
+          "city": "10:25 AM"
+        },
+        {
+          "caribbean_estate": "11:30 AM",
+          "morris_meadows": "11:50 AM",
+          "dawkins": "12:00 PM",
+          "toll_road": "12:15 PM",
+          "city": "12:25 PM"
+        },
+        {
+          "caribbean_estate": "02:30 PM",
+          "morris_meadows": "02:45 PM",
+          "dawkins": "02:55 PM",
+          "toll_road": "03:10 PM",
+          "city": "03:20 PM"
+        },
+        {
+          "caribbean_estate": "04:25 PM",
+          "morris_meadows": "04:40 PM",
+          "dawkins": "04:50 PM",
+          "toll_road": "05:05 PM",
+          "city": "05:15 PM"
+        },
+        {
+          "caribbean_estate": "06:15 PM",
+          "morris_meadows": "06:30 PM",
+          "dawkins": "06:40 PM",
+          "toll_road": "06:55 PM",
+          "city": "07:05 PM"
+        },
+        {
+          "caribbean_estate": "08:05 PM",
+          "morris_meadows": "08:20 PM",
+          "dawkins": "08:30 PM",
+          "toll_road": "08:40 PM",
+          "city": "08:50 PM"
+        }
+      ],
+      "sundays": [],
+      "public_holidays": []
+    },
+    "stop_coords": [
+      {
+        "name": "Caribbean Estate",
+        "coords": [
+          17.9389,
+          -76.9601
+        ]
+      },
+      {
+        "name": "Morris Meadows",
+        "coords": [
+          17.9451,
+          -76.9521
+        ]
+      },
+      {
+        "name": "Dawkins Drive",
+        "coords": [
+          17.9571,
+          -76.9401
+        ]
+      },
+      {
+        "name": "Toll Road / Marcus Garvey",
+        "coords": [
+          17.968,
+          -76.9012
+        ]
+      },
+      {
+        "name": "City",
+        "coords": [
+          17.9971,
+          -76.7936
+        ]
+      }
+    ]
+  },
+  {
+    "route": "4",
+    "name": "Christian Gardens - Cross Roads",
+    "depot": "Portmore",
+    "valid_from": "2026-01-07",
+    "valid_to": "2026-03-31",
+    "stops": [
+      "Christian Gardens",
+      "Waterford",
+      "Dawkins Drive",
+      "Toll Road / Marcus Garvey",
+      "City",
+      "Cross Roads"
+    ],
+    "schedules": {
+      "weekdays": [
+        {
+          "christian_gardens": "05:15 AM",
+          "waterford": "05:22 AM",
+          "dawkins": "05:27 AM",
+          "toll_road": "05:39 AM",
+          "city": "05:51 AM",
+          "cross_roads": "06:01 AM"
+        },
+        {
+          "christian_gardens": "05:30 AM",
+          "waterford": "05:37 AM",
+          "dawkins": "05:42 AM",
+          "toll_road": "05:54 AM",
+          "city": "06:06 AM",
+          "cross_roads": "06:16 AM"
+        },
+        {
+          "christian_gardens": "06:55 AM",
+          "waterford": "07:05 AM",
+          "dawkins": "07:20 AM",
+          "toll_road": "07:30 AM",
+          "city": "07:50 AM",
+          "cross_roads": "08:02 AM"
+        },
+        {
+          "christian_gardens": "07:10 AM",
+          "waterford": "07:20 AM",
+          "dawkins": "07:35 AM",
+          "toll_road": "07:45 AM",
+          "city": "08:05 AM",
+          "cross_roads": "08:17 AM"
+        },
+        {
+          "christian_gardens": "09:15 AM",
+          "waterford": "09:40 AM",
+          "dawkins": "09:45 AM",
+          "toll_road": "10:00 AM",
+          "city": "10:15 AM",
+          "cross_roads": "10:22 AM"
+        },
+        {
+          "christian_gardens": "09:30 AM",
+          "waterford": "09:55 AM",
+          "dawkins": "10:00 AM",
+          "toll_road": "10:15 AM",
+          "city": "10:30 AM",
+          "cross_roads": "10:37 AM"
+        },
+        {
+          "christian_gardens": "12:45 PM",
+          "waterford": "01:00 PM",
+          "dawkins": "01:05 PM",
+          "toll_road": "01:20 PM",
+          "city": "01:35 PM",
+          "cross_roads": "01:42 PM"
+        },
+        {
+          "christian_gardens": "01:45 PM",
+          "waterford": "02:00 PM",
+          "dawkins": "02:05 PM",
+          "toll_road": "02:20 PM",
+          "city": "02:35 PM",
+          "cross_roads": "02:42 PM"
+        },
+        {
+          "christian_gardens": "02:40 PM",
+          "waterford": "02:55 PM",
+          "dawkins": "03:00 PM",
+          "toll_road": "03:15 PM",
+          "city": "03:30 PM",
+          "cross_roads": "03:37 PM"
+        },
+        {
+          "christian_gardens": "03:40 PM",
+          "waterford": "03:55 PM",
+          "dawkins": "04:00 PM",
+          "toll_road": "04:15 PM",
+          "city": "04:30 PM",
+          "cross_roads": "04:37 PM"
+        },
+        {
+          "christian_gardens": "04:40 PM",
+          "waterford": "04:55 PM",
+          "dawkins": "05:00 PM",
+          "toll_road": "05:15 PM",
+          "city": "05:30 PM",
+          "cross_roads": "05:37 PM"
+        },
+        {
+          "christian_gardens": "05:50 PM",
+          "waterford": "06:05 PM",
+          "dawkins": "06:10 PM",
+          "toll_road": "06:25 PM",
+          "city": "06:40 PM",
+          "cross_roads": "06:47 PM"
+        },
+        {
+          "christian_gardens": "06:50 PM",
+          "waterford": "07:05 PM",
+          "dawkins": "07:15 PM",
+          "toll_road": "07:30 PM",
+          "city": "07:45 PM",
+          "cross_roads": "07:58 PM"
+        },
+        {
+          "christian_gardens": "08:00 PM",
+          "waterford": "08:15 PM",
+          "dawkins": "08:25 PM",
+          "toll_road": "08:40 PM",
+          "city": "08:55 PM",
+          "cross_roads": "09:08 PM"
+        }
+      ],
+      "saturdays": [],
+      "sundays": [],
+      "public_holidays": []
+    },
+    "stop_coords": [
+      {
+        "name": "Christian Gardens",
+        "coords": [
+          17.9731,
+          -76.9278
+        ]
+      },
+      {
+        "name": "Waterford",
+        "coords": [
+          17.9612,
+          -76.9341
+        ]
+      },
+      {
+        "name": "Dawkins Drive",
+        "coords": [
+          17.9571,
+          -76.9401
+        ]
+      },
+      {
+        "name": "Toll Road / Marcus Garvey",
+        "coords": [
+          17.968,
+          -76.9012
+        ]
+      },
+      {
+        "name": "City",
+        "coords": [
+          17.9971,
+          -76.7936
+        ]
+      },
+      {
+        "name": "Cross Roads",
+        "coords": [
+          18.0056,
+          -76.7889
+        ]
+      }
+    ]
+  },
+  {
+    "route": "83",
+    "name": "Half-Way-Tree - City",
+    "depot": "Kingston",
+    "valid_from": "2026-01-07",
+    "valid_to": "2026-03-31",
+    "stops": [
+      "City",
+      "Windward Road / Mountain View Ave",
+      "Excelsior High School",
+      "Half-Way-Tree"
+    ],
+    "schedules": {
+      "weekdays": [
+        {
+          "city": "05:15 AM",
+          "windward": "05:30 AM",
+          "excelsior": "05:38 AM",
+          "hwt": "05:49 AM"
+        },
+        {
+          "city": "05:30 AM",
+          "windward": "05:48 AM",
+          "excelsior": "05:56 AM",
+          "hwt": "06:08 AM"
+        },
+        {
+          "city": "05:15 AM",
+          "windward": "05:25 AM",
+          "excelsior": "05:33 AM",
+          "hwt": "05:48 AM"
+        },
+        {
+          "city": "05:35 AM",
+          "windward": "05:45 AM",
+          "excelsior": "05:53 AM",
+          "hwt": "06:08 AM"
+        },
+        {
+          "city": "05:55 AM",
+          "windward": "05:55 AM",
+          "excelsior": "06:03 AM",
+          "hwt": "06:18 AM"
+        },
+        {
+          "city": "06:15 AM",
+          "windward": "06:25 AM",
+          "excelsior": "06:33 AM",
+          "hwt": "06:53 AM"
+        },
+        {
+          "city": "06:35 AM",
+          "windward": "06:53 AM",
+          "excelsior": "07:03 AM",
+          "hwt": "07:23 AM"
+        },
+        {
+          "city": "06:55 AM",
+          "windward": "07:13 AM",
+          "excelsior": "07:23 AM",
+          "hwt": "07:43 AM"
+        },
+        {
+          "city": "07:20 AM",
+          "windward": "07:38 AM",
+          "excelsior": "07:48 AM",
+          "hwt": "08:08 AM"
+        },
+        {
+          "city": "07:50 AM",
+          "windward": "08:08 AM",
+          "excelsior": "08:18 AM",
+          "hwt": "08:38 AM"
+        },
+        {
+          "city": "08:20 AM",
+          "windward": "08:38 AM",
+          "excelsior": "08:48 AM",
+          "hwt": "09:08 AM"
+        },
+        {
+          "city": "08:45 AM",
+          "windward": "09:03 AM",
+          "excelsior": "09:11 AM",
+          "hwt": "09:35 AM"
+        },
+        {
+          "city": "09:10 AM",
+          "windward": "09:22 AM",
+          "excelsior": "09:30 AM",
+          "hwt": "09:54 AM"
+        },
+        {
+          "city": "09:40 AM",
+          "windward": "09:52 AM",
+          "excelsior": "10:00 AM",
+          "hwt": "10:24 AM"
+        },
+        {
+          "city": "10:10 AM",
+          "windward": "10:22 AM",
+          "excelsior": "10:30 AM",
+          "hwt": "10:54 AM"
+        },
+        {
+          "city": "10:35 AM",
+          "windward": "10:47 AM",
+          "excelsior": "10:55 AM",
+          "hwt": "11:19 AM"
+        },
+        {
+          "city": "10:55 AM",
+          "windward": "11:07 AM",
+          "excelsior": "11:15 AM",
+          "hwt": "11:39 AM"
+        },
+        {
+          "city": "11:25 AM",
+          "windward": "11:37 AM",
+          "excelsior": "11:45 AM",
+          "hwt": "12:09 PM"
+        },
+        {
+          "city": "11:55 AM",
+          "windward": "12:07 PM",
+          "excelsior": "12:17 PM",
+          "hwt": "12:43 PM"
+        },
+        {
+          "city": "12:20 PM",
+          "windward": "12:35 PM",
+          "excelsior": "12:45 PM",
+          "hwt": "01:11 PM"
+        },
+        {
+          "city": "12:40 PM",
+          "windward": "12:55 PM",
+          "excelsior": "01:05 PM",
+          "hwt": "01:31 PM"
+        },
+        {
+          "city": "01:05 PM",
+          "windward": "01:20 PM",
+          "excelsior": "01:30 PM",
+          "hwt": "01:56 PM"
+        },
+        {
+          "city": "01:32 PM",
+          "windward": "01:47 PM",
+          "excelsior": "01:57 PM",
+          "hwt": "02:23 PM"
+        },
+        {
+          "city": "02:02 PM",
+          "windward": "02:20 PM",
+          "excelsior": "02:30 PM",
+          "hwt": "03:00 PM"
+        },
+        {
+          "city": "02:27 PM",
+          "windward": "02:45 PM",
+          "excelsior": "02:55 PM",
+          "hwt": "03:25 PM"
+        },
+        {
+          "city": "03:02 PM",
+          "windward": "03:20 PM",
+          "excelsior": "03:30 PM",
+          "hwt": "04:00 PM"
+        },
+        {
+          "city": "03:37 PM",
+          "windward": "03:55 PM",
+          "excelsior": "04:05 PM",
+          "hwt": "04:35 PM"
+        },
+        {
+          "city": "04:07 PM",
+          "windward": "04:25 PM",
+          "excelsior": "04:35 PM",
+          "hwt": "05:05 PM"
+        },
+        {
+          "city": "04:37 PM",
+          "windward": "04:55 PM",
+          "excelsior": "05:05 PM",
+          "hwt": "05:35 PM"
+        },
+        {
+          "city": "05:12 PM",
+          "windward": "05:30 PM",
+          "excelsior": "05:40 PM",
+          "hwt": "06:10 PM"
+        },
+        {
+          "city": "05:47 PM",
+          "windward": "06:05 PM",
+          "excelsior": "06:15 PM",
+          "hwt": "06:45 PM"
+        },
+        {
+          "city": "06:17 PM",
+          "windward": "06:35 PM",
+          "excelsior": "06:45 PM",
+          "hwt": "07:15 PM"
+        },
+        {
+          "city": "06:47 PM",
+          "windward": "07:05 PM",
+          "excelsior": "07:12 PM",
+          "hwt": "07:27 PM"
+        },
+        {
+          "city": "07:17 PM",
+          "windward": "07:27 PM",
+          "excelsior": "07:34 PM",
+          "hwt": "07:49 PM"
+        },
+        {
+          "city": "07:52 PM",
+          "windward": "08:02 PM",
+          "excelsior": "08:09 PM",
+          "hwt": "08:24 PM"
+        },
+        {
+          "city": "08:07 PM",
+          "windward": "08:17 PM",
+          "excelsior": "08:24 PM",
+          "hwt": "08:39 PM"
+        },
+        {
+          "city": "08:42 PM",
+          "windward": "08:52 PM",
+          "excelsior": "08:59 PM",
+          "hwt": "09:14 PM"
+        }
+      ],
+      "saturdays": [
+        {
+          "city": "05:00 AM",
+          "windward": "05:15 AM",
+          "excelsior": "05:25 AM",
+          "hwt": "05:40 AM"
+        },
+        {
+          "city": "05:20 AM",
+          "windward": "05:35 AM",
+          "excelsior": "05:45 AM",
+          "hwt": "06:00 AM"
+        },
+        {
+          "city": "05:00 AM",
+          "windward": "05:09 AM",
+          "excelsior": "05:19 AM",
+          "hwt": "05:34 AM"
+        },
+        {
+          "city": "05:25 AM",
+          "windward": "05:34 AM",
+          "excelsior": "05:44 AM",
+          "hwt": "05:59 AM"
+        },
+        {
+          "city": "05:50 AM",
+          "windward": "05:59 AM",
+          "excelsior": "06:09 AM",
+          "hwt": "06:24 AM"
+        },
+        {
+          "city": "06:08 AM",
+          "windward": "06:17 AM",
+          "excelsior": "06:27 AM",
+          "hwt": "06:42 AM"
+        },
+        {
+          "city": "06:26 AM",
+          "windward": "06:35 AM",
+          "excelsior": "06:45 AM",
+          "hwt": "07:00 AM"
+        },
+        {
+          "city": "06:46 AM",
+          "windward": "07:00 AM",
+          "excelsior": "07:10 AM",
+          "hwt": "07:25 AM"
+        },
+        {
+          "city": "07:22 AM",
+          "windward": "07:36 AM",
+          "excelsior": "07:46 AM",
+          "hwt": "08:01 AM"
+        },
+        {
+          "city": "07:40 AM",
+          "windward": "07:54 AM",
+          "excelsior": "08:04 AM",
+          "hwt": "08:19 AM"
+        },
+        {
+          "city": "07:58 AM",
+          "windward": "08:12 AM",
+          "excelsior": "08:22 AM",
+          "hwt": "08:37 AM"
+        },
+        {
+          "city": "08:20 AM",
+          "windward": "08:34 AM",
+          "excelsior": "08:44 AM",
+          "hwt": "08:59 AM"
+        },
+        {
+          "city": "08:56 AM",
+          "windward": "09:10 AM",
+          "excelsior": "09:20 AM",
+          "hwt": "09:35 AM"
+        },
+        {
+          "city": "09:14 AM",
+          "windward": "09:28 AM",
+          "excelsior": "09:38 AM",
+          "hwt": "09:53 AM"
+        },
+        {
+          "city": "09:32 AM",
+          "windward": "09:46 AM",
+          "excelsior": "09:56 AM",
+          "hwt": "10:11 AM"
+        },
+        {
+          "city": "09:54 AM",
+          "windward": "10:08 AM",
+          "excelsior": "10:18 AM",
+          "hwt": "10:33 AM"
+        },
+        {
+          "city": "10:30 AM",
+          "windward": "10:44 AM",
+          "excelsior": "10:54 AM",
+          "hwt": "11:09 AM"
+        },
+        {
+          "city": "10:50 AM",
+          "windward": "11:04 AM",
+          "excelsior": "11:14 AM",
+          "hwt": "11:29 AM"
+        },
+        {
+          "city": "11:10 AM",
+          "windward": "11:24 AM",
+          "excelsior": "11:34 AM",
+          "hwt": "11:49 AM"
+        },
+        {
+          "city": "11:30 AM",
+          "windward": "11:44 AM",
+          "excelsior": "11:54 AM",
+          "hwt": "12:09 PM"
+        },
+        {
+          "city": "12:25 PM",
+          "windward": "12:39 PM",
+          "excelsior": "12:49 PM",
+          "hwt": "01:04 PM"
+        },
+        {
+          "city": "01:05 PM",
+          "windward": "01:19 PM",
+          "excelsior": "01:29 PM",
+          "hwt": "01:44 PM"
+        },
+        {
+          "city": "01:45 PM",
+          "windward": "01:59 PM",
+          "excelsior": "02:09 PM",
+          "hwt": "02:24 PM"
+        },
+        {
+          "city": "02:03 PM",
+          "windward": "02:17 PM",
+          "excelsior": "02:27 PM",
+          "hwt": "02:42 PM"
+        },
+        {
+          "city": "02:21 PM",
+          "windward": "02:35 PM",
+          "excelsior": "02:45 PM",
+          "hwt": "03:00 PM"
+        },
+        {
+          "city": "02:41 PM",
+          "windward": "02:55 PM",
+          "excelsior": "03:05 PM",
+          "hwt": "03:20 PM"
+        },
+        {
+          "city": "03:24 PM",
+          "windward": "03:38 PM",
+          "excelsior": "03:48 PM",
+          "hwt": "04:03 PM"
+        },
+        {
+          "city": "03:42 PM",
+          "windward": "03:56 PM",
+          "excelsior": "04:06 PM",
+          "hwt": "04:21 PM"
+        },
+        {
+          "city": "04:00 PM",
+          "windward": "04:14 PM",
+          "excelsior": "04:24 PM",
+          "hwt": "04:39 PM"
+        },
+        {
+          "city": "04:18 PM",
+          "windward": "04:32 PM",
+          "excelsior": "04:42 PM",
+          "hwt": "04:57 PM"
+        },
+        {
+          "city": "05:01 PM",
+          "windward": "05:15 PM",
+          "excelsior": "05:25 PM",
+          "hwt": "05:40 PM"
+        },
+        {
+          "city": "05:19 PM",
+          "windward": "05:33 PM",
+          "excelsior": "05:43 PM",
+          "hwt": "05:58 PM"
+        },
+        {
+          "city": "05:37 PM",
+          "windward": "05:51 PM",
+          "excelsior": "06:01 PM",
+          "hwt": "06:16 PM"
+        },
+        {
+          "city": "05:55 PM",
+          "windward": "06:09 PM",
+          "excelsior": "06:19 PM",
+          "hwt": "06:34 PM"
+        },
+        {
+          "city": "06:35 PM",
+          "windward": "06:49 PM",
+          "excelsior": "06:59 PM",
+          "hwt": "07:14 PM"
+        },
+        {
+          "city": "06:53 PM",
+          "windward": "07:07 PM",
+          "excelsior": "07:17 PM",
+          "hwt": "07:32 PM"
+        },
+        {
+          "city": "07:11 PM",
+          "windward": "07:25 PM",
+          "excelsior": "07:35 PM",
+          "hwt": "07:50 PM"
+        },
+        {
+          "city": "07:29 PM",
+          "windward": "07:43 PM",
+          "excelsior": "07:53 PM",
+          "hwt": "08:08 PM"
+        },
+        {
+          "city": "08:09 PM",
+          "windward": "08:23 PM",
+          "excelsior": "08:33 PM",
+          "hwt": "08:48 PM"
+        },
+        {
+          "city": "08:27 PM",
+          "windward": "08:41 PM",
+          "excelsior": "08:51 PM",
+          "hwt": "09:06 PM"
+        },
+        {
+          "city": "08:45 PM",
+          "windward": "08:59 PM",
+          "excelsior": "09:09 PM",
+          "hwt": "09:24 PM"
+        },
+        {
+          "city": "09:03 PM",
+          "windward": "09:17 PM",
+          "excelsior": "09:27 PM",
+          "hwt": "09:42 PM"
+        },
+        {
+          "city": "09:45 PM",
+          "windward": "09:59 PM",
+          "excelsior": "10:09 PM",
+          "hwt": "10:24 PM"
+        }
+      ],
+      "sundays": [
+        {
+          "city": "05:30 AM",
+          "windward": "05:42 AM",
+          "excelsior": "05:47 AM",
+          "hwt": "06:02 AM"
+        },
+        {
+          "city": "05:45 AM",
+          "windward": "05:57 AM",
+          "excelsior": "06:02 AM",
+          "hwt": "06:17 AM"
+        },
+        {
+          "city": "06:00 AM",
+          "windward": "06:12 AM",
+          "excelsior": "06:17 AM",
+          "hwt": "06:32 AM"
+        },
+        {
+          "city": "06:10 AM",
+          "windward": "06:19 AM",
+          "excelsior": "06:24 AM",
+          "hwt": "06:36 AM"
+        },
+        {
+          "city": "06:25 AM",
+          "windward": "06:34 AM",
+          "excelsior": "06:39 AM",
+          "hwt": "06:51 AM"
+        },
+        {
+          "city": "06:40 AM",
+          "windward": "06:49 AM",
+          "excelsior": "06:54 AM",
+          "hwt": "07:06 AM"
+        },
+        {
+          "city": "07:20 AM",
+          "windward": "07:29 AM",
+          "excelsior": "07:34 AM",
+          "hwt": "07:46 AM"
+        },
+        {
+          "city": "07:38 AM",
+          "windward": "07:47 AM",
+          "excelsior": "07:52 AM",
+          "hwt": "08:04 AM"
+        },
+        {
+          "city": "07:56 AM",
+          "windward": "08:05 AM",
+          "excelsior": "08:10 AM",
+          "hwt": "08:22 AM"
+        },
+        {
+          "city": "08:32 AM",
+          "windward": "08:41 AM",
+          "excelsior": "08:46 AM",
+          "hwt": "08:58 AM"
+        },
+        {
+          "city": "08:50 AM",
+          "windward": "08:59 AM",
+          "excelsior": "09:04 AM",
+          "hwt": "09:16 AM"
+        },
+        {
+          "city": "09:08 AM",
+          "windward": "09:17 AM",
+          "excelsior": "09:22 AM",
+          "hwt": "09:34 AM"
+        },
+        {
+          "city": "09:44 AM",
+          "windward": "09:53 AM",
+          "excelsior": "09:58 AM",
+          "hwt": "10:10 AM"
+        },
+        {
+          "city": "10:02 AM",
+          "windward": "10:11 AM",
+          "excelsior": "10:16 AM",
+          "hwt": "10:28 AM"
+        },
+        {
+          "city": "10:20 AM",
+          "windward": "10:29 AM",
+          "excelsior": "10:34 AM",
+          "hwt": "10:46 AM"
+        },
+        {
+          "city": "10:56 AM",
+          "windward": "11:05 AM",
+          "excelsior": "11:10 AM",
+          "hwt": "11:22 AM"
+        },
+        {
+          "city": "11:14 AM",
+          "windward": "11:23 AM",
+          "excelsior": "11:28 AM",
+          "hwt": "11:40 AM"
+        },
+        {
+          "city": "11:32 AM",
+          "windward": "11:41 AM",
+          "excelsior": "11:46 AM",
+          "hwt": "11:58 AM"
+        },
+        {
+          "city": "12:08 PM",
+          "windward": "12:17 PM",
+          "excelsior": "12:22 PM",
+          "hwt": "12:34 PM"
+        },
+        {
+          "city": "12:26 PM",
+          "windward": "12:35 PM",
+          "excelsior": "12:40 PM",
+          "hwt": "12:52 PM"
+        },
+        {
+          "city": "12:44 PM",
+          "windward": "12:53 PM",
+          "excelsior": "12:58 PM",
+          "hwt": "01:10 PM"
+        },
+        {
+          "city": "01:20 PM",
+          "windward": "01:29 PM",
+          "excelsior": "01:34 PM",
+          "hwt": "01:46 PM"
+        },
+        {
+          "city": "01:38 PM",
+          "windward": "01:47 PM",
+          "excelsior": "01:52 PM",
+          "hwt": "02:04 PM"
+        },
+        {
+          "city": "02:32 PM",
+          "windward": "02:41 PM",
+          "excelsior": "02:46 PM",
+          "hwt": "02:58 PM"
+        },
+        {
+          "city": "02:50 PM",
+          "windward": "02:59 PM",
+          "excelsior": "03:04 PM",
+          "hwt": "03:16 PM"
+        },
+        {
+          "city": "03:08 PM",
+          "windward": "03:17 PM",
+          "excelsior": "03:22 PM",
+          "hwt": "03:34 PM"
+        },
+        {
+          "city": "03:44 PM",
+          "windward": "03:53 PM",
+          "excelsior": "03:58 PM",
+          "hwt": "04:10 PM"
+        },
+        {
+          "city": "04:02 PM",
+          "windward": "04:11 PM",
+          "excelsior": "04:16 PM",
+          "hwt": "04:28 PM"
+        },
+        {
+          "city": "04:20 PM",
+          "windward": "04:29 PM",
+          "excelsior": "04:34 PM",
+          "hwt": "04:46 PM"
+        },
+        {
+          "city": "04:56 PM",
+          "windward": "05:05 PM",
+          "excelsior": "05:10 PM",
+          "hwt": "05:22 PM"
+        },
+        {
+          "city": "05:14 PM",
+          "windward": "05:23 PM",
+          "excelsior": "05:28 PM",
+          "hwt": "05:40 PM"
+        },
+        {
+          "city": "05:32 PM",
+          "windward": "05:41 PM",
+          "excelsior": "05:46 PM",
+          "hwt": "05:58 PM"
+        },
+        {
+          "city": "06:08 PM",
+          "windward": "06:17 PM",
+          "excelsior": "06:22 PM",
+          "hwt": "06:34 PM"
+        },
+        {
+          "city": "06:26 PM",
+          "windward": "06:35 PM",
+          "excelsior": "06:40 PM",
+          "hwt": "06:52 PM"
+        },
+        {
+          "city": "06:44 PM",
+          "windward": "06:53 PM",
+          "excelsior": "06:58 PM",
+          "hwt": "07:10 PM"
+        },
+        {
+          "city": "07:20 PM",
+          "windward": "07:29 PM",
+          "excelsior": "07:34 PM",
+          "hwt": "07:46 PM"
+        },
+        {
+          "city": "07:38 PM",
+          "windward": "07:47 PM",
+          "excelsior": "07:52 PM",
+          "hwt": "08:04 PM"
+        },
+        {
+          "city": "07:56 PM",
+          "windward": "08:05 PM",
+          "excelsior": "08:10 PM",
+          "hwt": "08:22 PM"
+        },
+        {
+          "city": "08:31 PM",
+          "windward": "08:40 PM",
+          "excelsior": "08:45 PM",
+          "hwt": "08:57 PM"
+        },
+        {
+          "city": "09:06 PM",
+          "windward": "09:15 PM",
+          "excelsior": "09:20 PM",
+          "hwt": "09:32 PM"
+        },
+        {
+          "city": "09:41 PM",
+          "windward": "09:50 PM",
+          "excelsior": "09:55 PM",
+          "hwt": "10:07 PM"
+        }
+      ],
+      "public_holidays": [
+        {
+          "city": "05:30 AM",
+          "windward": "05:42 AM",
+          "excelsior": "05:47 AM",
+          "hwt": "06:02 AM"
+        },
+        {
+          "city": "05:45 AM",
+          "windward": "05:57 AM",
+          "excelsior": "06:02 AM",
+          "hwt": "06:17 AM"
+        },
+        {
+          "city": "06:00 AM",
+          "windward": "06:12 AM",
+          "excelsior": "06:17 AM",
+          "hwt": "06:32 AM"
+        },
+        {
+          "city": "06:10 AM",
+          "windward": "06:19 AM",
+          "excelsior": "06:24 AM",
+          "hwt": "06:36 AM"
+        },
+        {
+          "city": "06:25 AM",
+          "windward": "06:34 AM",
+          "excelsior": "06:39 AM",
+          "hwt": "06:51 AM"
+        },
+        {
+          "city": "06:40 AM",
+          "windward": "06:49 AM",
+          "excelsior": "06:54 AM",
+          "hwt": "07:06 AM"
+        },
+        {
+          "city": "07:20 AM",
+          "windward": "07:29 AM",
+          "excelsior": "07:34 AM",
+          "hwt": "07:46 AM"
+        },
+        {
+          "city": "07:38 AM",
+          "windward": "07:47 AM",
+          "excelsior": "07:52 AM",
+          "hwt": "08:04 AM"
+        },
+        {
+          "city": "07:56 AM",
+          "windward": "08:05 AM",
+          "excelsior": "08:10 AM",
+          "hwt": "08:22 AM"
+        },
+        {
+          "city": "08:32 AM",
+          "windward": "08:41 AM",
+          "excelsior": "08:46 AM",
+          "hwt": "08:58 AM"
+        },
+        {
+          "city": "08:50 AM",
+          "windward": "08:59 AM",
+          "excelsior": "09:04 AM",
+          "hwt": "09:16 AM"
+        },
+        {
+          "city": "09:08 AM",
+          "windward": "09:17 AM",
+          "excelsior": "09:22 AM",
+          "hwt": "09:34 AM"
+        },
+        {
+          "city": "09:44 AM",
+          "windward": "09:53 AM",
+          "excelsior": "09:58 AM",
+          "hwt": "10:10 AM"
+        },
+        {
+          "city": "10:02 AM",
+          "windward": "10:11 AM",
+          "excelsior": "10:16 AM",
+          "hwt": "10:28 AM"
+        },
+        {
+          "city": "10:20 AM",
+          "windward": "10:29 AM",
+          "excelsior": "10:34 AM",
+          "hwt": "10:46 AM"
+        },
+        {
+          "city": "10:56 AM",
+          "windward": "11:05 AM",
+          "excelsior": "11:10 AM",
+          "hwt": "11:22 AM"
+        },
+        {
+          "city": "11:14 AM",
+          "windward": "11:23 AM",
+          "excelsior": "11:28 AM",
+          "hwt": "11:40 AM"
+        },
+        {
+          "city": "11:32 AM",
+          "windward": "11:41 AM",
+          "excelsior": "11:46 AM",
+          "hwt": "11:58 AM"
+        },
+        {
+          "city": "12:08 PM",
+          "windward": "12:17 PM",
+          "excelsior": "12:22 PM",
+          "hwt": "12:34 PM"
+        },
+        {
+          "city": "12:26 PM",
+          "windward": "12:35 PM",
+          "excelsior": "12:40 PM",
+          "hwt": "12:52 PM"
+        },
+        {
+          "city": "12:44 PM",
+          "windward": "12:53 PM",
+          "excelsior": "12:58 PM",
+          "hwt": "01:10 PM"
+        },
+        {
+          "city": "01:20 PM",
+          "windward": "01:29 PM",
+          "excelsior": "01:34 PM",
+          "hwt": "01:46 PM"
+        },
+        {
+          "city": "01:38 PM",
+          "windward": "01:47 PM",
+          "excelsior": "01:52 PM",
+          "hwt": "02:04 PM"
+        },
+        {
+          "city": "02:32 PM",
+          "windward": "02:41 PM",
+          "excelsior": "02:46 PM",
+          "hwt": "02:58 PM"
+        },
+        {
+          "city": "02:50 PM",
+          "windward": "02:59 PM",
+          "excelsior": "03:04 PM",
+          "hwt": "03:16 PM"
+        },
+        {
+          "city": "03:08 PM",
+          "windward": "03:17 PM",
+          "excelsior": "03:22 PM",
+          "hwt": "03:34 PM"
+        },
+        {
+          "city": "03:44 PM",
+          "windward": "03:53 PM",
+          "excelsior": "03:58 PM",
+          "hwt": "04:10 PM"
+        },
+        {
+          "city": "04:02 PM",
+          "windward": "04:11 PM",
+          "excelsior": "04:16 PM",
+          "hwt": "04:28 PM"
+        },
+        {
+          "city": "04:20 PM",
+          "windward": "04:29 PM",
+          "excelsior": "04:34 PM",
+          "hwt": "04:46 PM"
+        },
+        {
+          "city": "04:56 PM",
+          "windward": "05:05 PM",
+          "excelsior": "05:10 PM",
+          "hwt": "05:22 PM"
+        },
+        {
+          "city": "05:14 PM",
+          "windward": "05:23 PM",
+          "excelsior": "05:28 PM",
+          "hwt": "05:40 PM"
+        },
+        {
+          "city": "05:32 PM",
+          "windward": "05:41 PM",
+          "excelsior": "05:46 PM",
+          "hwt": "05:58 PM"
+        },
+        {
+          "city": "06:08 PM",
+          "windward": "06:17 PM",
+          "excelsior": "06:22 PM",
+          "hwt": "06:34 PM"
+        },
+        {
+          "city": "06:26 PM",
+          "windward": "06:35 PM",
+          "excelsior": "06:40 PM",
+          "hwt": "06:52 PM"
+        },
+        {
+          "city": "06:44 PM",
+          "windward": "06:53 PM",
+          "excelsior": "06:58 PM",
+          "hwt": "07:10 PM"
+        },
+        {
+          "city": "07:20 PM",
+          "windward": "07:29 PM",
+          "excelsior": "07:34 PM",
+          "hwt": "07:46 PM"
+        },
+        {
+          "city": "07:38 PM",
+          "windward": "07:47 PM",
+          "excelsior": "07:52 PM",
+          "hwt": "08:04 PM"
+        },
+        {
+          "city": "07:56 PM",
+          "windward": "08:05 PM",
+          "excelsior": "08:10 PM",
+          "hwt": "08:22 PM"
+        },
+        {
+          "city": "08:31 PM",
+          "windward": "08:40 PM",
+          "excelsior": "08:45 PM",
+          "hwt": "08:57 PM"
+        },
+        {
+          "city": "09:06 PM",
+          "windward": "09:15 PM",
+          "excelsior": "09:20 PM",
+          "hwt": "09:32 PM"
+        },
+        {
+          "city": "09:41 PM",
+          "windward": "09:50 PM",
+          "excelsior": "09:55 PM",
+          "hwt": "10:07 PM"
+        }
+      ]
+    },
+    "stop_coords": [
+      {
+        "name": "City",
+        "coords": [
+          17.9971,
+          -76.7936
+        ]
+      },
+      {
+        "name": "Windward Road / Mountain View Ave",
+        "coords": [
+          17.9989,
+          -76.7701
+        ]
+      },
+      {
+        "name": "Excelsior High School",
+        "coords": [
+          17.9965,
+          -76.7798
+        ]
+      },
+      {
+        "name": "Half-Way-Tree",
+        "coords": [
+          18.012,
+          -76.7958
+        ]
+      }
+    ]
+  },
+  {
+    "route": "44",
+    "name": "Great House Circle - City",
+    "depot": "Kingston",
+    "valid_from": "2026-01-07",
+    "valid_to": "2026-03-31",
+    "stops": [
+      "Great House Circle",
+      "Red Hills Road / White Hall Ave",
+      "Half-Way-Tree",
+      "Cross Roads",
+      "City"
+    ],
+    "schedules": {
+      "weekdays": [
+        {
+          "great_house": "05:00 AM",
+          "red_hills": "05:15 AM",
+          "hwt": "05:29 AM",
+          "cross_roads": "05:37 AM",
+          "city": "05:45 AM"
+        },
+        {
+          "great_house": "05:40 AM",
+          "red_hills": "05:55 AM",
+          "hwt": "06:15 AM",
+          "cross_roads": "06:30 AM",
+          "city": "06:48 AM"
+        },
+        {
+          "great_house": "06:45 AM",
+          "red_hills": "07:05 AM",
+          "hwt": "07:35 AM",
+          "cross_roads": "08:00 AM",
+          "city": "08:18 AM"
+        },
+        {
+          "great_house": "08:05 AM",
+          "red_hills": "08:25 AM",
+          "hwt": "08:55 AM",
+          "cross_roads": "09:20 AM",
+          "city": "09:38 AM"
+        },
+        {
+          "great_house": "09:25 AM",
+          "red_hills": "09:45 AM",
+          "hwt": "10:10 AM",
+          "cross_roads": "10:30 AM",
+          "city": "10:50 AM"
+        },
+        {
+          "great_house": "10:45 AM",
+          "red_hills": "11:05 AM",
+          "hwt": "11:30 AM",
+          "cross_roads": "11:50 AM",
+          "city": "12:10 PM"
+        },
+        {
+          "great_house": "12:05 PM",
+          "red_hills": "12:23 PM",
+          "hwt": "12:40 PM",
+          "cross_roads": "12:55 PM",
+          "city": "01:10 PM"
+        },
+        {
+          "great_house": "01:25 PM",
+          "red_hills": "01:43 PM",
+          "hwt": "02:00 PM",
+          "cross_roads": "02:15 PM",
+          "city": "02:30 PM"
+        },
+        {
+          "great_house": "02:35 PM",
+          "red_hills": "02:53 PM",
+          "hwt": "03:10 PM",
+          "cross_roads": "03:25 PM",
+          "city": "03:40 PM"
+        },
+        {
+          "great_house": "03:50 PM",
+          "red_hills": "04:08 PM",
+          "hwt": "04:25 PM",
+          "cross_roads": "04:40 PM",
+          "city": "04:55 PM"
+        },
+        {
+          "great_house": "05:05 PM",
+          "red_hills": "05:23 PM",
+          "hwt": "05:40 PM",
+          "cross_roads": "05:55 PM",
+          "city": "06:10 PM"
+        },
+        {
+          "great_house": "06:25 PM",
+          "red_hills": "06:43 PM",
+          "hwt": "06:59 PM",
+          "cross_roads": "07:14 PM",
+          "city": "07:29 PM"
+        },
+        {
+          "great_house": "07:30 PM",
+          "red_hills": "07:48 PM",
+          "hwt": "08:04 PM",
+          "cross_roads": "08:16 PM",
+          "city": "08:26 PM"
+        },
+        {
+          "great_house": "08:45 PM",
+          "red_hills": "09:03 PM",
+          "hwt": "09:18 PM",
+          "cross_roads": "09:28 PM",
+          "city": "09:36 PM"
+        }
+      ],
+      "saturdays": [
+        {
+          "great_house": "06:00 AM",
+          "red_hills": "06:08 AM",
+          "hwt": "06:18 AM",
+          "cross_roads": "06:26 AM",
+          "city": "06:36 AM"
+        },
+        {
+          "great_house": "05:45 AM",
+          "red_hills": "05:58 AM",
+          "hwt": "06:07 AM",
+          "cross_roads": "06:17 AM",
+          "city": "06:25 AM"
+        },
+        {
+          "great_house": "06:40 AM",
+          "red_hills": "06:55 AM",
+          "hwt": "07:04 AM",
+          "cross_roads": "07:14 AM",
+          "city": "07:22 AM"
+        },
+        {
+          "great_house": "07:20 AM",
+          "red_hills": "07:35 AM",
+          "hwt": "07:44 AM",
+          "cross_roads": "07:54 AM",
+          "city": "08:02 AM"
+        },
+        {
+          "great_house": "08:10 AM",
+          "red_hills": "08:25 AM",
+          "hwt": "08:34 AM",
+          "cross_roads": "08:44 AM",
+          "city": "08:52 AM"
+        },
+        {
+          "great_house": "09:00 AM",
+          "red_hills": "09:15 AM",
+          "hwt": "09:27 AM",
+          "cross_roads": "09:40 AM",
+          "city": "09:52 AM"
+        },
+        {
+          "great_house": "09:50 AM",
+          "red_hills": "10:07 AM",
+          "hwt": "10:19 AM",
+          "cross_roads": "10:32 AM",
+          "city": "10:44 AM"
+        },
+        {
+          "great_house": "10:50 AM",
+          "red_hills": "11:07 AM",
+          "hwt": "11:19 AM",
+          "cross_roads": "11:32 AM",
+          "city": "11:44 AM"
+        },
+        {
+          "great_house": "11:45 AM",
+          "red_hills": "12:02 PM",
+          "hwt": "12:14 PM",
+          "cross_roads": "12:24 PM",
+          "city": "12:34 PM"
+        },
+        {
+          "great_house": "12:40 PM",
+          "red_hills": "12:57 PM",
+          "hwt": "01:09 PM",
+          "cross_roads": "01:19 PM",
+          "city": "01:29 PM"
+        },
+        {
+          "great_house": "01:30 PM",
+          "red_hills": "01:47 PM",
+          "hwt": "01:59 PM",
+          "cross_roads": "02:09 PM",
+          "city": "02:19 PM"
+        },
+        {
+          "great_house": "02:25 PM",
+          "red_hills": "02:42 PM",
+          "hwt": "02:54 PM",
+          "cross_roads": "03:04 PM",
+          "city": "03:14 PM"
+        },
+        {
+          "great_house": "03:15 PM",
+          "red_hills": "03:32 PM",
+          "hwt": "03:44 PM",
+          "cross_roads": "03:54 PM",
+          "city": "04:04 PM"
+        },
+        {
+          "great_house": "04:10 PM",
+          "red_hills": "04:27 PM",
+          "hwt": "04:39 PM",
+          "cross_roads": "04:49 PM",
+          "city": "04:59 PM"
+        },
+        {
+          "great_house": "05:00 PM",
+          "red_hills": "05:17 PM",
+          "hwt": "05:29 PM",
+          "cross_roads": "05:39 PM",
+          "city": "05:49 PM"
+        },
+        {
+          "great_house": "05:55 PM",
+          "red_hills": "06:12 PM",
+          "hwt": "06:21 PM",
+          "cross_roads": "06:31 PM",
+          "city": "06:41 PM"
+        },
+        {
+          "great_house": "06:45 PM",
+          "red_hills": "07:00 PM",
+          "hwt": "07:09 PM",
+          "cross_roads": "07:19 PM",
+          "city": "07:29 PM"
+        },
+        {
+          "great_house": "07:40 PM",
+          "red_hills": "07:55 PM",
+          "hwt": "08:04 PM",
+          "cross_roads": "08:14 PM",
+          "city": "08:24 PM"
+        },
+        {
+          "great_house": "08:35 PM",
+          "red_hills": "08:48 PM",
+          "hwt": "08:57 PM",
+          "cross_roads": "09:07 PM",
+          "city": "09:17 PM"
+        }
+      ],
+      "sundays": [
+        {
+          "great_house": "05:45 AM",
+          "red_hills": "05:58 AM",
+          "hwt": "06:07 AM",
+          "cross_roads": "06:17 AM",
+          "city": "06:25 AM"
+        },
+        {
+          "great_house": "06:35 AM",
+          "red_hills": "06:50 AM",
+          "hwt": "06:59 AM",
+          "cross_roads": "07:09 AM",
+          "city": "07:17 AM"
+        },
+        {
+          "great_house": "07:25 AM",
+          "red_hills": "07:40 AM",
+          "hwt": "07:49 AM",
+          "cross_roads": "07:59 AM",
+          "city": "08:07 AM"
+        },
+        {
+          "great_house": "08:15 AM",
+          "red_hills": "08:30 AM",
+          "hwt": "08:39 AM",
+          "cross_roads": "08:49 AM",
+          "city": "08:57 AM"
+        },
+        {
+          "great_house": "09:05 AM",
+          "red_hills": "09:22 AM",
+          "hwt": "09:34 AM",
+          "cross_roads": "09:47 AM",
+          "city": "09:59 AM"
+        },
+        {
+          "great_house": "10:00 AM",
+          "red_hills": "10:17 AM",
+          "hwt": "10:29 AM",
+          "cross_roads": "10:42 AM",
+          "city": "10:54 AM"
+        },
+        {
+          "great_house": "11:00 AM",
+          "red_hills": "11:17 AM",
+          "hwt": "11:29 AM",
+          "cross_roads": "11:42 AM",
+          "city": "11:54 AM"
+        },
+        {
+          "great_house": "11:55 AM",
+          "red_hills": "12:12 PM",
+          "hwt": "12:24 PM",
+          "cross_roads": "12:34 PM",
+          "city": "12:44 PM"
+        },
+        {
+          "great_house": "12:50 PM",
+          "red_hills": "01:07 PM",
+          "hwt": "01:19 PM",
+          "cross_roads": "01:29 PM",
+          "city": "01:39 PM"
+        },
+        {
+          "great_house": "01:45 PM",
+          "red_hills": "02:02 PM",
+          "hwt": "02:14 PM",
+          "cross_roads": "02:24 PM",
+          "city": "02:34 PM"
+        },
+        {
+          "great_house": "02:40 PM",
+          "red_hills": "02:57 PM",
+          "hwt": "03:09 PM",
+          "cross_roads": "03:19 PM",
+          "city": "03:29 PM"
+        },
+        {
+          "great_house": "03:35 PM",
+          "red_hills": "03:52 PM",
+          "hwt": "04:04 PM",
+          "cross_roads": "04:14 PM",
+          "city": "04:24 PM"
+        },
+        {
+          "great_house": "04:30 PM",
+          "red_hills": "04:47 PM",
+          "hwt": "04:59 PM",
+          "cross_roads": "05:09 PM",
+          "city": "05:19 PM"
+        },
+        {
+          "great_house": "05:25 PM",
+          "red_hills": "05:42 PM",
+          "hwt": "05:54 PM",
+          "cross_roads": "06:04 PM",
+          "city": "06:14 PM"
+        },
+        {
+          "great_house": "06:20 PM",
+          "red_hills": "06:35 PM",
+          "hwt": "06:44 PM",
+          "cross_roads": "06:54 PM",
+          "city": "07:05 PM"
+        },
+        {
+          "great_house": "07:10 PM",
+          "red_hills": "07:25 PM",
+          "hwt": "07:34 PM",
+          "cross_roads": "07:44 PM",
+          "city": "07:54 PM"
+        },
+        {
+          "great_house": "08:00 PM",
+          "red_hills": "08:15 PM",
+          "hwt": "08:24 PM",
+          "cross_roads": "08:34 PM",
+          "city": "08:44 PM"
+        },
+        {
+          "great_house": "08:45 PM",
+          "red_hills": "08:58 PM",
+          "hwt": "09:07 PM",
+          "cross_roads": "09:17 PM",
+          "city": "09:27 PM"
+        }
+      ],
+      "public_holidays": [
+        {
+          "great_house": "05:45 AM",
+          "red_hills": "05:58 AM",
+          "hwt": "06:07 AM",
+          "cross_roads": "06:17 AM",
+          "city": "06:25 AM"
+        },
+        {
+          "great_house": "06:35 AM",
+          "red_hills": "06:50 AM",
+          "hwt": "06:59 AM",
+          "cross_roads": "07:09 AM",
+          "city": "07:17 AM"
+        },
+        {
+          "great_house": "07:25 AM",
+          "red_hills": "07:40 AM",
+          "hwt": "07:49 AM",
+          "cross_roads": "07:59 AM",
+          "city": "08:07 AM"
+        },
+        {
+          "great_house": "08:15 AM",
+          "red_hills": "08:30 AM",
+          "hwt": "08:39 AM",
+          "cross_roads": "08:49 AM",
+          "city": "08:57 AM"
+        },
+        {
+          "great_house": "09:05 AM",
+          "red_hills": "09:22 AM",
+          "hwt": "09:34 AM",
+          "cross_roads": "09:47 AM",
+          "city": "09:59 AM"
+        },
+        {
+          "great_house": "10:00 AM",
+          "red_hills": "10:17 AM",
+          "hwt": "10:29 AM",
+          "cross_roads": "10:42 AM",
+          "city": "10:54 AM"
+        },
+        {
+          "great_house": "11:00 AM",
+          "red_hills": "11:17 AM",
+          "hwt": "11:29 AM",
+          "cross_roads": "11:42 AM",
+          "city": "11:54 AM"
+        },
+        {
+          "great_house": "11:55 AM",
+          "red_hills": "12:12 PM",
+          "hwt": "12:24 PM",
+          "cross_roads": "12:34 PM",
+          "city": "12:44 PM"
+        },
+        {
+          "great_house": "12:50 PM",
+          "red_hills": "01:07 PM",
+          "hwt": "01:19 PM",
+          "cross_roads": "01:29 PM",
+          "city": "01:39 PM"
+        },
+        {
+          "great_house": "01:45 PM",
+          "red_hills": "02:02 PM",
+          "hwt": "02:14 PM",
+          "cross_roads": "02:24 PM",
+          "city": "02:34 PM"
+        },
+        {
+          "great_house": "02:40 PM",
+          "red_hills": "02:57 PM",
+          "hwt": "03:09 PM",
+          "cross_roads": "03:19 PM",
+          "city": "03:29 PM"
+        },
+        {
+          "great_house": "03:35 PM",
+          "red_hills": "03:52 PM",
+          "hwt": "04:04 PM",
+          "cross_roads": "04:14 PM",
+          "city": "04:24 PM"
+        },
+        {
+          "great_house": "04:30 PM",
+          "red_hills": "04:47 PM",
+          "hwt": "04:59 PM",
+          "cross_roads": "05:09 PM",
+          "city": "05:19 PM"
+        },
+        {
+          "great_house": "05:25 PM",
+          "red_hills": "05:42 PM",
+          "hwt": "05:54 PM",
+          "cross_roads": "06:04 PM",
+          "city": "06:14 PM"
+        },
+        {
+          "great_house": "06:20 PM",
+          "red_hills": "06:35 PM",
+          "hwt": "06:44 PM",
+          "cross_roads": "06:54 PM",
+          "city": "07:05 PM"
+        },
+        {
+          "great_house": "07:10 PM",
+          "red_hills": "07:25 PM",
+          "hwt": "07:34 PM",
+          "cross_roads": "07:44 PM",
+          "city": "07:54 PM"
+        },
+        {
+          "great_house": "08:00 PM",
+          "red_hills": "08:15 PM",
+          "hwt": "08:24 PM",
+          "cross_roads": "08:34 PM",
+          "city": "08:44 PM"
+        },
+        {
+          "great_house": "08:45 PM",
+          "red_hills": "08:58 PM",
+          "hwt": "09:07 PM",
+          "cross_roads": "09:17 PM",
+          "city": "09:27 PM"
+        }
+      ]
+    },
+    "stop_coords": [
+      {
+        "name": "Great House Circle",
+        "coords": [
+          18.0534,
+          -76.7801
+        ]
+      },
+      {
+        "name": "Red Hills Road / White Hall Ave",
+        "coords": [
+          18.0423,
+          -76.7845
+        ]
+      },
+      {
+        "name": "Half-Way-Tree",
+        "coords": [
+          18.012,
+          -76.7958
+        ]
+      },
+      {
+        "name": "Cross Roads",
+        "coords": [
+          18.0056,
+          -76.7889
+        ]
+      },
+      {
+        "name": "City",
+        "coords": [
+          17.9971,
+          -76.7936
+        ]
+      }
+    ]
+  },
+  {
+    "route": "12",
+    "name": "Naggo Head - City",
+    "depot": "Portmore",
+    "valid_from": "2026-01-07",
+    "valid_to": "2026-03-31",
+    "stops": [
+      "Naggo Head",
+      "Dawkins Drive",
+      "Toll Road / Marcus Garvey",
+      "City"
+    ],
+    "stop_coords": [
+      {
+        "name": "Naggo Head",
+        "coords": [
+          17.9502,
+          -76.9468
+        ]
+      },
+      {
+        "name": "Dawkins Drive",
+        "coords": [
+          17.9571,
+          -76.9401
+        ]
+      },
+      {
+        "name": "Toll Road / Marcus Garvey",
+        "coords": [
+          17.968,
+          -76.9012
+        ]
+      },
+      {
+        "name": "City",
+        "coords": [
+          17.9971,
+          -76.7936
+        ]
+      }
+    ],
+    "schedules": {
+      "weekdays": [
+        {
+          "naggo_head": "04:55 AM",
+          "dawkins": "05:10 AM",
+          "toll_road": "05:20 AM",
+          "city": "05:35 AM"
+        },
+        {
+          "naggo_head": "05:20 AM",
+          "dawkins": "05:35 AM",
+          "toll_road": "05:45 AM",
+          "city": "06:00 AM"
+        },
+        {
+          "naggo_head": "05:45 AM",
+          "dawkins": "06:00 AM",
+          "toll_road": "06:10 AM",
+          "city": "06:30 AM"
+        },
+        {
+          "naggo_head": "06:10 AM",
+          "dawkins": "06:40 AM",
+          "toll_road": "07:05 AM",
+          "city": "07:25 AM"
+        },
+        {
+          "naggo_head": "06:35 AM",
+          "dawkins": "07:05 AM",
+          "toll_road": "07:30 AM",
+          "city": "07:50 AM"
+        },
+        {
+          "naggo_head": "07:05 AM",
+          "dawkins": "07:35 AM",
+          "toll_road": "08:00 AM",
+          "city": "08:20 AM"
+        },
+        {
+          "naggo_head": "07:40 AM",
+          "dawkins": "08:10 AM",
+          "toll_road": "08:35 AM",
+          "city": "08:55 AM"
+        },
+        {
+          "naggo_head": "08:25 AM",
+          "dawkins": "08:55 AM",
+          "toll_road": "09:20 AM",
+          "city": "09:35 AM"
+        },
+        {
+          "naggo_head": "09:00 AM",
+          "dawkins": "09:30 AM",
+          "toll_road": "09:45 AM",
+          "city": "10:00 AM"
+        },
+        {
+          "naggo_head": "09:35 AM",
+          "dawkins": "09:55 AM",
+          "toll_road": "10:10 AM",
+          "city": "10:25 AM"
+        },
+        {
+          "naggo_head": "10:10 AM",
+          "dawkins": "10:30 AM",
+          "toll_road": "10:45 AM",
+          "city": "11:00 AM"
+        },
+        {
+          "naggo_head": "10:45 AM",
+          "dawkins": "11:05 AM",
+          "toll_road": "11:20 AM",
+          "city": "11:35 AM"
+        },
+        {
+          "naggo_head": "11:30 AM",
+          "dawkins": "11:50 AM",
+          "toll_road": "12:05 PM",
+          "city": "12:20 PM"
+        },
+        {
+          "naggo_head": "12:10 PM",
+          "dawkins": "12:30 PM",
+          "toll_road": "12:45 PM",
+          "city": "01:00 PM"
+        },
+        {
+          "naggo_head": "12:50 PM",
+          "dawkins": "01:10 PM",
+          "toll_road": "01:30 PM",
+          "city": "01:45 PM"
+        },
+        {
+          "naggo_head": "01:15 PM",
+          "dawkins": "01:35 PM",
+          "toll_road": "01:50 PM",
+          "city": "02:05 PM"
+        },
+        {
+          "naggo_head": "01:40 PM",
+          "dawkins": "02:00 PM",
+          "toll_road": "02:15 PM",
+          "city": "02:30 PM"
+        },
+        {
+          "naggo_head": "02:15 PM",
+          "dawkins": "02:35 PM",
+          "toll_road": "02:50 PM",
+          "city": "03:05 PM"
+        },
+        {
+          "naggo_head": "02:50 PM",
+          "dawkins": "03:10 PM",
+          "toll_road": "03:25 PM",
+          "city": "03:40 PM"
+        },
+        {
+          "naggo_head": "03:20 PM",
+          "dawkins": "03:40 PM",
+          "toll_road": "03:55 PM",
+          "city": "04:10 PM"
+        },
+        {
+          "naggo_head": "03:50 PM",
+          "dawkins": "04:10 PM",
+          "toll_road": "04:25 PM",
+          "city": "04:40 PM"
+        },
+        {
+          "naggo_head": "04:25 PM",
+          "dawkins": "04:45 PM",
+          "toll_road": "05:00 PM",
+          "city": "05:15 PM"
+        },
+        {
+          "naggo_head": "05:00 PM",
+          "dawkins": "05:20 PM",
+          "toll_road": "05:35 PM",
+          "city": "05:50 PM"
+        },
+        {
+          "naggo_head": "05:40 PM",
+          "dawkins": "06:00 PM",
+          "toll_road": "06:15 PM",
+          "city": "06:30 PM"
+        },
+        {
+          "naggo_head": "06:20 PM",
+          "dawkins": "06:40 PM",
+          "toll_road": "06:55 PM",
+          "city": "07:10 PM"
+        },
+        {
+          "naggo_head": "07:00 PM",
+          "dawkins": "07:20 PM",
+          "toll_road": "07:35 PM",
+          "city": "07:50 PM"
+        },
+        {
+          "naggo_head": "07:40 PM",
+          "dawkins": "08:00 PM",
+          "toll_road": "08:10 PM",
+          "city": "08:25 PM"
+        },
+        {
+          "naggo_head": "08:20 PM",
+          "dawkins": "08:40 PM",
+          "toll_road": "08:50 PM",
+          "city": "09:05 PM"
+        }
+      ],
+      "saturdays": [
+        {
+          "naggo_head": "05:10 AM",
+          "dawkins": "05:20 AM",
+          "toll_road": "05:40 AM",
+          "city": "05:50 AM"
+        },
+        {
+          "naggo_head": "05:35 AM",
+          "dawkins": "05:50 AM",
+          "toll_road": "06:10 AM",
+          "city": "06:20 AM"
+        },
+        {
+          "naggo_head": "06:00 AM",
+          "dawkins": "06:15 AM",
+          "toll_road": "06:35 AM",
+          "city": "06:45 AM"
+        },
+        {
+          "naggo_head": "06:25 AM",
+          "dawkins": "06:40 AM",
+          "toll_road": "07:00 AM",
+          "city": "07:10 AM"
+        },
+        {
+          "naggo_head": "06:50 AM",
+          "dawkins": "07:05 AM",
+          "toll_road": "07:25 AM",
+          "city": "07:35 AM"
+        },
+        {
+          "naggo_head": "07:20 AM",
+          "dawkins": "07:35 AM",
+          "toll_road": "07:55 AM",
+          "city": "08:05 AM"
+        },
+        {
+          "naggo_head": "07:45 AM",
+          "dawkins": "08:00 AM",
+          "toll_road": "08:20 AM",
+          "city": "08:30 AM"
+        },
+        {
+          "naggo_head": "08:10 AM",
+          "dawkins": "08:25 AM",
+          "toll_road": "08:45 AM",
+          "city": "08:55 AM"
+        },
+        {
+          "naggo_head": "08:35 AM",
+          "dawkins": "08:55 AM",
+          "toll_road": "09:15 AM",
+          "city": "09:25 AM"
+        },
+        {
+          "naggo_head": "09:05 AM",
+          "dawkins": "09:25 AM",
+          "toll_road": "09:45 AM",
+          "city": "09:55 AM"
+        },
+        {
+          "naggo_head": "09:40 AM",
+          "dawkins": "10:00 AM",
+          "toll_road": "10:20 AM",
+          "city": "10:30 AM"
+        },
+        {
+          "naggo_head": "10:05 AM",
+          "dawkins": "10:25 AM",
+          "toll_road": "10:45 AM",
+          "city": "10:55 AM"
+        },
+        {
+          "naggo_head": "10:30 AM",
+          "dawkins": "10:50 AM",
+          "toll_road": "11:10 AM",
+          "city": "11:20 AM"
+        },
+        {
+          "naggo_head": "11:05 AM",
+          "dawkins": "11:25 AM",
+          "toll_road": "11:45 AM",
+          "city": "11:55 AM"
+        },
+        {
+          "naggo_head": "11:40 AM",
+          "dawkins": "12:00 PM",
+          "toll_road": "12:20 PM",
+          "city": "12:30 PM"
+        },
+        {
+          "naggo_head": "12:15 PM",
+          "dawkins": "12:35 PM",
+          "toll_road": "12:55 PM",
+          "city": "01:05 PM"
+        },
+        {
+          "naggo_head": "01:20 PM",
+          "dawkins": "01:40 PM",
+          "toll_road": "02:00 PM",
+          "city": "02:10 PM"
+        },
+        {
+          "naggo_head": "02:00 PM",
+          "dawkins": "02:20 PM",
+          "toll_road": "02:40 PM",
+          "city": "02:50 PM"
+        },
+        {
+          "naggo_head": "02:40 PM",
+          "dawkins": "03:00 PM",
+          "toll_road": "03:20 PM",
+          "city": "03:30 PM"
+        },
+        {
+          "naggo_head": "03:15 PM",
+          "dawkins": "03:35 PM",
+          "toll_road": "03:55 PM",
+          "city": "04:05 PM"
+        },
+        {
+          "naggo_head": "03:35 PM",
+          "dawkins": "03:55 PM",
+          "toll_road": "04:15 PM",
+          "city": "04:25 PM"
+        },
+        {
+          "naggo_head": "04:05 PM",
+          "dawkins": "04:25 PM",
+          "toll_road": "04:45 PM",
+          "city": "04:55 PM"
+        },
+        {
+          "naggo_head": "04:35 PM",
+          "dawkins": "04:55 PM",
+          "toll_road": "05:15 PM",
+          "city": "05:25 PM"
+        },
+        {
+          "naggo_head": "05:05 PM",
+          "dawkins": "05:25 PM",
+          "toll_road": "05:45 PM",
+          "city": "05:55 PM"
+        },
+        {
+          "naggo_head": "05:25 PM",
+          "dawkins": "05:45 PM",
+          "toll_road": "06:05 PM",
+          "city": "06:15 PM"
+        },
+        {
+          "naggo_head": "05:55 PM",
+          "dawkins": "06:15 PM",
+          "toll_road": "06:35 PM",
+          "city": "06:45 PM"
+        },
+        {
+          "naggo_head": "06:25 PM",
+          "dawkins": "06:45 PM",
+          "toll_road": "07:05 PM",
+          "city": "07:15 PM"
+        },
+        {
+          "naggo_head": "06:55 PM",
+          "dawkins": "07:15 PM",
+          "toll_road": "07:35 PM",
+          "city": "07:45 PM"
+        },
+        {
+          "naggo_head": "07:20 PM",
+          "dawkins": "07:40 PM",
+          "toll_road": "08:00 PM",
+          "city": "08:10 PM"
+        },
+        {
+          "naggo_head": "07:45 PM",
+          "dawkins": "08:00 PM",
+          "toll_road": "08:20 PM",
+          "city": "08:30 PM"
+        },
+        {
+          "naggo_head": "08:15 PM",
+          "dawkins": "08:30 PM",
+          "toll_road": "08:50 PM",
+          "city": "09:00 PM"
+        },
+        {
+          "naggo_head": "08:45 PM",
+          "dawkins": "09:00 PM",
+          "toll_road": "09:20 PM",
+          "city": "09:30 PM"
+        }
+      ],
+      "sundays": [
+        {
+          "naggo_head": "05:40 AM",
+          "dawkins": "06:10 AM",
+          "toll_road": "06:20 AM",
+          "city": "06:30 AM"
+        },
+        {
+          "naggo_head": "06:20 AM",
+          "dawkins": "06:50 AM",
+          "toll_road": "07:00 AM",
+          "city": "07:10 AM"
+        },
+        {
+          "naggo_head": "07:00 AM",
+          "dawkins": "07:30 AM",
+          "toll_road": "07:40 AM",
+          "city": "07:50 AM"
+        },
+        {
+          "naggo_head": "07:40 AM",
+          "dawkins": "08:10 AM",
+          "toll_road": "08:20 AM",
+          "city": "08:30 AM"
+        },
+        {
+          "naggo_head": "08:20 AM",
+          "dawkins": "08:50 AM",
+          "toll_road": "09:00 AM",
+          "city": "09:10 AM"
+        },
+        {
+          "naggo_head": "09:00 AM",
+          "dawkins": "09:30 AM",
+          "toll_road": "09:40 AM",
+          "city": "09:50 AM"
+        },
+        {
+          "naggo_head": "09:40 AM",
+          "dawkins": "10:10 AM",
+          "toll_road": "10:20 AM",
+          "city": "10:30 AM"
+        },
+        {
+          "naggo_head": "10:20 AM",
+          "dawkins": "10:50 AM",
+          "toll_road": "11:00 AM",
+          "city": "11:10 AM"
+        },
+        {
+          "naggo_head": "11:10 AM",
+          "dawkins": "11:40 AM",
+          "toll_road": "11:50 AM",
+          "city": "12:00 PM"
+        },
+        {
+          "naggo_head": "12:10 PM",
+          "dawkins": "12:40 PM",
+          "toll_road": "12:50 PM",
+          "city": "01:00 PM"
+        },
+        {
+          "naggo_head": "01:00 PM",
+          "dawkins": "01:30 PM",
+          "toll_road": "01:40 PM",
+          "city": "01:50 PM"
+        },
+        {
+          "naggo_head": "01:50 PM",
+          "dawkins": "02:20 PM",
+          "toll_road": "02:30 PM",
+          "city": "02:40 PM"
+        },
+        {
+          "naggo_head": "02:20 PM",
+          "dawkins": "02:50 PM",
+          "toll_road": "03:00 PM",
+          "city": "03:10 PM"
+        },
+        {
+          "naggo_head": "03:00 PM",
+          "dawkins": "03:30 PM",
+          "toll_road": "03:40 PM",
+          "city": "03:50 PM"
+        },
+        {
+          "naggo_head": "03:40 PM",
+          "dawkins": "04:10 PM",
+          "toll_road": "04:20 PM",
+          "city": "04:30 PM"
+        },
+        {
+          "naggo_head": "04:20 PM",
+          "dawkins": "04:50 PM",
+          "toll_road": "05:00 PM",
+          "city": "05:10 PM"
+        },
+        {
+          "naggo_head": "05:00 PM",
+          "dawkins": "05:30 PM",
+          "toll_road": "05:40 PM",
+          "city": "05:50 PM"
+        },
+        {
+          "naggo_head": "05:40 PM",
+          "dawkins": "06:10 PM",
+          "toll_road": "06:20 PM",
+          "city": "06:30 PM"
+        },
+        {
+          "naggo_head": "06:20 PM",
+          "dawkins": "06:50 PM",
+          "toll_road": "07:00 PM",
+          "city": "07:10 PM"
+        },
+        {
+          "naggo_head": "07:10 PM",
+          "dawkins": "07:40 PM",
+          "toll_road": "07:50 PM",
+          "city": "08:00 PM"
+        },
+        {
+          "naggo_head": "07:55 PM",
+          "dawkins": "08:25 PM",
+          "toll_road": "08:35 PM",
+          "city": "08:45 PM"
+        }
+      ],
+      "public_holidays": [
+        {
+          "naggo_head": "05:40 AM",
+          "dawkins": "06:10 AM",
+          "toll_road": "06:20 AM",
+          "city": "06:30 AM"
+        },
+        {
+          "naggo_head": "06:20 AM",
+          "dawkins": "06:50 AM",
+          "toll_road": "07:00 AM",
+          "city": "07:10 AM"
+        },
+        {
+          "naggo_head": "07:00 AM",
+          "dawkins": "07:30 AM",
+          "toll_road": "07:40 AM",
+          "city": "07:50 AM"
+        },
+        {
+          "naggo_head": "07:40 AM",
+          "dawkins": "08:10 AM",
+          "toll_road": "08:20 AM",
+          "city": "08:30 AM"
+        },
+        {
+          "naggo_head": "08:20 AM",
+          "dawkins": "08:50 AM",
+          "toll_road": "09:00 AM",
+          "city": "09:10 AM"
+        },
+        {
+          "naggo_head": "09:00 AM",
+          "dawkins": "09:30 AM",
+          "toll_road": "09:40 AM",
+          "city": "09:50 AM"
+        },
+        {
+          "naggo_head": "09:40 AM",
+          "dawkins": "10:10 AM",
+          "toll_road": "10:20 AM",
+          "city": "10:30 AM"
+        },
+        {
+          "naggo_head": "10:20 AM",
+          "dawkins": "10:50 AM",
+          "toll_road": "11:00 AM",
+          "city": "11:10 AM"
+        },
+        {
+          "naggo_head": "11:10 AM",
+          "dawkins": "11:40 AM",
+          "toll_road": "11:50 AM",
+          "city": "12:00 PM"
+        },
+        {
+          "naggo_head": "12:10 PM",
+          "dawkins": "12:40 PM",
+          "toll_road": "12:50 PM",
+          "city": "01:00 PM"
+        },
+        {
+          "naggo_head": "01:00 PM",
+          "dawkins": "01:30 PM",
+          "toll_road": "01:40 PM",
+          "city": "01:50 PM"
+        },
+        {
+          "naggo_head": "01:50 PM",
+          "dawkins": "02:20 PM",
+          "toll_road": "02:30 PM",
+          "city": "02:40 PM"
+        },
+        {
+          "naggo_head": "02:20 PM",
+          "dawkins": "02:50 PM",
+          "toll_road": "03:00 PM",
+          "city": "03:10 PM"
+        },
+        {
+          "naggo_head": "03:00 PM",
+          "dawkins": "03:30 PM",
+          "toll_road": "03:40 PM",
+          "city": "03:50 PM"
+        },
+        {
+          "naggo_head": "03:40 PM",
+          "dawkins": "04:10 PM",
+          "toll_road": "04:20 PM",
+          "city": "04:30 PM"
+        },
+        {
+          "naggo_head": "04:20 PM",
+          "dawkins": "04:50 PM",
+          "toll_road": "05:00 PM",
+          "city": "05:10 PM"
+        },
+        {
+          "naggo_head": "05:00 PM",
+          "dawkins": "05:30 PM",
+          "toll_road": "05:40 PM",
+          "city": "05:50 PM"
+        },
+        {
+          "naggo_head": "05:40 PM",
+          "dawkins": "06:10 PM",
+          "toll_road": "06:20 PM",
+          "city": "06:30 PM"
+        },
+        {
+          "naggo_head": "06:20 PM",
+          "dawkins": "06:50 PM",
+          "toll_road": "07:00 PM",
+          "city": "07:10 PM"
+        },
+        {
+          "naggo_head": "07:10 PM",
+          "dawkins": "07:40 PM",
+          "toll_road": "07:50 PM",
+          "city": "08:00 PM"
+        },
+        {
+          "naggo_head": "07:55 PM",
+          "dawkins": "08:25 PM",
+          "toll_road": "08:35 PM",
+          "city": "08:45 PM"
+        }
+      ]
+    }
+  },
+  {
+    "route": "12A",
+    "name": "Naggo Head - Half-Way-Tree",
+    "depot": "Portmore",
+    "valid_from": "2026-01-07",
+    "valid_to": "2026-03-31",
+    "stops": [
+      "Naggo Head",
+      "Dawkins Drive",
+      "Three Miles",
+      "Half-Way-Tree"
+    ],
+    "stop_coords": [
+      {
+        "name": "Naggo Head",
+        "coords": [
+          17.9502,
+          -76.9468
+        ]
+      },
+      {
+        "name": "Dawkins Drive",
+        "coords": [
+          17.9571,
+          -76.9401
+        ]
+      },
+      {
+        "name": "Three Miles",
+        "coords": [
+          17.998,
+          -76.8301
+        ]
+      },
+      {
+        "name": "Half-Way-Tree",
+        "coords": [
+          18.012,
+          -76.7958
+        ]
+      }
+    ],
+    "schedules": {
+      "weekdays": [
+        {
+          "naggo_head": "04:30 AM",
+          "dawkins": "04:45 AM",
+          "three_miles": "05:01 AM",
+          "hwt": "05:16 AM"
+        },
+        {
+          "naggo_head": "05:00 AM",
+          "dawkins": "05:15 AM",
+          "three_miles": "05:31 AM",
+          "hwt": "05:46 AM"
+        },
+        {
+          "naggo_head": "05:25 AM",
+          "dawkins": "05:40 AM",
+          "three_miles": "05:56 AM",
+          "hwt": "06:11 AM"
+        },
+        {
+          "naggo_head": "05:50 AM",
+          "dawkins": "06:05 AM",
+          "three_miles": "06:35 AM",
+          "hwt": "06:55 AM"
+        },
+        {
+          "naggo_head": "06:20 AM",
+          "dawkins": "06:50 AM",
+          "three_miles": "07:20 AM",
+          "hwt": "07:40 AM"
+        },
+        {
+          "naggo_head": "06:50 AM",
+          "dawkins": "07:20 AM",
+          "three_miles": "07:50 AM",
+          "hwt": "08:10 AM"
+        },
+        {
+          "naggo_head": "07:20 AM",
+          "dawkins": "07:50 AM",
+          "three_miles": "08:20 AM",
+          "hwt": "08:40 AM"
+        },
+        {
+          "naggo_head": "07:58 AM",
+          "dawkins": "08:28 AM",
+          "three_miles": "08:58 AM",
+          "hwt": "09:18 AM"
+        },
+        {
+          "naggo_head": "08:33 AM",
+          "dawkins": "09:03 AM",
+          "three_miles": "09:23 AM",
+          "hwt": "09:38 AM"
+        },
+        {
+          "naggo_head": "09:08 AM",
+          "dawkins": "09:28 AM",
+          "three_miles": "09:48 AM",
+          "hwt": "10:03 AM"
+        },
+        {
+          "naggo_head": "09:43 AM",
+          "dawkins": "10:03 AM",
+          "three_miles": "10:23 AM",
+          "hwt": "10:38 AM"
+        },
+        {
+          "naggo_head": "10:13 AM",
+          "dawkins": "10:33 AM",
+          "three_miles": "10:53 AM",
+          "hwt": "11:08 AM"
+        },
+        {
+          "naggo_head": "10:43 AM",
+          "dawkins": "11:03 AM",
+          "three_miles": "11:23 AM",
+          "hwt": "11:38 AM"
+        },
+        {
+          "naggo_head": "11:13 AM",
+          "dawkins": "11:33 AM",
+          "three_miles": "11:53 AM",
+          "hwt": "12:08 PM"
+        },
+        {
+          "naggo_head": "12:07 PM",
+          "dawkins": "12:22 PM",
+          "three_miles": "12:38 PM",
+          "hwt": "12:53 PM"
+        },
+        {
+          "naggo_head": "12:20 PM",
+          "dawkins": "12:40 PM",
+          "three_miles": "01:00 PM",
+          "hwt": "01:15 PM"
+        },
+        {
+          "naggo_head": "12:50 PM",
+          "dawkins": "01:10 PM",
+          "three_miles": "01:30 PM",
+          "hwt": "01:45 PM"
+        },
+        {
+          "naggo_head": "01:15 PM",
+          "dawkins": "01:35 PM",
+          "three_miles": "01:55 PM",
+          "hwt": "02:10 PM"
+        },
+        {
+          "naggo_head": "01:45 PM",
+          "dawkins": "02:05 PM",
+          "three_miles": "02:25 PM",
+          "hwt": "02:40 PM"
+        },
+        {
+          "naggo_head": "02:17 PM",
+          "dawkins": "02:37 PM",
+          "three_miles": "02:57 PM",
+          "hwt": "03:12 PM"
+        },
+        {
+          "naggo_head": "02:49 PM",
+          "dawkins": "03:09 PM",
+          "three_miles": "03:29 PM",
+          "hwt": "03:44 PM"
+        },
+        {
+          "naggo_head": "03:21 PM",
+          "dawkins": "03:41 PM",
+          "three_miles": "04:01 PM",
+          "hwt": "04:16 PM"
+        },
+        {
+          "naggo_head": "03:53 PM",
+          "dawkins": "04:13 PM",
+          "three_miles": "04:33 PM",
+          "hwt": "04:48 PM"
+        },
+        {
+          "naggo_head": "04:25 PM",
+          "dawkins": "04:45 PM",
+          "three_miles": "05:05 PM",
+          "hwt": "05:20 PM"
+        },
+        {
+          "naggo_head": "05:05 PM",
+          "dawkins": "05:25 PM",
+          "three_miles": "05:45 PM",
+          "hwt": "06:00 PM"
+        },
+        {
+          "naggo_head": "05:45 PM",
+          "dawkins": "06:05 PM",
+          "three_miles": "06:25 PM",
+          "hwt": "06:40 PM"
+        },
+        {
+          "naggo_head": "06:25 PM",
+          "dawkins": "06:45 PM",
+          "three_miles": "07:05 PM",
+          "hwt": "07:20 PM"
+        },
+        {
+          "naggo_head": "07:05 PM",
+          "dawkins": "07:25 PM",
+          "three_miles": "07:45 PM",
+          "hwt": "08:00 PM"
+        },
+        {
+          "naggo_head": "07:45 PM",
+          "dawkins": "08:05 PM",
+          "three_miles": "08:25 PM",
+          "hwt": "08:40 PM"
+        },
+        {
+          "naggo_head": "08:15 PM",
+          "dawkins": "08:35 PM",
+          "three_miles": "08:55 PM",
+          "hwt": "09:10 PM"
+        },
+        {
+          "naggo_head": "08:50 PM",
+          "dawkins": "09:10 PM",
+          "three_miles": "09:30 PM",
+          "hwt": "09:45 PM"
+        }
+      ],
+      "saturdays": [
+        {
+          "naggo_head": "05:15 AM",
+          "dawkins": "05:30 AM",
+          "three_miles": "05:43 AM",
+          "hwt": "05:53 AM"
+        },
+        {
+          "naggo_head": "05:50 AM",
+          "dawkins": "06:05 AM",
+          "three_miles": "06:20 AM",
+          "hwt": "06:40 AM"
+        },
+        {
+          "naggo_head": "06:25 AM",
+          "dawkins": "06:40 AM",
+          "three_miles": "06:55 AM",
+          "hwt": "07:15 AM"
+        },
+        {
+          "naggo_head": "07:00 AM",
+          "dawkins": "07:15 AM",
+          "three_miles": "07:30 AM",
+          "hwt": "07:50 AM"
+        },
+        {
+          "naggo_head": "07:40 AM",
+          "dawkins": "07:55 AM",
+          "three_miles": "08:10 AM",
+          "hwt": "08:30 AM"
+        },
+        {
+          "naggo_head": "08:15 AM",
+          "dawkins": "08:30 AM",
+          "three_miles": "08:45 AM",
+          "hwt": "09:05 AM"
+        },
+        {
+          "naggo_head": "08:50 AM",
+          "dawkins": "09:05 AM",
+          "three_miles": "09:20 AM",
+          "hwt": "09:40 AM"
+        },
+        {
+          "naggo_head": "09:30 AM",
+          "dawkins": "09:45 AM",
+          "three_miles": "10:00 AM",
+          "hwt": "10:20 AM"
+        },
+        {
+          "naggo_head": "10:05 AM",
+          "dawkins": "10:20 AM",
+          "three_miles": "10:35 AM",
+          "hwt": "10:55 AM"
+        },
+        {
+          "naggo_head": "10:40 AM",
+          "dawkins": "10:55 AM",
+          "three_miles": "11:10 AM",
+          "hwt": "11:30 AM"
+        },
+        {
+          "naggo_head": "11:20 AM",
+          "dawkins": "11:35 AM",
+          "three_miles": "11:50 AM",
+          "hwt": "12:10 PM"
+        },
+        {
+          "naggo_head": "12:10 PM",
+          "dawkins": "12:25 PM",
+          "three_miles": "12:40 PM",
+          "hwt": "12:55 PM"
+        },
+        {
+          "naggo_head": "01:05 PM",
+          "dawkins": "01:20 PM",
+          "three_miles": "01:35 PM",
+          "hwt": "01:50 PM"
+        },
+        {
+          "naggo_head": "01:55 PM",
+          "dawkins": "02:10 PM",
+          "three_miles": "02:25 PM",
+          "hwt": "02:40 PM"
+        },
+        {
+          "naggo_head": "02:45 PM",
+          "dawkins": "03:00 PM",
+          "three_miles": "03:15 PM",
+          "hwt": "03:30 PM"
+        },
+        {
+          "naggo_head": "03:00 PM",
+          "dawkins": "03:15 PM",
+          "three_miles": "03:30 PM",
+          "hwt": "03:45 PM"
+        },
+        {
+          "naggo_head": "03:45 PM",
+          "dawkins": "04:00 PM",
+          "three_miles": "04:15 PM",
+          "hwt": "04:30 PM"
+        },
+        {
+          "naggo_head": "04:30 PM",
+          "dawkins": "04:45 PM",
+          "three_miles": "05:00 PM",
+          "hwt": "05:15 PM"
+        },
+        {
+          "naggo_head": "05:00 PM",
+          "dawkins": "05:15 PM",
+          "three_miles": "05:30 PM",
+          "hwt": "05:45 PM"
+        },
+        {
+          "naggo_head": "05:35 PM",
+          "dawkins": "05:50 PM",
+          "three_miles": "06:05 PM",
+          "hwt": "06:20 PM"
+        },
+        {
+          "naggo_head": "06:15 PM",
+          "dawkins": "06:30 PM",
+          "three_miles": "06:45 PM",
+          "hwt": "07:00 PM"
+        },
+        {
+          "naggo_head": "06:50 PM",
+          "dawkins": "07:05 PM",
+          "three_miles": "07:20 PM",
+          "hwt": "07:35 PM"
+        },
+        {
+          "naggo_head": "07:30 PM",
+          "dawkins": "07:45 PM",
+          "three_miles": "08:00 PM",
+          "hwt": "08:15 PM"
+        },
+        {
+          "naggo_head": "08:10 PM",
+          "dawkins": "08:25 PM",
+          "three_miles": "08:40 PM",
+          "hwt": "08:55 PM"
+        },
+        {
+          "naggo_head": "08:50 PM",
+          "dawkins": "09:05 PM",
+          "three_miles": "09:20 PM",
+          "hwt": "09:35 PM"
+        }
+      ],
+      "sundays": [
+        {
+          "naggo_head": "05:55 AM",
+          "dawkins": "06:25 AM",
+          "three_miles": "06:35 AM",
+          "hwt": "06:45 AM"
+        },
+        {
+          "naggo_head": "06:35 AM",
+          "dawkins": "07:05 AM",
+          "three_miles": "07:15 AM",
+          "hwt": "07:25 AM"
+        },
+        {
+          "naggo_head": "07:15 AM",
+          "dawkins": "07:45 AM",
+          "three_miles": "07:55 AM",
+          "hwt": "08:05 AM"
+        },
+        {
+          "naggo_head": "07:50 AM",
+          "dawkins": "08:20 AM",
+          "three_miles": "08:30 AM",
+          "hwt": "08:40 AM"
+        },
+        {
+          "naggo_head": "08:30 AM",
+          "dawkins": "09:00 AM",
+          "three_miles": "09:10 AM",
+          "hwt": "09:20 AM"
+        },
+        {
+          "naggo_head": "09:10 AM",
+          "dawkins": "09:40 AM",
+          "three_miles": "09:50 AM",
+          "hwt": "10:00 AM"
+        },
+        {
+          "naggo_head": "09:45 AM",
+          "dawkins": "10:15 AM",
+          "three_miles": "10:25 AM",
+          "hwt": "10:35 AM"
+        },
+        {
+          "naggo_head": "10:25 AM",
+          "dawkins": "10:55 AM",
+          "three_miles": "11:05 AM",
+          "hwt": "11:15 AM"
+        },
+        {
+          "naggo_head": "11:15 AM",
+          "dawkins": "11:45 AM",
+          "three_miles": "11:55 AM",
+          "hwt": "12:05 PM"
+        },
+        {
+          "naggo_head": "12:15 PM",
+          "dawkins": "12:45 PM",
+          "three_miles": "12:55 PM",
+          "hwt": "01:05 PM"
+        },
+        {
+          "naggo_head": "01:05 PM",
+          "dawkins": "01:35 PM",
+          "three_miles": "01:45 PM",
+          "hwt": "01:55 PM"
+        },
+        {
+          "naggo_head": "01:55 PM",
+          "dawkins": "02:25 PM",
+          "three_miles": "02:35 PM",
+          "hwt": "02:45 PM"
+        },
+        {
+          "naggo_head": "02:15 PM",
+          "dawkins": "02:45 PM",
+          "three_miles": "02:55 PM",
+          "hwt": "03:05 PM"
+        },
+        {
+          "naggo_head": "03:00 PM",
+          "dawkins": "03:30 PM",
+          "three_miles": "03:40 PM",
+          "hwt": "03:50 PM"
+        },
+        {
+          "naggo_head": "03:50 PM",
+          "dawkins": "04:20 PM",
+          "three_miles": "04:30 PM",
+          "hwt": "04:40 PM"
+        },
+        {
+          "naggo_head": "04:15 PM",
+          "dawkins": "04:45 PM",
+          "three_miles": "04:55 PM",
+          "hwt": "05:05 PM"
+        },
+        {
+          "naggo_head": "04:55 PM",
+          "dawkins": "05:25 PM",
+          "three_miles": "05:35 PM",
+          "hwt": "05:45 PM"
+        },
+        {
+          "naggo_head": "05:40 PM",
+          "dawkins": "06:10 PM",
+          "three_miles": "06:20 PM",
+          "hwt": "06:30 PM"
+        },
+        {
+          "naggo_head": "06:25 PM",
+          "dawkins": "06:55 PM",
+          "three_miles": "07:05 PM",
+          "hwt": "07:15 PM"
+        },
+        {
+          "naggo_head": "07:10 PM",
+          "dawkins": "07:40 PM",
+          "three_miles": "07:50 PM",
+          "hwt": "08:00 PM"
+        },
+        {
+          "naggo_head": "07:55 PM",
+          "dawkins": "08:25 PM",
+          "three_miles": "08:35 PM",
+          "hwt": "08:45 PM"
+        }
+      ],
+      "public_holidays": [
+        {
+          "naggo_head": "05:55 AM",
+          "dawkins": "06:25 AM",
+          "three_miles": "06:35 AM",
+          "hwt": "06:45 AM"
+        },
+        {
+          "naggo_head": "06:35 AM",
+          "dawkins": "07:05 AM",
+          "three_miles": "07:15 AM",
+          "hwt": "07:25 AM"
+        },
+        {
+          "naggo_head": "07:15 AM",
+          "dawkins": "07:45 AM",
+          "three_miles": "07:55 AM",
+          "hwt": "08:05 AM"
+        },
+        {
+          "naggo_head": "07:50 AM",
+          "dawkins": "08:20 AM",
+          "three_miles": "08:30 AM",
+          "hwt": "08:40 AM"
+        },
+        {
+          "naggo_head": "08:30 AM",
+          "dawkins": "09:00 AM",
+          "three_miles": "09:10 AM",
+          "hwt": "09:20 AM"
+        },
+        {
+          "naggo_head": "09:10 AM",
+          "dawkins": "09:40 AM",
+          "three_miles": "09:50 AM",
+          "hwt": "10:00 AM"
+        },
+        {
+          "naggo_head": "09:45 AM",
+          "dawkins": "10:15 AM",
+          "three_miles": "10:25 AM",
+          "hwt": "10:35 AM"
+        },
+        {
+          "naggo_head": "10:25 AM",
+          "dawkins": "10:55 AM",
+          "three_miles": "11:05 AM",
+          "hwt": "11:15 AM"
+        },
+        {
+          "naggo_head": "11:15 AM",
+          "dawkins": "11:45 AM",
+          "three_miles": "11:55 AM",
+          "hwt": "12:05 PM"
+        },
+        {
+          "naggo_head": "12:15 PM",
+          "dawkins": "12:45 PM",
+          "three_miles": "12:55 PM",
+          "hwt": "01:05 PM"
+        },
+        {
+          "naggo_head": "01:05 PM",
+          "dawkins": "01:35 PM",
+          "three_miles": "01:45 PM",
+          "hwt": "01:55 PM"
+        },
+        {
+          "naggo_head": "01:55 PM",
+          "dawkins": "02:25 PM",
+          "three_miles": "02:35 PM",
+          "hwt": "02:45 PM"
+        },
+        {
+          "naggo_head": "02:15 PM",
+          "dawkins": "02:45 PM",
+          "three_miles": "02:55 PM",
+          "hwt": "03:05 PM"
+        },
+        {
+          "naggo_head": "03:00 PM",
+          "dawkins": "03:30 PM",
+          "three_miles": "03:40 PM",
+          "hwt": "03:50 PM"
+        },
+        {
+          "naggo_head": "03:50 PM",
+          "dawkins": "04:20 PM",
+          "three_miles": "04:30 PM",
+          "hwt": "04:40 PM"
+        },
+        {
+          "naggo_head": "04:15 PM",
+          "dawkins": "04:45 PM",
+          "three_miles": "04:55 PM",
+          "hwt": "05:05 PM"
+        },
+        {
+          "naggo_head": "04:55 PM",
+          "dawkins": "05:25 PM",
+          "three_miles": "05:35 PM",
+          "hwt": "05:45 PM"
+        },
+        {
+          "naggo_head": "05:40 PM",
+          "dawkins": "06:10 PM",
+          "three_miles": "06:20 PM",
+          "hwt": "06:30 PM"
+        },
+        {
+          "naggo_head": "06:25 PM",
+          "dawkins": "06:55 PM",
+          "three_miles": "07:05 PM",
+          "hwt": "07:15 PM"
+        },
+        {
+          "naggo_head": "07:10 PM",
+          "dawkins": "07:40 PM",
+          "three_miles": "07:50 PM",
+          "hwt": "08:00 PM"
+        },
+        {
+          "naggo_head": "07:55 PM",
+          "dawkins": "08:25 PM",
+          "three_miles": "08:35 PM",
+          "hwt": "08:45 PM"
+        }
+      ]
+    }
+  },
+  {
+    "route": "53",
+    "name": "Above Rocks - Half-Way-Tree",
+    "depot": "Kingston",
+    "valid_from": "2026-01-07",
+    "valid_to": "2026-03-31",
+    "stops": [
+      "Half-Way-Tree",
+      "Constant Spring",
+      "Stony Hill",
+      "Parks Road",
+      "Above Rocks"
+    ],
+    "stop_coords": [
+      {
+        "name": "Half-Way-Tree",
+        "coords": [
+          18.012,
+          -76.7958
+        ]
+      },
+      {
+        "name": "Constant Spring",
+        "coords": [
+          18.0356,
+          -76.7934
+        ]
+      },
+      {
+        "name": "Stony Hill",
+        "coords": [
+          18.0712,
+          -76.7801
+        ]
+      },
+      {
+        "name": "Parks Road",
+        "coords": [
+          18.1023,
+          -76.7612
+        ]
+      },
+      {
+        "name": "Above Rocks",
+        "coords": [
+          18.1245,
+          -76.7423
+        ]
+      }
+    ],
+    "schedules": {
+      "weekdays": [
+        {
+          "hwt": "05:00 AM",
+          "constant_spring": "05:11 AM",
+          "stony_hill": "05:36 AM",
+          "parks_road": "05:50 AM",
+          "above_rocks": "06:05 AM"
+        },
+        {
+          "hwt": "05:40 AM",
+          "constant_spring": "05:51 AM",
+          "stony_hill": "06:16 AM",
+          "parks_road": "06:30 AM",
+          "above_rocks": "06:45 AM"
+        },
+        {
+          "hwt": "06:15 AM",
+          "constant_spring": "06:26 AM",
+          "stony_hill": "06:51 AM",
+          "parks_road": "07:07 AM",
+          "above_rocks": "07:42 AM"
+        },
+        {
+          "hwt": "06:40 AM",
+          "constant_spring": "06:54 AM",
+          "stony_hill": "07:24 AM",
+          "parks_road": "07:40 AM",
+          "above_rocks": "08:15 AM"
+        },
+        {
+          "hwt": "06:10 AM",
+          "constant_spring": "06:22 AM",
+          "stony_hill": "06:33 AM",
+          "parks_road": "06:59 AM",
+          "above_rocks": "07:05 AM"
+        },
+        {
+          "hwt": "06:55 AM",
+          "constant_spring": "07:12 AM",
+          "stony_hill": "07:26 AM",
+          "parks_road": "07:52 AM",
+          "above_rocks": "07:58 AM"
+        },
+        {
+          "hwt": "07:45 AM",
+          "constant_spring": "08:02 AM",
+          "stony_hill": "08:16 AM",
+          "parks_road": "08:42 AM",
+          "above_rocks": "08:48 AM"
+        },
+        {
+          "hwt": "08:20 AM",
+          "constant_spring": "08:35 AM",
+          "stony_hill": "08:49 AM",
+          "parks_road": "09:15 AM",
+          "above_rocks": "09:21 AM"
+        },
+        {
+          "hwt": "08:45 AM",
+          "constant_spring": "09:00 AM",
+          "stony_hill": "09:14 AM",
+          "parks_road": "09:40 AM",
+          "above_rocks": "09:46 AM"
+        },
+        {
+          "hwt": "09:40 AM",
+          "constant_spring": "10:02 AM",
+          "stony_hill": "10:13 AM",
+          "parks_road": "10:38 AM",
+          "above_rocks": "10:44 AM"
+        },
+        {
+          "hwt": "10:26 AM",
+          "constant_spring": "10:48 AM",
+          "stony_hill": "10:59 AM",
+          "parks_road": "11:24 AM",
+          "above_rocks": "11:30 AM"
+        },
+        {
+          "hwt": "10:53 AM",
+          "constant_spring": "11:15 AM",
+          "stony_hill": "11:26 AM",
+          "parks_road": "11:51 AM",
+          "above_rocks": "11:57 AM"
+        },
+        {
+          "hwt": "11:14 AM",
+          "constant_spring": "11:36 AM",
+          "stony_hill": "11:47 AM",
+          "parks_road": "12:12 PM",
+          "above_rocks": "12:18 PM"
+        },
+        {
+          "hwt": "12:04 PM",
+          "constant_spring": "12:26 PM",
+          "stony_hill": "12:37 PM",
+          "parks_road": "01:02 PM",
+          "above_rocks": "01:08 PM"
+        },
+        {
+          "hwt": "12:54 PM",
+          "constant_spring": "01:16 PM",
+          "stony_hill": "01:27 PM",
+          "parks_road": "01:52 PM",
+          "above_rocks": "01:58 PM"
+        },
+        {
+          "hwt": "01:20 PM",
+          "constant_spring": "01:42 PM",
+          "stony_hill": "01:53 PM",
+          "parks_road": "02:18 PM",
+          "above_rocks": "02:24 PM"
+        },
+        {
+          "hwt": "01:49 PM",
+          "constant_spring": "02:11 PM",
+          "stony_hill": "02:22 PM",
+          "parks_road": "02:47 PM",
+          "above_rocks": "02:53 PM"
+        },
+        {
+          "hwt": "02:39 PM",
+          "constant_spring": "03:01 PM",
+          "stony_hill": "03:12 PM",
+          "parks_road": "03:37 PM",
+          "above_rocks": "03:43 PM"
+        },
+        {
+          "hwt": "03:29 PM",
+          "constant_spring": "03:51 PM",
+          "stony_hill": "04:02 PM",
+          "parks_road": "04:27 PM",
+          "above_rocks": "04:41 PM"
+        },
+        {
+          "hwt": "03:55 PM",
+          "constant_spring": "04:17 PM",
+          "stony_hill": "04:34 PM",
+          "parks_road": "04:59 PM",
+          "above_rocks": "05:13 PM"
+        },
+        {
+          "hwt": "04:24 PM",
+          "constant_spring": "05:04 PM",
+          "stony_hill": "05:21 PM",
+          "parks_road": "05:46 PM",
+          "above_rocks": "06:00 PM"
+        },
+        {
+          "hwt": "05:14 PM",
+          "constant_spring": "05:34 PM",
+          "stony_hill": "05:51 PM",
+          "parks_road": "06:16 PM",
+          "above_rocks": "06:30 PM"
+        },
+        {
+          "hwt": "06:09 PM",
+          "constant_spring": "06:29 PM",
+          "stony_hill": "06:46 PM",
+          "parks_road": "07:11 PM",
+          "above_rocks": "07:25 PM"
+        },
+        {
+          "hwt": "06:40 PM",
+          "constant_spring": "07:00 PM",
+          "stony_hill": "07:17 PM",
+          "parks_road": "07:42 PM",
+          "above_rocks": "07:52 PM"
+        },
+        {
+          "hwt": "07:15 PM",
+          "constant_spring": "07:35 PM",
+          "stony_hill": "07:50 PM",
+          "parks_road": "08:10 PM",
+          "above_rocks": "08:20 PM"
+        },
+        {
+          "hwt": "07:45 PM",
+          "constant_spring": "08:00 PM",
+          "stony_hill": "08:15 PM",
+          "parks_road": "08:35 PM",
+          "above_rocks": "08:45 PM"
+        },
+        {
+          "hwt": "08:30 PM",
+          "constant_spring": "08:45 PM",
+          "stony_hill": "09:00 PM",
+          "parks_road": "09:20 PM",
+          "above_rocks": "09:30 PM"
+        }
+      ],
+      "saturdays": [
+        {
+          "hwt": "05:15 AM",
+          "constant_spring": "05:23 AM",
+          "stony_hill": "05:53 AM",
+          "parks_road": "05:59 AM",
+          "above_rocks": "06:09 AM"
+        },
+        {
+          "hwt": "05:15 AM",
+          "constant_spring": "05:30 AM",
+          "stony_hill": "05:38 AM",
+          "parks_road": "06:03 AM",
+          "above_rocks": "06:11 AM"
+        },
+        {
+          "hwt": "06:25 AM",
+          "constant_spring": "06:40 AM",
+          "stony_hill": "06:49 AM",
+          "parks_road": "07:14 AM",
+          "above_rocks": "07:19 AM"
+        },
+        {
+          "hwt": "07:30 AM",
+          "constant_spring": "07:50 AM",
+          "stony_hill": "07:59 AM",
+          "parks_road": "08:24 AM",
+          "above_rocks": "08:29 AM"
+        },
+        {
+          "hwt": "08:10 AM",
+          "constant_spring": "08:30 AM",
+          "stony_hill": "08:39 AM",
+          "parks_road": "09:04 AM",
+          "above_rocks": "09:09 AM"
+        },
+        {
+          "hwt": "08:55 AM",
+          "constant_spring": "09:15 AM",
+          "stony_hill": "09:24 AM",
+          "parks_road": "09:49 AM",
+          "above_rocks": "09:54 AM"
+        },
+        {
+          "hwt": "09:40 AM",
+          "constant_spring": "10:00 AM",
+          "stony_hill": "10:09 AM",
+          "parks_road": "10:34 AM",
+          "above_rocks": "10:39 AM"
+        },
+        {
+          "hwt": "10:30 AM",
+          "constant_spring": "10:50 AM",
+          "stony_hill": "10:59 AM",
+          "parks_road": "11:24 AM",
+          "above_rocks": "11:29 AM"
+        },
+        {
+          "hwt": "11:15 AM",
+          "constant_spring": "11:35 AM",
+          "stony_hill": "11:44 AM",
+          "parks_road": "12:09 PM",
+          "above_rocks": "12:14 PM"
+        },
+        {
+          "hwt": "12:00 PM",
+          "constant_spring": "12:20 PM",
+          "stony_hill": "12:29 PM",
+          "parks_road": "12:54 PM",
+          "above_rocks": "12:59 PM"
+        },
+        {
+          "hwt": "12:45 PM",
+          "constant_spring": "01:07 PM",
+          "stony_hill": "01:19 PM",
+          "parks_road": "01:44 PM",
+          "above_rocks": "01:49 PM"
+        },
+        {
+          "hwt": "01:40 PM",
+          "constant_spring": "02:02 PM",
+          "stony_hill": "02:14 PM",
+          "parks_road": "02:39 PM",
+          "above_rocks": "02:44 PM"
+        },
+        {
+          "hwt": "02:30 PM",
+          "constant_spring": "02:52 PM",
+          "stony_hill": "03:04 PM",
+          "parks_road": "03:29 PM",
+          "above_rocks": "03:34 PM"
+        },
+        {
+          "hwt": "03:20 PM",
+          "constant_spring": "03:42 PM",
+          "stony_hill": "03:54 PM",
+          "parks_road": "04:19 PM",
+          "above_rocks": "04:24 PM"
+        },
+        {
+          "hwt": "04:10 PM",
+          "constant_spring": "04:32 PM",
+          "stony_hill": "04:44 PM",
+          "parks_road": "05:09 PM",
+          "above_rocks": "05:14 PM"
+        },
+        {
+          "hwt": "05:05 PM",
+          "constant_spring": "05:27 PM",
+          "stony_hill": "05:39 PM",
+          "parks_road": "06:04 PM",
+          "above_rocks": "06:09 PM"
+        },
+        {
+          "hwt": "05:50 PM",
+          "constant_spring": "06:12 PM",
+          "stony_hill": "06:24 PM",
+          "parks_road": "06:49 PM",
+          "above_rocks": "06:54 PM"
+        },
+        {
+          "hwt": "06:35 PM",
+          "constant_spring": "06:57 PM",
+          "stony_hill": "07:09 PM",
+          "parks_road": "07:32 PM",
+          "above_rocks": "07:37 PM"
+        },
+        {
+          "hwt": "07:25 PM",
+          "constant_spring": "07:40 PM",
+          "stony_hill": "07:50 PM",
+          "parks_road": "08:13 PM",
+          "above_rocks": "08:18 PM"
+        },
+        {
+          "hwt": "08:10 PM",
+          "constant_spring": "08:25 PM",
+          "stony_hill": "08:35 PM",
+          "parks_road": "08:58 PM",
+          "above_rocks": "09:03 PM"
+        },
+        {
+          "hwt": "08:50 PM",
+          "constant_spring": "09:05 PM",
+          "stony_hill": "09:12 PM",
+          "parks_road": "09:34 PM",
+          "above_rocks": "09:39 PM"
+        },
+        {
+          "hwt": "09:30 PM",
+          "constant_spring": "09:41 PM",
+          "stony_hill": "09:48 PM",
+          "parks_road": "10:10 PM",
+          "above_rocks": "10:15 PM"
+        }
+      ],
+      "sundays": [
+        {
+          "hwt": "05:30 AM",
+          "constant_spring": "05:40 AM",
+          "stony_hill": "05:48 AM",
+          "parks_road": "06:08 AM",
+          "above_rocks": "06:13 AM"
+        },
+        {
+          "hwt": "05:50 AM",
+          "constant_spring": "06:00 AM",
+          "stony_hill": "06:08 AM",
+          "parks_road": "06:31 AM",
+          "above_rocks": "06:36 AM"
+        },
+        {
+          "hwt": "06:25 AM",
+          "constant_spring": "06:37 AM",
+          "stony_hill": "06:46 AM",
+          "parks_road": "07:09 AM",
+          "above_rocks": "07:14 AM"
+        },
+        {
+          "hwt": "07:05 AM",
+          "constant_spring": "07:17 AM",
+          "stony_hill": "07:26 AM",
+          "parks_road": "07:49 AM",
+          "above_rocks": "07:54 AM"
+        },
+        {
+          "hwt": "07:35 AM",
+          "constant_spring": "07:47 AM",
+          "stony_hill": "07:56 AM",
+          "parks_road": "08:19 AM",
+          "above_rocks": "08:24 AM"
+        },
+        {
+          "hwt": "08:10 AM",
+          "constant_spring": "08:24 AM",
+          "stony_hill": "08:33 AM",
+          "parks_road": "08:56 AM",
+          "above_rocks": "09:01 AM"
+        },
+        {
+          "hwt": "08:50 AM",
+          "constant_spring": "09:04 AM",
+          "stony_hill": "09:13 AM",
+          "parks_road": "09:36 AM",
+          "above_rocks": "09:41 AM"
+        },
+        {
+          "hwt": "09:20 AM",
+          "constant_spring": "09:34 AM",
+          "stony_hill": "09:43 AM",
+          "parks_road": "10:06 AM",
+          "above_rocks": "10:11 AM"
+        },
+        {
+          "hwt": "10:00 AM",
+          "constant_spring": "10:14 AM",
+          "stony_hill": "10:23 AM",
+          "parks_road": "10:46 AM",
+          "above_rocks": "10:51 AM"
+        },
+        {
+          "hwt": "10:40 AM",
+          "constant_spring": "10:54 AM",
+          "stony_hill": "11:05 AM",
+          "parks_road": "11:28 AM",
+          "above_rocks": "11:33 AM"
+        },
+        {
+          "hwt": "11:20 AM",
+          "constant_spring": "11:34 AM",
+          "stony_hill": "11:45 AM",
+          "parks_road": "12:08 PM",
+          "above_rocks": "12:13 PM"
+        },
+        {
+          "hwt": "12:00 PM",
+          "constant_spring": "12:14 PM",
+          "stony_hill": "12:25 PM",
+          "parks_road": "12:48 PM",
+          "above_rocks": "12:53 PM"
+        },
+        {
+          "hwt": "12:40 PM",
+          "constant_spring": "12:53 PM",
+          "stony_hill": "01:04 PM",
+          "parks_road": "01:27 PM",
+          "above_rocks": "01:32 PM"
+        },
+        {
+          "hwt": "01:20 PM",
+          "constant_spring": "01:35 PM",
+          "stony_hill": "01:46 PM",
+          "parks_road": "02:09 PM",
+          "above_rocks": "02:16 PM"
+        },
+        {
+          "hwt": "02:00 PM",
+          "constant_spring": "02:15 PM",
+          "stony_hill": "02:26 PM",
+          "parks_road": "02:56 PM",
+          "above_rocks": "03:06 PM"
+        },
+        {
+          "hwt": "02:45 PM",
+          "constant_spring": "03:00 PM",
+          "stony_hill": "03:10 PM",
+          "parks_road": "03:40 PM",
+          "above_rocks": "03:49 PM"
+        },
+        {
+          "hwt": "03:30 PM",
+          "constant_spring": "03:45 PM",
+          "stony_hill": "03:55 PM",
+          "parks_road": "04:25 PM",
+          "above_rocks": "04:34 PM"
+        },
+        {
+          "hwt": "04:15 PM",
+          "constant_spring": "04:30 PM",
+          "stony_hill": "04:40 PM",
+          "parks_road": "05:10 PM",
+          "above_rocks": "05:19 PM"
+        },
+        {
+          "hwt": "05:00 PM",
+          "constant_spring": "05:15 PM",
+          "stony_hill": "05:25 PM",
+          "parks_road": "05:55 PM",
+          "above_rocks": "06:04 PM"
+        },
+        {
+          "hwt": "05:45 PM",
+          "constant_spring": "06:00 PM",
+          "stony_hill": "06:10 PM",
+          "parks_road": "06:40 PM",
+          "above_rocks": "06:49 PM"
+        },
+        {
+          "hwt": "06:30 PM",
+          "constant_spring": "06:45 PM",
+          "stony_hill": "06:55 PM",
+          "parks_road": "07:25 PM",
+          "above_rocks": "07:34 PM"
+        },
+        {
+          "hwt": "07:15 PM",
+          "constant_spring": "07:30 PM",
+          "stony_hill": "07:40 PM",
+          "parks_road": "08:10 PM",
+          "above_rocks": "08:19 PM"
+        },
+        {
+          "hwt": "08:00 PM",
+          "constant_spring": "08:15 PM",
+          "stony_hill": "08:25 PM",
+          "parks_road": "08:55 PM",
+          "above_rocks": "09:04 PM"
+        },
+        {
+          "hwt": "08:45 PM",
+          "constant_spring": "09:00 PM",
+          "stony_hill": "09:10 PM",
+          "parks_road": "09:36 PM",
+          "above_rocks": "09:45 PM"
+        },
+        {
+          "hwt": "09:30 PM",
+          "constant_spring": "09:45 PM",
+          "stony_hill": "09:55 PM",
+          "parks_road": "10:21 PM",
+          "above_rocks": "10:30 PM"
+        }
+      ],
+      "public_holidays": [
+        {
+          "hwt": "05:30 AM",
+          "constant_spring": "05:40 AM",
+          "stony_hill": "05:48 AM",
+          "parks_road": "06:08 AM",
+          "above_rocks": "06:13 AM"
+        },
+        {
+          "hwt": "05:50 AM",
+          "constant_spring": "06:00 AM",
+          "stony_hill": "06:08 AM",
+          "parks_road": "06:31 AM",
+          "above_rocks": "06:36 AM"
+        },
+        {
+          "hwt": "06:25 AM",
+          "constant_spring": "06:37 AM",
+          "stony_hill": "06:46 AM",
+          "parks_road": "07:09 AM",
+          "above_rocks": "07:14 AM"
+        },
+        {
+          "hwt": "07:05 AM",
+          "constant_spring": "07:17 AM",
+          "stony_hill": "07:26 AM",
+          "parks_road": "07:49 AM",
+          "above_rocks": "07:54 AM"
+        },
+        {
+          "hwt": "07:35 AM",
+          "constant_spring": "07:47 AM",
+          "stony_hill": "07:56 AM",
+          "parks_road": "08:19 AM",
+          "above_rocks": "08:24 AM"
+        },
+        {
+          "hwt": "08:10 AM",
+          "constant_spring": "08:24 AM",
+          "stony_hill": "08:33 AM",
+          "parks_road": "08:56 AM",
+          "above_rocks": "09:01 AM"
+        },
+        {
+          "hwt": "08:50 AM",
+          "constant_spring": "09:04 AM",
+          "stony_hill": "09:13 AM",
+          "parks_road": "09:36 AM",
+          "above_rocks": "09:41 AM"
+        },
+        {
+          "hwt": "09:20 AM",
+          "constant_spring": "09:34 AM",
+          "stony_hill": "09:43 AM",
+          "parks_road": "10:06 AM",
+          "above_rocks": "10:11 AM"
+        },
+        {
+          "hwt": "10:00 AM",
+          "constant_spring": "10:14 AM",
+          "stony_hill": "10:23 AM",
+          "parks_road": "10:46 AM",
+          "above_rocks": "10:51 AM"
+        },
+        {
+          "hwt": "10:40 AM",
+          "constant_spring": "10:54 AM",
+          "stony_hill": "11:05 AM",
+          "parks_road": "11:28 AM",
+          "above_rocks": "11:33 AM"
+        },
+        {
+          "hwt": "11:20 AM",
+          "constant_spring": "11:34 AM",
+          "stony_hill": "11:45 AM",
+          "parks_road": "12:08 PM",
+          "above_rocks": "12:13 PM"
+        },
+        {
+          "hwt": "12:00 PM",
+          "constant_spring": "12:14 PM",
+          "stony_hill": "12:25 PM",
+          "parks_road": "12:48 PM",
+          "above_rocks": "12:53 PM"
+        },
+        {
+          "hwt": "12:40 PM",
+          "constant_spring": "12:53 PM",
+          "stony_hill": "01:04 PM",
+          "parks_road": "01:27 PM",
+          "above_rocks": "01:32 PM"
+        },
+        {
+          "hwt": "01:20 PM",
+          "constant_spring": "01:35 PM",
+          "stony_hill": "01:46 PM",
+          "parks_road": "02:09 PM",
+          "above_rocks": "02:16 PM"
+        },
+        {
+          "hwt": "02:00 PM",
+          "constant_spring": "02:15 PM",
+          "stony_hill": "02:26 PM",
+          "parks_road": "02:56 PM",
+          "above_rocks": "03:06 PM"
+        },
+        {
+          "hwt": "02:45 PM",
+          "constant_spring": "03:00 PM",
+          "stony_hill": "03:10 PM",
+          "parks_road": "03:40 PM",
+          "above_rocks": "03:49 PM"
+        },
+        {
+          "hwt": "03:30 PM",
+          "constant_spring": "03:45 PM",
+          "stony_hill": "03:55 PM",
+          "parks_road": "04:25 PM",
+          "above_rocks": "04:34 PM"
+        },
+        {
+          "hwt": "04:15 PM",
+          "constant_spring": "04:30 PM",
+          "stony_hill": "04:40 PM",
+          "parks_road": "05:10 PM",
+          "above_rocks": "05:19 PM"
+        },
+        {
+          "hwt": "05:00 PM",
+          "constant_spring": "05:15 PM",
+          "stony_hill": "05:25 PM",
+          "parks_road": "05:55 PM",
+          "above_rocks": "06:04 PM"
+        },
+        {
+          "hwt": "05:45 PM",
+          "constant_spring": "06:00 PM",
+          "stony_hill": "06:10 PM",
+          "parks_road": "06:40 PM",
+          "above_rocks": "06:49 PM"
+        },
+        {
+          "hwt": "06:30 PM",
+          "constant_spring": "06:45 PM",
+          "stony_hill": "06:55 PM",
+          "parks_road": "07:25 PM",
+          "above_rocks": "07:34 PM"
+        },
+        {
+          "hwt": "07:15 PM",
+          "constant_spring": "07:30 PM",
+          "stony_hill": "07:40 PM",
+          "parks_road": "08:10 PM",
+          "above_rocks": "08:19 PM"
+        },
+        {
+          "hwt": "08:00 PM",
+          "constant_spring": "08:15 PM",
+          "stony_hill": "08:25 PM",
+          "parks_road": "08:55 PM",
+          "above_rocks": "09:04 PM"
+        },
+        {
+          "hwt": "08:45 PM",
+          "constant_spring": "09:00 PM",
+          "stony_hill": "09:10 PM",
+          "parks_road": "09:36 PM",
+          "above_rocks": "09:45 PM"
+        },
+        {
+          "hwt": "09:30 PM",
+          "constant_spring": "09:45 PM",
+          "stony_hill": "09:55 PM",
+          "parks_road": "10:21 PM",
+          "above_rocks": "10:30 PM"
+        }
+      ]
+    }
+  }
+]

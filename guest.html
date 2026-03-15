@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon" />
+    <title>Jamaica Bus Transport App - Guest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <link rel="stylesheet" href="stylesheets/dashboard.css" />
+    <link rel="stylesheet" href="stylesheets/guest.css" />
+  </head>
+  <body>
+    <!-- Sidebar — guest only has map and routes -->
+    <nav class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <img src="img/logo.png" alt="Jam Transport" class="sidebar-logo" />
+        <span class="sidebar-brand">Jamaica Bus Transport App</span>
+      </div>
+      <ul class="sidebar-nav">
+        <li class="nav-item active" data-section="tracking">
+          <img class="nav-icon" src="img/icons/bus-icon.svg" alt="Map" />
+          <span class="nav-label">Live Map</span>
+        </li>
+        <li class="nav-item" id="go-routes-btn">
+          <img
+            class="nav-icon"
+            src="img/icons/bookings-icon.svg"
+            alt="Routes"
+          />
+          <span class="nav-label">Routes</span>
+        </li>
+      </ul>
+      <div class="sidebar-footer">
+        <div class="nav-item" id="login-prompt-btn">
+          <img class="nav-icon" src="img/icons/overview-icon.svg" alt="Login" />
+          <span class="nav-label">Sign In</span>
+        </div>
+        <div class="nav-item" id="logout-btn">
+          <img class="nav-icon" src="img/icons/logout-icon.svg" alt="Exit" />
+          <span class="nav-label">Exit Guest</span>
+        </div>
+      </div>
+      <button class="collapse-btn" id="collapse-btn">&#10094;</button>
+    </nav>
+
+    <!-- Main -->
+    <main class="main-content" id="main-content">
+      <header class="dash-header">
+        <div class="dash-header-left">
+          <h1 class="dash-title">Guest Mode</h1>
+          <p class="dash-subtitle">
+            Viewing as guest &mdash;
+            <a href="main.html" class="signin-link">sign in</a> for full access
+          </p>
+        </div>
+        <div class="dash-header-right">
+          <a href="routes.html" class="routes-btn">View Routes</a>
+          <div class="user-avatar guest-avatar">G</div>
+        </div>
+      </header>
+
+      <div class="dash-grid">
+        <!-- Route selector banner -->
+        <div class="guest-banner" id="route-banner">
+          <div class="guest-banner-left">
+            <p class="guest-banner-title" id="banner-title">
+              No route selected
+            </p>
+            <p class="guest-banner-sub" id="banner-sub">
+              Go to Routes and click Track Bus to see stops on the map
+            </p>
+          </div>
+          <a href="routes.html" class="gold-btn">Browse Routes</a>
+        </div>
+
+        <!-- Map section -->
+        <section class="dash-section" id="tracking-section">
+          <div class="section-header">
+            <h2 class="section-title">Live Map</h2>
+            <span class="live-badge" id="map-badge"
+              >&#9679; SELECT A ROUTE</span
+            >
+          </div>
+          <div class="map-container" id="map"></div>
+          <div class="trip-status-bar" id="stop-status-bar">
+            <div class="trip-status-item">
+              <span class="status-label">Route</span>
+              <span class="status-value" id="status-route">—</span>
+            </div>
+            <div class="trip-status-item">
+              <span class="status-label">Stops</span>
+              <span class="status-value" id="status-stops">—</span>
+            </div>
+            <div class="trip-status-item">
+              <span class="status-label">Depot</span>
+              <span class="status-value" id="status-depot">—</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Guest locked features notice -->
+        <div class="guest-locked-row">
+          <div class="locked-card">
+            <span class="locked-icon">&#128274;</span>
+            <p class="locked-title">Account Balance</p>
+            <p class="locked-sub">Sign in to view and top up your balance</p>
+            <a href="main.html" class="gold-btn locked-btn">Sign In</a>
+          </div>
+          <div class="locked-card">
+            <span class="locked-icon">&#128274;</span>
+            <p class="locked-title">Notifications</p>
+            <p class="locked-sub">
+              Sign in to receive route alerts and updates
+            </p>
+            <a href="main.html" class="gold-btn locked-btn">Sign In</a>
+          </div>
+          <div class="locked-card">
+            <span class="locked-icon">&#128274;</span>
+            <p class="locked-title">Saved Routes</p>
+            <p class="locked-sub">Save your frequent routes for quick access</p>
+            <a href="main.html" class="gold-btn locked-btn">Sign In</a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="guest.js"></script>
+  </body>
+</html>

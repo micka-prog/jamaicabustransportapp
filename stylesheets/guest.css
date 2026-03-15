@@ -1,0 +1,86 @@
+/* ── Guest banner ── */
+.guest-banner {
+  background: var(--black);
+  border-radius: 12px;
+  padding: 20px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.guest-banner-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.2rem;
+  color: var(--gold);
+  letter-spacing: 1px;
+  margin-bottom: 4px;
+}
+
+.guest-banner-sub {
+  font-size: 0.82rem;
+  color: rgba(255,255,255,0.5);
+  max-width: 500px;
+}
+
+/* ── Guest avatar ── */
+.guest-avatar {
+  background: #444 !important;
+  color: #aaa !important;
+}
+
+/* ── Sign in link in subtitle ── */
+.signin-link {
+  color: var(--gold);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.signin-link:hover { text-decoration: underline; }
+
+/* ── Locked feature cards ── */
+.guest-locked-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.locked-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+}
+
+.locked-icon {
+  font-size: 1.8rem;
+  margin-bottom: 4px;
+}
+
+.locked-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+  color: var(--text);
+}
+
+.locked-sub {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.locked-btn {
+  margin-top: 8px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+@media (max-width: 900px) {
+  .guest-locked-row { grid-template-columns: 1fr; }
+}
